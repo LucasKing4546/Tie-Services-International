@@ -55,9 +55,15 @@ const facts = [
   { k: 'Winch type', v: winchType ? WINCH_TYPES[winchType] : '' },
   { k: 'Drive', v: item.drive ? EQUIPMENT_DRIVES[item.drive] : '' },
   { k: 'Applications', v: item.apps.map((a) => EQUIPMENT_APPS[a]).join(', ') },
-  { k: 'Working load', v: item.wllKg ? formatLoad(item.wllKg) : '' },
-  { k: 'Cable capacity', v: item.cap ?? '' },
-  { k: 'Line speed', v: item.speed ? `${item.speed} m/min` : '' },
+  // A spec table states these itself, sometimes rounded or by cable size, so
+  // with one on the page it is their only source.
+  ...(spec
+    ? []
+    : [
+        { k: 'Working load', v: item.wllKg ? formatLoad(item.wllKg) : '' },
+        { k: 'Cable capacity', v: item.cap ?? '' },
+        { k: 'Line speed', v: item.speed ? `${item.speed} m/min` : '' },
+      ]),
 ].filter((f) => f.v);
 
 // Up to three headline figures from the spec table (load, one duty figure,

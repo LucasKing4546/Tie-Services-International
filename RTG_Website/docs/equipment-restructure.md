@@ -110,6 +110,12 @@ page-04_14 is used as it is despite its "romica engineering" / "REL" lettering.
 Overview and homepage cards: Winches 04_01, Launch and recovery 04_03, Cranes
 04_02, Tensioners 04_04, Power units 04_05, Portable 04_06.
 
+On 2026-11-30, after the build, the user also kept page-04_22 and page-04_29,
+which show the old "Romica Engineering" name. On the 12 machine pages with a spec
+table, "Key figures" leaves out load, cable capacity and line speed, because the
+table states them (the two sources round differently, and DS83 lists capacity by
+cable size).
+
 ## Elsewhere
 - Homepage equipment list: same six names, Canva's one-line tile text (winches at
   48 t) and the overview photos. Menus and other links updated.

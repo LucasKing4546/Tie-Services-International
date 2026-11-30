@@ -39,7 +39,8 @@
  * IMG-E0* are the Equipment photos from RTG's Canva deck (pages 3 and 4). On
  * 2026-11-30 the site owner confirmed IMG-E01-E, which had looked
  * AI-generated, is real, and that IMG-E02-B may be published with its
- * "romica engineering" / "REL" lettering. IMG-DS* and IMG-10TE-* are the
+ * "romica engineering" / "REL" lettering, and the same for IMG-E04-B and
+ * IMG-E05-F, which show the old name too. IMG-DS* and IMG-10TE-* are the
  * machine pages' photos.
  *
  * The four-staff team graphic (src/assets/contact/x01-team.jpg) is not
