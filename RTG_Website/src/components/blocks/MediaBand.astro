@@ -17,9 +17,11 @@ interface Props {
   tone?: 'default' | 'off' | 'navy';
   /** Give the first tile double width — for a row with one clear lead shot. */
   lead?: boolean;
+  /** false shows the photographs alone; the brief stays as their alt text. */
+  captions?: boolean;
 }
 
-const { items, eyebrow, heading, tone = 'off', lead = false } = Astro.props;
+const { items, eyebrow, heading, tone = 'off', lead = false, captions = true } = Astro.props;
 const toneClass = tone === 'off' ? 'off' : tone === 'navy' ? 'navy' : '';
 
 // A justified row: every tile shares one height and its width follows its
@@ -79,7 +81,7 @@ const shape = stacked ? 'stack' : quad ? 'quad' : 'row';
         {shown.map(({ media: m, ratio }) => (
           <figure class="mband-item" style={`flex-grow:${ratio.toFixed(4)}`}>
             <ImageSlot ref={m.ref} brief={m.brief} ratio={m.ratio} class="mband-plate" sizes={sizesFor(ratio)} />
-            <figcaption>{m.brief}</figcaption>
+            {captions && <figcaption>{m.brief}</figcaption>}
           </figure>
         ))}
       </div>

@@ -51,7 +51,7 @@ export const getStaticPaths = (async () => {
     routed.map(async (page) => {
       // Throws, naming the page id, if src/content/pages/ has no matching MDX file.
       const entry = await entryFor(page.id);
-      // page.slug is absolute with both slashes, e.g. '/sectors/marine-geotechnical/';
+      // page.slug is absolute with both slashes, e.g. '/sectors/cable-lay/';
       // [...slug] wants the un-slashed inner path. astro.config.mjs's
       // trailingSlash:'always' and build.format:'directory' restore the rest.
       const slug = page.slug.replace(/^\/|\/$/g, '');

@@ -1,25 +1,22 @@
 ---
 /**
- * The Sector template — S-01…S-07. The market the buyer identifies with;
- * P1 in the workbook. Composition: hero (heading, one-line intro, two
- * buttons) -> the body's short headed lists in two columns -> photographs
- * -> related equipment from related[] -> buttons and the standard band.
- *
- * Deliberately short. The copy is a set of lists a buyer checks against a
- * specification, not an argument to read, so there is no featured-case band
- * and no technical-note sequence here any more; a case study is a sentence
- * with a link in the body.
+ * The Sector template — S-01…S-06. The market the buyer identifies with;
+ * P1 in the workbook. Composition, from the Canva deck: heading and intro over
+ * one photograph -> the body's two headed lists in two columns -> the other
+ * photographs, uncaptioned -> the equipment finder, pre-selected to the
+ * sector's applications -> the figures strip. No intro buttons and no closing
+ * contact section (docs/sectors-restructure.md).
  */
 import { render } from 'astro:content';
 import type { PageMeta } from '@data/pages';
-import type { PageEntry, CardItem } from '@lib/blocks';
-import { cardFrom, hasBody } from '@lib/content';
+import type { PageEntry } from '@lib/blocks';
+import { hasBody } from '@lib/content';
 import Base from '@layouts/Base.astro';
 import PageHero from '@components/blocks/PageHero.astro';
 import Section from '@components/blocks/Section.astro';
 import Prose from '@components/blocks/Prose.astro';
 import MediaBand from '@components/blocks/MediaBand.astro';
-import IndexRows from '@components/blocks/IndexRows.astro';
+import EquipmentFinder from '@components/blocks/EquipmentFinder.astro';
 import PageEnding from '@components/blocks/PageEnding.astro';
 import { mdxComponents } from '@lib/mdx';
 
@@ -31,8 +28,6 @@ interface Props {
 const { page, entry } = Astro.props;
 const { data } = entry;
 const { Content } = await render(entry);
-
-const equipment: CardItem[] = data.related.map((id) => cardFrom({ pageId: id }));
 ---
 
 <Base pageId={page.id}>
@@ -40,7 +35,6 @@ const equipment: CardItem[] = data.related.map((id) => cardFrom({ pageId: id }))
     page={page}
     lede={data.lede}
     media={data.hero.media}
-    ctas={data.hero.ctas}
     updated={data.updated}
   />
 
@@ -52,10 +46,9 @@ const equipment: CardItem[] = data.related.map((id) => cardFrom({ pageId: id }))
     </Section>
   )}
 
-  {/* No heading: each picture carries its own caption. */}
-  <MediaBand items={data.media} />
+  <MediaBand items={data.media} captions={false} />
 
-  <IndexRows items={equipment} heading="Related equipment" tone="default" />
+  <EquipmentFinder apps={data.finderApps} />
 
   <PageEnding page={page} proofBar cta={data.cta} draft={data.draft} outline={data.outline} />
 </Base>

@@ -157,7 +157,7 @@
 /* (both of the above outrank .imgslot-shot's no-upscale cap, which is
    declared later in this file and would otherwise win on source order.) */
 .mband-grid[data-count="1"] .mband-item figcaption{flex:1;min-width:0;padding-bottom:4px}
-/* A lone landscape photo (S-07): at 62% it left half the band empty with the
+/* A lone landscape photo (three product pages): at 62% it left half the band empty with the
    caption stranded in the corner. Full width instead, caption under it,
    height-capped so a 4:3 crops to roughly 16:9, held near the top. */
 .mband-grid[data-count="1"] .mband-item:has(.mband-plate[data-orient="landscape"]){flex-direction:column;align-items:stretch;gap:14px}
@@ -191,6 +191,15 @@
   .mband-grid[data-shape="stack"]{grid-template-columns:1fr;grid-auto-rows:auto}
   .mband-grid[data-shape="stack"] .mband-item:first-child{grid-row:auto}
 }
+
+/* ---------- photo collage beside a heading (Hub.astro, S-00) ---------- */
+.phero-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,540px);
+  align-items:center;column-gap:clamp(32px,5vw,80px);row-gap:40px}
+.pcollage{display:flex;gap:12px;align-items:flex-start;max-width:540px}
+.pcollage-col{display:flex;flex-direction:column;gap:12px;flex-basis:0;min-width:0}
+/* outranks .imgslot-shot's no-upscale cap: a tile must fill its column */
+.pcollage .pcollage-plate{width:100%;max-width:none}
+@media (max-width:1000px){.phero-split{grid-template-columns:minmax(0,1fr)}}
 
 /* ---------- index rows (IndexRows.astro) ----------
    A short list of destinations as a register. Replaces the scroll track

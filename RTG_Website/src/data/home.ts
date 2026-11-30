@@ -43,22 +43,20 @@ export const CONDITIONS = {
   ],
 };
 
-/** Mirrors S-01…S-07 in the Page Map. */
+/** Mirrors S-01…S-06 in the Page Map. */
 export const SECTORS = [
-  { id: 'S-01', ref: 'IMG-S01-A', name: 'Ocean Survey & Hydrography', href: '/sectors/ocean-survey-hydrography/',
-    blurb: 'CTD, side scan, magnetometer, sub-bottom profiler and deep-tow handling, 300 to 4,000 m.' },
-  { id: 'S-02', ref: 'IMG-S02-C', name: 'Marine Geotechnical', href: '/sectors/marine-geotechnical/',
-    blurb: `Corer, CPT and vibrocorer handling with constant tension control. Proven to ${PROOF.cptDepthM.toLocaleString('en-GB')} m.` },
-  { id: 'S-03', ref: 'IMG-E10-A', name: 'Offshore Wind & Subsea Cables', href: '/sectors/offshore-wind-subsea-cables/',
-    blurb: 'Site-investigation handling and 5 to 20 Te cable tensioners.' },
-  { id: 'S-04', ref: 'IMG-S04-A', name: 'Seismic', href: '/sectors/seismic/',
-    blurb: 'Source and streamer handling for continuous-duty acquisition.' },
-  { id: 'S-05', ref: 'IMG-S05-C', name: 'Oceanographic Research', href: '/sectors/oceanographic-research/',
-    blurb: 'Electric and hydraulic winches for precise, repeatable CTD and coring casts.' },
-  { id: 'S-06', ref: 'IMG-S06-A', name: 'Subsea, ROV & Diving', href: '/sectors/subsea-rov-diving/',
-    blurb: 'ROV LARS, umbilical winches and personnel-rated handling.' },
-  { id: 'S-07', ref: 'IMG-S07-B', name: 'Defence & Government', href: '/sectors/defence-government/',
-    blurb: 'Class-certified handling with full material and weld traceability.' },
+  { id: 'S-01', ref: 'IMG-S01-A', name: 'Oceanographic research vessel', href: '/sectors/oceanographic-research/',
+    blurb: 'Winches for research vessels and science programmes.' },
+  { id: 'S-02', ref: 'IMG-S02-A', name: 'Ocean and seabed survey', href: '/sectors/ocean-seabed-survey/',
+    blurb: 'Handling systems for geophysical and geotechnical survey.' },
+  { id: 'S-03', ref: 'IMG-S03-A', name: 'Seismic', href: '/sectors/seismic/',
+    blurb: 'Source and recording equipment handling.' },
+  { id: 'S-04', ref: 'IMG-S04-A', name: 'Cable lay', href: '/sectors/cable-lay/',
+    blurb: 'Tensioners and winches for power and telecom cables.' },
+  { id: 'S-05', ref: 'IMG-S05-A', name: 'Decommissioning', href: '/sectors/decommissioning/',
+    blurb: 'Recovery and heavy lifting for end-of-life assets.' },
+  { id: 'S-06', ref: 'IMG-S06-A', name: 'Towing, salvage and mooring', href: '/sectors/towing-salvage-mooring/',
+    blurb: 'Traction, towing and mooring winches.' },
 ];
 
 /** Equipment families — mirrors E-01…E-12. `ref` is a family photograph

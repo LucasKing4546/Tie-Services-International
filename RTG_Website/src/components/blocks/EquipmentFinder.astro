@@ -1,7 +1,7 @@
 ---
 /**
- * The equipment finder on the Equipment hub (E-00): search and filter every
- * standard design that has a datasheet. Data is src/data/equipment.ts,
+ * The equipment finder on the Equipment hub (E-00) and the sector pages:
+ * search and filter every standard design that has a datasheet. Data is src/data/equipment.ts,
  * generated from RTG's datasheet index by scripts/build-equipment.mjs.
  *
  * Every row is in the HTML, so with no JS the full list is still there and
@@ -10,6 +10,9 @@
  * pre-filtered. A row ends in two links: where the design lives on the site
  * (its own spec table, or its row in its family's list) and a datasheet
  * request carrying its name.
+ *
+ * `apps` pre-selects applications (match any) without touching the address;
+ * lib/finder-state.js holds those rules.
  */
 import { EQUIPMENT, type EquipmentType } from '@data/equipment';
 import { page } from '@data/pages';
@@ -22,6 +25,11 @@ import {
   specTableLinks,
 } from '@lib/equipment';
 import DesignRow from './DesignRow.astro';
+
+interface Props {
+  apps?: readonly (keyof typeof APPS)[];
+}
+const { apps = [] } = Astro.props;
 
 const TYPES: Record<EquipmentType, string> = {
   winch: 'Winches',
@@ -42,7 +50,7 @@ const quote = page('X-03').slug;
 const tables = await specTableLinks();
 ---
 
-<section class="sec finder" id="finder" data-finder data-first={FIRST}>
+<section class="sec finder" id="finder" data-finder data-first={FIRST} data-apps={apps.join(' ')}>
   <div class="wrap">
     <div class="sechd">
       <p class="mono red">Selector</p>
@@ -121,6 +129,8 @@ const tables = await specTableLinks();
 </section>
 
 <script>
+  import { tokens, initialApp, appMatches, appParam } from '@lib/finder-state.js';
+
   const KEYS = ['q', 'type', 'app', 'drive', 'wll', 'cap'] as const;
 
   const init = () => {
@@ -139,10 +149,13 @@ const tables = await specTableLinks();
 
     const params = new URLSearchParams(location.search);
     const state = Object.fromEntries(KEYS.map((k) => [k, params.get(k) ?? ''])) as Record<(typeof KEYS)[number], string>;
+    const offered = (k: string) => chips.filter((c) => c.dataset.key === k).map((c) => c.dataset.value!);
     // a link can carry any value: one no chip offers falls back to "All"
-    (['type', 'app', 'drive'] as const).forEach((k) => {
-      if (!chips.some((c) => c.dataset.key === k && c.dataset.value === state[k])) state[k] = '';
+    (['type', 'drive'] as const).forEach((k) => {
+      if (!offered(k).includes(state[k])) state[k] = '';
     });
+    const preset = tokens(root.dataset.apps!);
+    state.app = initialApp(params, preset, offered('app'));
     let all = false;
 
     const matches = (r: HTMLElement) => {
@@ -150,7 +163,7 @@ const tables = await specTableLinks();
       return (
         state.q.toLowerCase().split(/\s+/).every((w) => d.text!.includes(w)) &&
         (!state.type || d.type === state.type) &&
-        (!state.app || d.app!.split(' ').includes(state.app)) &&
+        appMatches(d.app!, state.app) &&
         (!state.drive || d.drive === state.drive) &&
         (!Number(state.wll) || Number(d.wll) >= Number(state.wll) * 1000) &&
         (!Number(state.cap) || Number(d.cap) >= Number(state.cap))
@@ -168,10 +181,18 @@ const tables = await specTableLinks();
       empty.hidden = n > 0;
       more.hidden = all || n <= first;
       more.textContent = `Show all ${n}`;
-      chips.forEach((c) => c.setAttribute('aria-pressed', String(state[c.dataset.key as 'type'] === c.dataset.value)));
+      chips.forEach((c) => {
+        const v = state[c.dataset.key as 'type'];
+        // a preset selects several application chips at once
+        c.setAttribute('aria-pressed', String(c.dataset.value ? tokens(v).includes(c.dataset.value) : !v));
+      });
 
       const next = new URLSearchParams(location.search);
-      KEYS.forEach((k) => (state[k] ? next.set(k, state[k]) : next.delete(k)));
+      KEYS.forEach((k) => {
+        const v = k === 'app' ? appParam(state.app, preset) : state[k] || null;
+        if (v === null) next.delete(k);
+        else next.set(k, v);
+      });
       const qs = next.toString();
       history.replaceState(history.state, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
     };

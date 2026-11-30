@@ -14,13 +14,16 @@
  * `npm run audit:protection` fails on any image that still carries it.
  *
  * PROVENANCE (copyright-sensitive — check this before adding or re-enabling
- * any entry): only photographs RTG demonstrably owns are listed here. The
- * `s01/s04/s06-equipment-*` files are camera originals, unambiguously RTG's
- * own. Other files supplied alongside these read as third-party press or
- * stock (a defence-news article image, a journal cover, another firm's
- * wind-turbine illustration) and are deliberately left out until ownership
- * or licence is confirmed — publishing them would be a copyright exposure
- * (CLAUDE.md §6).
+ * any entry): only photographs RTG owns or holds the rights to are listed
+ * here. Files that read as third-party press or stock stay out until
+ * ownership or licence is confirmed — publishing them would be a copyright
+ * exposure (CLAUDE.md §6).
+ *
+ * The sector photographs (assets/sectors/s00-* to s06-*) come from page 3 of
+ * RTG's Canva deck. On 2026-11-30 the site owner confirmed that RTG has the
+ * rights to the stock-looking ones, that those which had looked
+ * AI-generated are real, and that the ones showing other branding
+ * (IMG-S00-B among them) may be published as they are.
  *
  * IMG-H01-A (homepage hero) shows a client's vessel with the client's name
  * visible on the wheelhouse, published on the user's explicit instruction
@@ -28,12 +31,6 @@
  * naming the client in the homepage vessel banner (home/Fleet.astro). That
  * covers that one block; no written permission is on file (CLAUDE.md §5.7),
  * so no other page text names them.
- *
- * Third-party images once supplied for S-02, S-03 and S-05 (stock, a journal
- * cover, a named institute's vessel) have been removed from the repo, not
- * just left unused: an imported image is emitted into the build even when
- * no page shows it. IMG-S02-C and IMG-S05-C are those sectors' heroes and
- * carry no visible branding; S-03 has no photography of its own yet.
  *
  * IMG-E00-A is a full-vessel cutaway CAD render, not a photograph, and its
  * ownership is unconfirmed — check it alongside the rest of the
@@ -47,22 +44,29 @@
  */
 import type { ImageMetadata } from 'astro';
 
-import s01a from '../assets/sectors/s01-equipment-a.jpg';
-import s01b from '../assets/sectors/s01-equipment-b.jpg';
-import s01c from '../assets/sectors/s01-deck-spread.jpg';
-import s02c from '../assets/sectors/s02-deck-installation.jpg';
-import s04a from '../assets/sectors/s04-equipment-a.jpg';
-import s04b from '../assets/sectors/s04-equipment-b.jpg';
-import s04c from '../assets/sectors/s04-equipment-c.jpg';
-import s04d from '../assets/sectors/s04-acquisition.jpg';
-import s04e from '../assets/sectors/s04-reel-deck.jpg';
-import s05c from '../assets/sectors/s05-instrument-deployment.jpg';
-import s06a from '../assets/sectors/s06-equipment-a.png';
-import s06b from '../assets/sectors/s06-rov-launch.webp';
-import s06c from '../assets/sectors/s06-dive-spread.jpg';
-import s07a from '../assets/sectors/s07-naval-vessel.webp';
-import s07b from '../assets/sectors/s07-lars-build-a.jpg';
-import s07c from '../assets/sectors/s07-lars-build-b.jpg';
+import s00a from '../assets/sectors/s00-a.jpg';
+import s00b from '../assets/sectors/s00-b.jpg';
+import s00d from '../assets/sectors/s00-d.png';
+import s00e from '../assets/sectors/s00-e.jpg';
+import s01a from '../assets/sectors/s01-a.jpg';
+import s01b from '../assets/sectors/s01-b.jpg';
+import s01c from '../assets/sectors/s01-c.jpg';
+import s01d from '../assets/sectors/s01-d.jpg';
+import s02a from '../assets/sectors/s02-a.jpg';
+import s02b from '../assets/sectors/s02-b.png';
+import s02c from '../assets/sectors/s02-c.jpg';
+import s03a from '../assets/sectors/s03-a.jpg';
+import s03b from '../assets/sectors/s03-b.png';
+import s03c from '../assets/sectors/s03-c.jpg';
+import s04a from '../assets/sectors/s04-a.jpg';
+import s04b from '../assets/sectors/s04-b.jpg';
+import s04c from '../assets/sectors/s04-c.jpg';
+import s05a from '../assets/sectors/s05-a.jpg';
+import s05b from '../assets/sectors/s05-b.jpg';
+import s05c from '../assets/sectors/s05-c.jpg';
+import s06a from '../assets/sectors/s06-a.jpg';
+import s06b from '../assets/sectors/s06-b.png';
+import s06c from '../assets/sectors/s06-c.png';
 
 import homeA from '../assets/home/home-fleet-vessel.jpg';
 import e00a from '../assets/equipment/e00-system-overview.jpg';
@@ -97,22 +101,29 @@ import l00a from '../assets/lifecycle/l00-deck-work.jpg';
 
 export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-H01-A': homeA,
+  'IMG-S00-A': s00a,
+  'IMG-S00-B': s00b,
+  'IMG-S00-D': s00d,
+  'IMG-S00-E': s00e,
   'IMG-S01-A': s01a,
   'IMG-S01-B': s01b,
   'IMG-S01-C': s01c,
+  'IMG-S01-D': s01d,
+  'IMG-S02-A': s02a,
+  'IMG-S02-B': s02b,
   'IMG-S02-C': s02c,
+  'IMG-S03-A': s03a,
+  'IMG-S03-B': s03b,
+  'IMG-S03-C': s03c,
   'IMG-S04-A': s04a,
   'IMG-S04-B': s04b,
   'IMG-S04-C': s04c,
-  'IMG-S04-D': s04d,
-  'IMG-S04-E': s04e,
+  'IMG-S05-A': s05a,
+  'IMG-S05-B': s05b,
   'IMG-S05-C': s05c,
   'IMG-S06-A': s06a,
   'IMG-S06-B': s06b,
   'IMG-S06-C': s06c,
-  'IMG-S07-A': s07a,
-  'IMG-S07-B': s07b,
-  'IMG-S07-C': s07c,
   'IMG-E00-A': e00a,
   'IMG-E00-B': e00b,
   'IMG-E02-A': e02a,

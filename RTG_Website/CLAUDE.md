@@ -12,13 +12,20 @@ Romanian-manufactured maker of heavy marine deck equipment: winches, launch and
 recovery systems, cable and pipe tensioners, deck cranes and hydraulic power
 units for offshore research, hydrographic survey and geotechnical vessels.
 
-- **70 pages** across **17 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
+- **69 pages** across **17 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
 - Designed in the UK, built and tested in Satu Mare, Romania. A family business in
   deck machinery since 1978; Romica Tie Group itself dates from 2003.
 - **Copy source:** `RTG_Website_Copy_Concise.docx` (Draft 1, October 2026) is the
   text for 52 of the 70 pages. Where it contradicts itself on a figure, the lower,
   datasheet-backed value is used: survey 300 to 4,000 m, and "since 1978" rather
   than "50 years".
+- **Restructure in progress (from 2026-11-30):** the site is being rebuilt from
+  RTG's new Canva deck, one section at a time, and nothing deploys until all
+  sections are done (`docs/HANDOFF-restructure.md`). Sectors are done: the
+  deck's text replaces the earlier sector copy entirely
+  (`docs/sectors-restructure.md`, `docs/adr/0001-sectors-follow-the-canva-deck.md`).
+  Other sections still carry the October copy. E-09's "Diver basket" card still
+  points at S-06, now Towing: fix it in the Equipment task, before any deploy.
 - **Equipment figures:** `src/data/equipment.ts` is generated from RTG's datasheet
   index workbook (`npm run equipment -- "<path>"`) and feeds the finder on the
   Equipment hub. The workbook holds client names, costs and component makes and
@@ -184,6 +191,7 @@ npm run dev        # local dev server
 npm run build      # static build to dist/, then both audits — a failed audit fails the build
 npm run strip-exif # remove camera metadata (GPS, device) from photos — run after adding any image
 npm run check      # astro + TypeScript diagnostics
+npm test           # the equipment finder's application filter
 npm run pagemap    # regenerate src/data/pages.ts from the workbook
 npm run equipment -- "<workbook>"  # regenerate src/data/equipment.ts from the datasheet index
 npm run audit      # SEO + content-protection gates — must pass before deploy
@@ -199,7 +207,7 @@ Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 |---|---|---|---|
 | `Home` | 1 | **Done** | Redesigned 2026-11-04 after the 3D was removed: the hoist line and spine were removed on 2026-11-05; restyled on 2026-11-05 in the concept file's flat-band style (see §7). Contract in `.impeccable/surfaces/src-pages-index-astro.md`. |
 | `Hub` | 11 | **Done** | Section landing pages. Sectors, Equipment, Winches, Proof, Resources… |
-| `Sector` | 7 | **Done** | S-01…S-07. The market the buyer identifies with. P1. |
+| `Sector` | 6 | **Done** | S-01…S-06, in the Canva deck's order: photo hero, two lists, uncaptioned photos, the equipment finder pre-selected by `finderApps`, proof bar. No intro buttons or closing contact section. |
 | `Product` | 10 | **Done** | Equipment detail with open Tier 1 spec tables. `Product` schema. P1. |
 | `Service` | 6 | **Done** | Lifecycle and contract-manufacturing services. |
 | `Tier` | 4 | **Done** | The four-tier scope ladder, C-01…C-04. |

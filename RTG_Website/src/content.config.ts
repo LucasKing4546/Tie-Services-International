@@ -155,6 +155,11 @@ const pages = defineCollection({
         .array(z.object({ value: z.string(), label: z.string(), accent: z.boolean().default(false) }))
         .default([]),
       media: z.array(imgBrief).default([]),
+      /** Sector template: the applications its equipment finder pre-selects.
+       *  The keys of EQUIPMENT_APPS (lib/equipment.ts). */
+      finderApps: z
+        .array(z.enum(['survey', 'geotech', 'seismic', 'rov', 'mooring', 'lift', 'cable']))
+        .default([]),
       /** Page ids resolved to cards via page() — used instead of hand-typed
        *  cards wherever the choice is editorial but the facts are the map's. */
       related: z.array(knownId('related')).default([]),
