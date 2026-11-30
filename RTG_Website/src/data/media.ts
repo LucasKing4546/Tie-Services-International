@@ -23,7 +23,10 @@
  * RTG's Canva deck. On 2026-11-30 the site owner confirmed that RTG has the
  * rights to the stock-looking ones, that those which had looked
  * AI-generated are real, and that the ones showing other branding
- * (IMG-S00-B among them) may be published as they are.
+ * (IMG-S00-F among them) may be published as they are. IMG-S00-F has had its
+ * white background cut away. IMG-S00-D, the overview's header, is upscaled
+ * four times with Real-ESRGAN from a 422 x 407 original, so its fine detail
+ * is partly generated; replace it if a larger original turns up.
  *
  * IMG-H01-A (homepage hero) shows a client's vessel with the client's name
  * visible on the wheelhouse, published on the user's explicit instruction
@@ -45,9 +48,9 @@
 import type { ImageMetadata } from 'astro';
 
 import s00a from '../assets/sectors/s00-a.jpg';
-import s00b from '../assets/sectors/s00-b.jpg';
-import s00d from '../assets/sectors/s00-d.png';
+import s00d from '../assets/sectors/s00-d.jpg';
 import s00e from '../assets/sectors/s00-e.jpg';
+import s00f from '../assets/sectors/s00-f.png';
 import s01a from '../assets/sectors/s01-a.jpg';
 import s01b from '../assets/sectors/s01-b.jpg';
 import s01c from '../assets/sectors/s01-c.jpg';
@@ -102,9 +105,9 @@ import l00a from '../assets/lifecycle/l00-deck-work.jpg';
 export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-H01-A': homeA,
   'IMG-S00-A': s00a,
-  'IMG-S00-B': s00b,
   'IMG-S00-D': s00d,
   'IMG-S00-E': s00e,
+  'IMG-S00-F': s00f,
   'IMG-S01-A': s01a,
   'IMG-S01-B': s01b,
   'IMG-S01-C': s01c,

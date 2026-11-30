@@ -51,7 +51,7 @@ Crop the slide numbers off _13 and _16.
 
 On 2026-11-30 the user confirmed that _02 ("EEL" logos and small maker plates), _03 (blue fin logo) and _06 ("LIBERTY" robot) may be published as they are.
 
-Changed on 2026-11-30 after the user saw the built page and rejected the six-photo row: the overview shows four photos: _04 behind the heading, _02 to the right of the paragraph section, _05 and _01 in a band between that section and the list (the user's layout, replacing a first attempt as a collage beside the heading). _03 and _06, the two on white backgrounds, are not used.
+Changed on 2026-11-30 after the user saw the built page (a six-photo row, then a collage, then a first version of this layout). The overview now shows: _04 behind the heading, upscaled four times with Real-ESRGAN (download approved by the user); _06 with its white background cut away, to the right of the paragraph section; _05 and _01 in a band between that section and the list. _02 and _03 are not used.
 
 ## Elsewhere
 - Update the homepage sector list, menus and links, and the Sectors overview.
