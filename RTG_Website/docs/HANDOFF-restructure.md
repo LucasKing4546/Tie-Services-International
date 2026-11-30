@@ -44,21 +44,14 @@ copy replacement, layout, buttons, closing contact section, captions, search,
 photos and web addresses. The user removed all intro buttons and closing contact
 sections for S; do not assume the same elsewhere.
 
-## Carried into section E
-1. The "Portable and containerised spreads" block at the end of Canva **page 3**
-   belongs to E, with photos `page-03_26` and `_27`.
-2. **E-09 must be fixed before deployment.** Its "Diver basket and personnel
-   handling" card points to `pageId: S-06`, which becomes Towing, salvage and
-   mooring. The user chose to leave E-09 alone until E.
-3. **Conflicting winch figure in the deck:** some text says winches
-   "240 kg to 100 t" and other text "240 kg to 48 t WLL". `CLAUDE.md` section 1
-   has 48 t. Ask the user.
-4. The user said "Equipment sector will be restructured".
-5. S changes the shared search (`EquipmentFinder.astro`) so sector pages can
-   pre-select several applications. The agreed rule is that the Equipment page
-   keeps behaving as before, until E decides otherwise.
-6. Search tags: lift 23, survey 23, seismic 16, geotechnical 14, ROV 5,
-   mooring 4, cable lay 3. 9 of the 12 A-frame/LARS designs have no tag.
+## Section E: built 2026-11-30
+- Decisions: `docs/equipment-restructure.md`; plan and texts:
+  `docs/equipment-plan.md`, `docs/equipment-seo-drafts.md`.
+- All items once carried from S into E are resolved there (Portable spreads block,
+  E-09 removed, winches 240 kg to 48 t, the shared search).
+- Equipment page IDs were renumbered, and the five winch type pages are gone:
+  link to `/equipment/winches/?winch=survey` (or geotech, seismic, rov, mooring).
+- Search tags: 9 of the 12 A-frame/LARS designs have no application tag.
 
 ## Reading Canva and the photos
 - `read-design` with `page_indices` gives a page's text. The text is flattened:
