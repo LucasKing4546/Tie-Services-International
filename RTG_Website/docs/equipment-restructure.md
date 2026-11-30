@@ -1,8 +1,8 @@
 # Task E: equipment pages restructure (decisions, 2026-11-30)
 
 **Status: confirmed by the user on 2026-11-30, including the search facets for
-DS63 (ROV, hydraulic) and the 10 Te unit (none beyond its range). No Equipment
-code changed. Plan: `docs/equipment-plan.md`.**
+DS63 (ROV, hydraulic) and the 10 Te unit (none beyond its range). Built on
+2026-11-30 from `docs/equipment-plan.md`.**
 
 Agreed in a question session. Source: Canva deck `DAHcNR8uI7M`, page 4, plus the
 "Portable and containerised spreads" block at the end of page 3.

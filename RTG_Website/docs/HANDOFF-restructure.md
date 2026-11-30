@@ -12,7 +12,7 @@ Canva: https://www.canva.com/design/DAHcNR8uI7M/6U9KsfAFh1IJ0uiREixklw/edit
 | Canva page | Section | Status |
 |---|---|---|
 | 3 | Sectors (S) | Built 2026-11-30 (see below) |
-| 4 | Equipment (E) | Plan and text drafts approved 2026-11-30; build starts once the Sectors changes are committed |
+| 4 | Equipment (E) | Built 2026-11-30 (`docs/equipment-restructure.md`) |
 | 5-6 | Lifecycle | Not started |
 | 7 | Manufacturing | Not started |
 | 2 + 9 | About us | Future section, ignore for now |

@@ -12,7 +12,7 @@ Romanian-manufactured maker of heavy marine deck equipment: winches, launch and
 recovery systems, cable and pipe tensioners, deck cranes and hydraulic power
 units for offshore research, hydrographic survey and geotechnical vessels.
 
-- **69 pages** across **17 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
+- **63 pages** (plus 93 hidden machine pages) across **17 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
 - Designed in the UK, built and tested in Satu Mare, Romania. A family business in
   deck machinery since 1978; Romica Tie Group itself dates from 2003.
 - **Copy source:** `RTG_Website_Copy_Concise.docx` (Draft 1, October 2026) is the
@@ -21,14 +21,22 @@ units for offshore research, hydrographic survey and geotechnical vessels.
   than "50 years".
 - **Restructure in progress (from 2026-11-30):** the site is being rebuilt from
   RTG's new Canva deck, one section at a time, and nothing deploys until all
-  sections are done (`docs/HANDOFF-restructure.md`). Sectors are done: the
-  deck's text replaces the earlier sector copy entirely
-  (`docs/sectors-restructure.md`, `docs/adr/0001-sectors-follow-the-canva-deck.md`).
-  Other sections still carry the October copy. E-09's "Diver basket" card still
-  points at S-06, now Towing: fix it in the Equipment task, before any deploy.
+  sections are done (`docs/HANDOFF-restructure.md`). Sectors and Equipment are
+  done: the deck's text replaces the earlier copy of both entirely
+  (`docs/sectors-restructure.md`, `docs/equipment-restructure.md`,
+  `docs/adr/0001-sectors-follow-the-canva-deck.md`). Other sections still carry
+  the October copy.
+- **Equipment:** an overview (E-00) and six ranges (E-01 Winches, E-02 Launch and
+  recovery, E-03 Cranes, E-04 Cable tensioners, E-05 Power units, E-06 Portable
+  spreads), each with the finder. Every one of the 93 standard designs has a
+  hidden machine page at `/equipment/designs/<number>/` (noindex, not in the
+  sitemap, not access-controlled). The five winch types are choices in the
+  finder, not pages.
 - **Equipment figures:** `src/data/equipment.ts` is generated from RTG's datasheet
-  index workbook (`npm run equipment -- "<path>"`) and feeds the finder on the
-  Equipment hub. The workbook holds client names, costs and component makes and
+  index workbook (`npm run equipment -- "<path>"`); `src/data/designs.js` adds
+  the two designs the index leaves out (DS63 and the 10 Te tensioner) and the 12
+  published spec tables. Its `family` field is a legacy grouping key, **not a
+  page id**: only `rangeOf`/`winchTypeOf` (`lib/finder-state.js`) read it. The workbook holds client names, costs and component makes and
   is never committed. The headline ranges follow it: winches 240 kg to 48 t,
   A-frames 5 to 40 Te (decided by the site owner on 2026-10-13).
 - Replaces a legacy PHP site that has no meta descriptions, no canonicals, no
@@ -124,10 +132,11 @@ architectural decision.
 ```
 src/
   data/pages.ts          AUTO-GENERATED from the workbook. Never hand-edit.
-  data/pages-extra.ts    Off-map pages the workbook doesn't cover (404).
+  data/pages-extra.ts    Off-map pages the workbook doesn't cover (404, machine pages).
+  data/designs.js        Machine page spec tables, and two designs not in equipment.ts.
   data/site.js           Host, nav, verified proof figures (PROOF, PROOF_DISPLAY).
   data/home.ts           Homepage content as data.
-  content.config.ts      The MDX frontmatter schema (Zod, .strict()) shared by all 70 pages.
+  content.config.ts      The MDX frontmatter schema (Zod, .strict()) shared by every MDX page.
   content/pages/*.mdx    Page bodies. Named after the page id, lower case.
   layouts/Base.astro     The entire <head>: title, meta, canonical, OG, JSON-LD.
   components/site/       Header, Footer.
@@ -172,7 +181,8 @@ naming the page id, if the body is missing), and dispatches on
 Template names not yet built (§4) point at `Fallback.astro` instead, so
 every workbook page always has a real URL — swapping a real template in
 later is a one-line change to the dispatcher's `TEMPLATES` map, not a
-routing change.
+routing change. The one other route is `pages/equipment/designs/[design].astro`,
+the 93 machine pages, built from design data rather than the page map.
 
 ### Rules
 
@@ -191,7 +201,7 @@ npm run dev        # local dev server
 npm run build      # static build to dist/, then both audits — a failed audit fails the build
 npm run strip-exif # remove camera metadata (GPS, device) from photos — run after adding any image
 npm run check      # astro + TypeScript diagnostics
-npm test           # the equipment finder's application filter
+npm test           # the equipment finder's filter rules and design data
 npm run pagemap    # regenerate src/data/pages.ts from the workbook
 npm run equipment -- "<workbook>"  # regenerate src/data/equipment.ts from the datasheet index
 npm run audit      # SEO + content-protection gates — must pass before deploy
@@ -206,9 +216,9 @@ Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 | Template | Pages | Status | Notes |
 |---|---|---|---|
 | `Home` | 1 | **Done** | Redesigned 2026-11-04 after the 3D was removed: the hoist line and spine were removed on 2026-11-05; restyled on 2026-11-05 in the concept file's flat-band style (see §7). Contract in `.impeccable/surfaces/src-pages-index-astro.md`. |
-| `Hub` | 11 | **Done** | Section landing pages. Sectors, Equipment, Winches, Proof, Resources… |
+| `Hub` | 9 | **Done** | Section landing pages. Sectors, Equipment, Winches, Proof, Resources… |
 | `Sector` | 6 | **Done** | S-01…S-06, in the Canva deck's order: photo hero, two lists, uncaptioned photos, the equipment finder pre-selected by `finderApps`, proof bar. No intro buttons or closing contact section. |
-| `Product` | 10 | **Done** | Equipment detail with open Tier 1 spec tables. `Product` schema. P1. |
+| `Product` | 6 | **Done** | The six equipment range pages (E-01…E-06): photo hero, four highlight figures, two lists, uncaptioned photos, the finder pre-selected by `finderRange`, proof bar. Spec tables now live on the machine pages. |
 | `Service` | 6 | **Done** | Lifecycle and contract-manufacturing services. |
 | `Tier` | 4 | **Done** | The four-tier scope ladder, C-01…C-04. |
 | `Form` | 8 | **Done** | Eight forms. See §5 — none of them have a backend yet. |
