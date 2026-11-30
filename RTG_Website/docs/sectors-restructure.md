@@ -21,7 +21,7 @@ Nothing deploys until the whole restructure (all tasks) is done.
 ## Layout
 - Canva sets content and structure only; the site keeps its look.
 - Sector page: heading and intro over one background photo (the current hero style, not side by side; corrected 2026-11-30); "What we supply" and "Key requirements"; other photos; equipment search (replaces "Related equipment"); figures strip; footer.
-- Sectors overview, in order: heading and intro; a four-photo collage beside the heading (changed from a row of six, see Photos); "Six market sectors, one engineering and manufacturing base" paragraph; the existing list of photo rows, now six (confirmed by the user on 2026-11-30; first recorded here as "scrolling cards"); figures strip; footer. No search.
+- Sectors overview, in order: heading and intro; four photos (see Photos): one behind the heading, one beside the next section, two in a band above the list; "Six market sectors, one engineering and manufacturing base" paragraph; the existing list of photo rows, now six (confirmed by the user on 2026-11-30; first recorded here as "scrolling cards"); figures strip; footer. No search.
 - No intro buttons and no closing contact section on the overview or sector pages. Search links and controls, site menu and footer stay.
 - No visible photo captions.
 
@@ -51,7 +51,7 @@ Crop the slide numbers off _13 and _16.
 
 On 2026-11-30 the user confirmed that _02 ("EEL" logos and small maker plates), _03 (blue fin logo) and _06 ("LIBERTY" robot) may be published as they are.
 
-Changed on 2026-11-30 after the user saw the built page and rejected the six-photo row: the overview shows four photos (page-03_05 and _01, then _02 and _04) as a collage beside the heading. _03 and _06, the two on white backgrounds, are not used.
+Changed on 2026-11-30 after the user saw the built page and rejected the six-photo row: the overview shows four photos: _04 behind the heading, _02 to the right of the paragraph section, _05 and _01 in a band between that section and the list (the user's layout, replacing a first attempt as a collage beside the heading). _03 and _06, the two on white backgrounds, are not used.
 
 ## Elsewhere
 - Update the homepage sector list, menus and links, and the Sectors overview.

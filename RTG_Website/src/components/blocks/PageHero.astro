@@ -39,6 +39,7 @@ const photo = media ? mediaFor(media.ref) : undefined;
       <Image
         src={photo}
         alt={media!.brief}
+        style={media!.position && `object-position:${media!.position}`}
         widths={[900, 1440, 2000, 2600]}
         sizes="100vw"
         loading="eager"
@@ -50,20 +51,15 @@ const photo = media ? mediaFor(media.ref) : undefined;
 
   <div class="wrap phero-in">
     {crumbs && <Breadcrumbs page={page} />}
-    <div class:list={{ 'phero-split': Astro.slots.has('aside') }}>
-      <div>
-        <h1 class="d-hero"><span class="rl"><span>{page.h1}</span></span></h1>
-        {lede && <p class="lede fu">{lede}</p>}
-        {ctas.length > 0 && (
-          <div class="phero-cta">
-            {ctas.map((c, i) => (
-              <a class={i === 0 ? 'btn b-red' : 'btn btn-o inv'} href={c.href}>{c.label}</a>
-            ))}
-          </div>
-        )}
+    <h1 class="d-hero"><span class="rl"><span>{page.h1}</span></span></h1>
+    {lede && <p class="lede fu">{lede}</p>}
+    {ctas.length > 0 && (
+      <div class="phero-cta">
+        {ctas.map((c, i) => (
+          <a class={i === 0 ? 'btn b-red' : 'btn btn-o inv'} href={c.href}>{c.label}</a>
+        ))}
       </div>
-      <slot name="aside" />
-    </div>
+    )}
   </div>
 
 </section>

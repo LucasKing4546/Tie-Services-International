@@ -192,15 +192,6 @@
   .mband-grid[data-shape="stack"] .mband-item:first-child{grid-row:auto}
 }
 
-/* ---------- photo collage beside a heading (Hub.astro, S-00) ---------- */
-.phero-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,540px);
-  align-items:center;column-gap:clamp(32px,5vw,80px);row-gap:40px}
-.pcollage{display:flex;gap:12px;align-items:flex-start;max-width:540px}
-.pcollage-col{display:flex;flex-direction:column;gap:12px;flex-basis:0;min-width:0}
-/* outranks .imgslot-shot's no-upscale cap: a tile must fill its column */
-.pcollage .pcollage-plate{width:100%;max-width:none}
-@media (max-width:1000px){.phero-split{grid-template-columns:minmax(0,1fr)}}
-
 /* ---------- index rows (IndexRows.astro) ----------
    A short list of destinations as a register. Replaces the scroll track
    wherever there are too few items to scroll — see the component's note. */

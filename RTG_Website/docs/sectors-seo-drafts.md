@@ -52,7 +52,7 @@ Internal notes in the workbook. No page displays them.
 
 | Page | Brief |
 |---|---|
-| S-00 | The four photos of the overview collage. |
+| S-00 | Subsea cable running across a sandy seabed (_04). |
 | S-01 | Red framed winch with spooling gear (_10). |
 | S-02 | Two green framed winches in a workshop (_12). |
 | S-03 | Large drum winch in a protective steel frame (_14). |

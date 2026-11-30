@@ -17,9 +17,8 @@
  * block in its workbook row; a hub that standard designs belong to (Winches,
  * Handling systems) lists them, as product pages do.
  *
- * A hub with more than one photograph (the Sectors overview, S-00) sets them
- * as a two-column collage beside the heading, uncropped and flush at top and
- * bottom, and runs its body at full width instead of beside a tall picture.
+ * A hub's first photograph in `media` sits beside its body; any others (the
+ * Sectors overview, S-00) follow as an uncaptioned band above the child list.
  */
 import { render } from 'astro:content';
 import { childrenOf, type PageMeta } from '@data/pages';
@@ -34,10 +33,9 @@ import ChildCards from '@components/blocks/ChildCards.astro';
 import EquipmentFinder from '@components/blocks/EquipmentFinder.astro';
 import FamilyDesigns from '@components/blocks/FamilyDesigns.astro';
 import FeatureRow from '@components/blocks/FeatureRow.astro';
+import MediaBand from '@components/blocks/MediaBand.astro';
 import Skeleton from '@components/blocks/Skeleton.astro';
 import PageEnding from '@components/blocks/PageEnding.astro';
-import ImageSlot from '@components/blocks/ImageSlot.astro';
-import { mediaFor } from '@data/media';
 import { mdxComponents } from '@lib/mdx';
 
 interface Props {
@@ -53,20 +51,6 @@ const children = childrenOf(page.slug);
 const extraCards = data.cards.map(cardFrom);
 
 const introMedia = data.media[0];
-
-// Two columns, the first half of the list and the second. Each column's width
-// is set from its photographs' own shapes, so both come out the same height
-// with nothing cropped.
-const hasCollage = data.media.length > 1;
-const half = Math.ceil(data.media.length / 2);
-const collage = (hasCollage ? [data.media.slice(0, half), data.media.slice(half)] : []).map((column) => ({
-  column,
-  // height of the column per unit of width, inverted; x100 keeps flex-grow above 1
-  grow: 100 / column.reduce((n, m) => {
-    const photo = mediaFor(m.ref);
-    return n + (photo ? photo.height / photo.width : 3 / 4);
-  }, 0),
-}));
 
 // Drawn empty (with the shoot brief) when no picture exists yet, same rule
 // the sector pages follow.
@@ -111,45 +95,28 @@ const jsonLdPage =
     media={data.hero.media}
     ctas={data.hero.ctas}
     updated={data.updated}
-  >
-    {hasCollage && (
-      <div class="pcollage fu" slot="aside">
-        {collage.map(({ column, grow }) => (
-          <div class="pcollage-col" style={`flex-grow:${grow.toFixed(3)}`}>
-            {column.map((m) => (
-              <ImageSlot ref={m.ref} brief={m.brief} class="pcollage-plate" eager sizes="(max-width: 700px) 50vw, 300px" />
-            ))}
-          </div>
-        ))}
-      </div>
-    )}
-  </PageHero>
+  />
 
   {/* A short intro gets the two-column treatment, opening line at display
       scale. A body with its own sections runs beside a tall picture instead
       — in two columns it would put one heading on the left and stack
       everything else on the right, leaving most of the screen empty. */}
-  {hasBody(entry) && hasCollage && (
-    <Section>
-      <Prose>
-        <Content components={mdxComponents} />
-      </Prose>
-    </Section>
-  )}
-  {hasBody(entry) && !hasCollage && isIntro(entry) && (
+  {hasBody(entry) && isIntro(entry) && (
     <Section tone="off">
       <Prose class="lead-para">
         <Content components={mdxComponents} />
       </Prose>
     </Section>
   )}
-  {hasBody(entry) && !hasCollage && !isIntro(entry) && (
+  {hasBody(entry) && !isIntro(entry) && (
     <FeatureRow media={tallSlot}>
       <Prose>
         <Content components={mdxComponents} />
       </Prose>
     </FeatureRow>
   )}
+
+  <MediaBand items={data.media.slice(1)} captions={false} tone="default" />
 
   {gridItems.length > 0 && (
     <ChildCards

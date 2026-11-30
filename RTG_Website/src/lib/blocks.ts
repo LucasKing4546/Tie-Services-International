@@ -38,6 +38,8 @@ export interface ImgBrief {
   ref: string;
   brief: string;
   ratio?: string;
+  /** Hero only: which part of the photograph the crop keeps. */
+  position?: string;
 }
 
 export type FieldType = 'text' | 'email' | 'tel' | 'number' | 'date' | 'textarea' | 'select' | 'file';
