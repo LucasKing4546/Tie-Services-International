@@ -1,6 +1,6 @@
 # Task E: draft browser titles, search descriptions, keywords and photo descriptions
 
-**Awaiting the user's approval.** Titles, descriptions and keywords use wording
+**Approved by the user on 2026-11-30.** Titles, descriptions and keywords use wording
 from Canva page 4 (and the Portable spreads block on page 3), with winches at 48 t.
 Photo descriptions say what each photo shows.
 
