@@ -38,6 +38,9 @@ export interface ImgBrief {
   ref: string;
   brief: string;
   ratio?: string;
+  /** A photograph with its background removed: beside text, it fills the
+   *  section's height with no frame (FeatureRow). */
+  cutout?: boolean;
   /** Hero only: which part of the photograph the crop keeps. */
   position?: string;
 }

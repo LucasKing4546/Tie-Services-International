@@ -42,6 +42,15 @@
   .frow-media .frow-plate{border-radius:20px;}
 }
 .frow-media:has(.frow-plate span,.frow-plate figcaption)::before{content:none}
+/* A cut-out picture sets the section's height: half the width, no frame, no
+   overhang, and only a small breathing space above and below. */
+@media (min-width:901px){
+  .sec.sec.frow.frow-cutout{padding-block:24px}
+  .sec.sec.frow.frow-cutout + .mband.mband{padding-top:24px}
+  .frow-cutout .frow-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+  .frow.frow-cutout .frow-media{position:static;margin:0}
+  .frow.frow-cutout .frow-media .frow-plate{width:100%;max-width:none;border-radius:0}
+}
 
 /* ---------- stats / proof bar ---------- */
 .stats{background:transparent;border:0;border-radius:0;gap:0;

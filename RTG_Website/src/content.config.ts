@@ -41,6 +41,8 @@ const imgBrief = z.object({
   brief: z.string(),
   /** CSS aspect-ratio, e.g. '4/3'. Defaults to 4/3 in ImageSlot.astro. */
   ratio: z.string().optional(),
+  /** Background removed; FeatureRow lets it fill the section's height. */
+  cutout: z.boolean().optional(),
   /** Hero only: CSS object-position, e.g. '50% 22%'. */
   position: z.string().regex(/^\d{1,3}% \d{1,3}%$/, 'position like "50% 22%"').optional(),
 });

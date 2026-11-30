@@ -24,9 +24,10 @@
  * rights to the stock-looking ones, that those which had looked
  * AI-generated are real, and that the ones showing other branding
  * (IMG-S00-F among them) may be published as they are. IMG-S00-F has had its
- * white background cut away. IMG-S00-D, the overview's header, is upscaled
- * four times with Real-ESRGAN from a 422 x 407 original, so its fine detail
- * is partly generated; replace it if a larger original turns up.
+ * white background cut away. It and IMG-S00-D, the overview's header, are
+ * upscaled with Real-ESRGAN from originals under 500 px wide, so their fine
+ * detail is partly generated (the maker's badge on IMG-S00-F is kept from the
+ * original pixels); replace them if larger originals turn up.
  *
  * IMG-H01-A (homepage hero) shows a client's vessel with the client's name
  * visible on the wheelhouse, published on the user's explicit instruction

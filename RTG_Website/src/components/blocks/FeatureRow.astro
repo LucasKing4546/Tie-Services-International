@@ -27,7 +27,7 @@ const { heading, media, reverse = false, tone = 'default', cta, id } = Astro.pro
 const toneClass = tone === 'off' ? 'off' : tone === 'navy' ? 'navy' : '';
 ---
 
-<section id={id} class:list={['sec', 'frow', toneClass, { 'frow-rev': reverse }]}>
+<section id={id} class:list={['sec', 'frow', toneClass, { 'frow-rev': reverse, 'frow-cutout': media?.cutout }]}>
   <div class="wrap frow-grid">
     <div class="frow-copy">
       {heading && <h2 class="d2"><span class="rl"><span>{heading}</span></span></h2>}
