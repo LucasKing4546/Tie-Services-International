@@ -21,7 +21,7 @@ Nothing deploys until the whole restructure (all tasks) is done.
 ## Layout
 - Canva sets content and structure only; the site keeps its look.
 - Sector page: heading and intro over one background photo (the current hero style, not side by side; corrected 2026-11-30); "What we supply" and "Key requirements"; other photos; equipment search (replaces "Related equipment"); figures strip; footer.
-- Sectors overview, in order: heading and intro; a four-photo collage beside the heading (changed from a row of six, see Photos); "Six market sectors, one engineering and manufacturing base" paragraph; the existing scrolling cards, now six; figures strip; footer. No search.
+- Sectors overview, in order: heading and intro; a four-photo collage beside the heading (changed from a row of six, see Photos); "Six market sectors, one engineering and manufacturing base" paragraph; the existing list of photo rows, now six (confirmed by the user on 2026-11-30; first recorded here as "scrolling cards"); figures strip; footer. No search.
 - No intro buttons and no closing contact section on the overview or sector pages. Search links and controls, site menu and footer stay.
 - No visible photo captions.
 
