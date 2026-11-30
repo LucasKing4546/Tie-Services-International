@@ -1,42 +1,44 @@
 ---
 /**
- * The equipment finder on the Equipment hub (E-00) and the sector pages:
- * search and filter every standard design that has a datasheet. Data is src/data/equipment.ts,
- * generated from RTG's datasheet index by scripts/build-equipment.mjs.
+ * The equipment finder on the Equipment pages and the sector pages: search and
+ * filter every standard design. Data is src/data/equipment.ts (generated from
+ * RTG's datasheet index by scripts/build-equipment.mjs) plus the two designs in
+ * src/data/designs.js.
  *
  * Every row is in the HTML, so with no JS the full list is still there and
  * the filter bar simply stays hidden. Filter state lives in the query
- * string (?type=winch&app=survey&wll=5), so any other page can link in
+ * string (?type=winch&winch=survey&wll=5), so any other page can link in
  * pre-filtered. A row ends in two links: the design's own machine page and a
  * request (datasheet or quotation) carrying its name.
  *
- * `apps` pre-selects applications (match any) without touching the address;
- * lib/finder-state.js holds those rules.
+ * `apps` (sector pages) pre-selects applications, match any; `range` (range
+ * pages) pre-selects an equipment range. Neither touches the address;
+ * lib/finder-state.js holds those rules. The winch type chips show only while
+ * the range is Winches.
  */
-import type { EquipmentType } from '@data/equipment';
 import { page } from '@data/pages';
 import {
   EQUIPMENT_APPS as APPS,
   EQUIPMENT_DRIVES as DRIVES,
   EQUIPMENT_LOADS as LOADS,
   DESIGNS,
+  EQUIPMENT_RANGES,
+  WINCH_TYPES,
   designTags,
 } from '@lib/equipment';
+import { rangeOf, winchTypeOf, type EquipmentRange } from '@lib/finder-state.js';
 import DesignRow from './DesignRow.astro';
 
 interface Props {
   apps?: readonly (keyof typeof APPS)[];
+  range?: EquipmentRange;
 }
-const { apps = [] } = Astro.props;
+const { apps = [], range } = Astro.props;
 
-const TYPES: Record<EquipmentType, string> = {
-  winch: 'Winches',
-  lars: 'A-frames and LARS',
-  hpu: 'Power units',
-  other: 'Tensioners, booms and other',
-};
+const RANGES = Object.fromEntries(Object.entries(EQUIPMENT_RANGES).map(([k, r]) => [k, r.label]));
 const GROUPS = [
-  { key: 'type', legend: 'Type', options: TYPES },
+  { key: 'type', legend: 'Range', options: RANGES },
+  { key: 'winch', legend: 'Winch type', options: WINCH_TYPES },
   { key: 'app', legend: 'Application', options: APPS },
   { key: 'drive', legend: 'Drive', options: DRIVES },
 ];
@@ -47,7 +49,7 @@ const FIRST = 12;
 const quote = page('X-03').slug;
 ---
 
-<section class="sec finder" id="finder" data-finder data-first={FIRST} data-apps={apps.join(' ')}>
+<section class="sec finder" id="finder" data-finder data-first={FIRST} data-apps={apps.join(' ')} data-range={range ?? ''}>
   <div class="wrap">
     <div class="sechd">
       <p class="mono red">Selector</p>
@@ -69,7 +71,7 @@ const quote = page('X-03').slug;
         <summary>Filters</summary>
         <div class="finder-more-in">
           {GROUPS.map((g) => (
-            <fieldset class="finder-group">
+            <fieldset class="finder-group" data-group={g.key} hidden={g.key === 'winch' && range !== 'winch'}>
               <legend>{g.legend}</legend>
               <div class="finder-chips">
                 <button type="button" class="finder-chip" data-key={g.key} data-value="" aria-pressed="true">All</button>
@@ -102,18 +104,23 @@ const quote = page('X-03').slug;
     <p class="finder-count mono" aria-live="polite" data-count>{DESIGNS.length} standard designs</p>
 
     <ul class="finder-list">
-      {DESIGNS.map((e) => (
+      {DESIGNS.map((e) => {
+        const kind = rangeOf(e);
+        const winch = winchTypeOf(e);
+        return (
         <DesignRow
           item={e}
           data-row
-          data-type={e.type}
+          data-type={kind}
+          data-winch={winch ?? ''}
           data-app={e.apps.join(' ')}
           data-drive={e.drive ?? ''}
           data-wll={e.wllKg ?? ''}
           data-cap={e.capM ?? ''}
-          data-text={`${e.code} ${e.name} ${TYPES[e.type]} ${designTags(e)}`.toLowerCase()}
+          data-text={`${e.code} ${e.name} ${RANGES[kind]} ${winch ? WINCH_TYPES[winch] : ''} ${designTags(e)}`.toLowerCase()}
         />
-      ))}
+        );
+      })}
     </ul>
 
     <p class="finder-empty" data-empty hidden>
@@ -127,7 +134,7 @@ const quote = page('X-03').slug;
 <script>
   import { tokens, initialApp, appMatches, appParam } from '@lib/finder-state.js';
 
-  const KEYS = ['q', 'type', 'app', 'drive', 'wll', 'cap'] as const;
+  const KEYS = ['q', 'type', 'winch', 'app', 'drive', 'wll', 'cap'] as const;
 
   const init = () => {
     const root = document.querySelector<HTMLElement>('[data-finder]');
@@ -140,6 +147,7 @@ const quote = page('X-03').slug;
     const empty = root.querySelector<HTMLElement>('[data-empty]')!;
     const more = root.querySelector<HTMLButtonElement>('[data-more]')!;
     const filters = root.querySelector<HTMLDetailsElement>('[data-filters]')!;
+    const winchGroup = root.querySelector<HTMLElement>('[data-group="winch"]')!;
     const first = Number(root.dataset.first);
     const field = (k: string) => form.elements.namedItem(k) as HTMLInputElement | HTMLSelectElement | null;
 
@@ -147,9 +155,12 @@ const quote = page('X-03').slug;
     const state = Object.fromEntries(KEYS.map((k) => [k, params.get(k) ?? ''])) as Record<(typeof KEYS)[number], string>;
     const offered = (k: string) => chips.filter((c) => c.dataset.key === k).map((c) => c.dataset.value!);
     // a link can carry any value: one no chip offers falls back to "All"
-    (['type', 'drive'] as const).forEach((k) => {
+    (['winch', 'drive'] as const).forEach((k) => {
       if (!offered(k).includes(state[k])) state[k] = '';
     });
+    const rangePreset = tokens(root.dataset.range!);
+    state.type = initialApp(params, rangePreset, offered('type'), 'type');
+    if (state.type !== 'winch') state.winch = '';
     const preset = tokens(root.dataset.apps!);
     state.app = initialApp(params, preset, offered('app'));
     let all = false;
@@ -159,6 +170,7 @@ const quote = page('X-03').slug;
       return (
         state.q.toLowerCase().split(/\s+/).every((w) => d.text!.includes(w)) &&
         (!state.type || d.type === state.type) &&
+        (!state.winch || d.winch === state.winch) &&
         appMatches(d.app!, state.app) &&
         (!state.drive || d.drive === state.drive) &&
         (!Number(state.wll) || Number(d.wll) >= Number(state.wll) * 1000) &&
@@ -173,6 +185,7 @@ const quote = page('X-03').slug;
         if (ok) n++;
         r.hidden = !ok || (!all && n > first);
       }
+      winchGroup.hidden = state.type !== 'winch';
       count.textContent = `${n} standard ${n === 1 ? 'design' : 'designs'}`;
       empty.hidden = n > 0;
       more.hidden = all || n <= first;
@@ -185,7 +198,10 @@ const quote = page('X-03').slug;
 
       const next = new URLSearchParams(location.search);
       KEYS.forEach((k) => {
-        const v = k === 'app' ? appParam(state.app, preset) : state[k] || null;
+        const v =
+          k === 'app' ? appParam(state.app, preset)
+          : k === 'type' ? appParam(state.type, rangePreset)
+          : state[k] || null;
         if (v === null) next.delete(k);
         else next.set(k, v);
       });
@@ -202,6 +218,7 @@ const quote = page('X-03').slug;
     });
     chips.forEach((c) => c.addEventListener('click', () => {
       state[c.dataset.key as 'type'] = c.dataset.value ?? '';
+      if (state.type !== 'winch') state.winch = '';
       all = false;
       render();
     }));

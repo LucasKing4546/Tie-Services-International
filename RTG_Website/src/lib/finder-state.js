@@ -10,12 +10,14 @@ export const tokens = (v) => v.split(' ').filter(Boolean);
 
 /**
  * The value on load: the link's, if it names one, else the page's preset.
+ * Used for the application filter and, with `key`, the equipment range.
  * @param {URLSearchParams} params
  * @param {readonly string[]} preset
  * @param {readonly string[]} valid values a chip offers; any other means All
+ * @param {string} [key] the query parameter
  */
-export function initialApp(params, preset, valid) {
-  const v = params.get('app');
+export function initialApp(params, preset, valid, key = 'app') {
+  const v = params.get(key);
   if (v === null) return preset.join(' ');
   return valid.includes(v) ? v : '';
 }

@@ -29,6 +29,17 @@ assert.equal(load('app=survey+geotech', preset), '', 'a link carries one chip va
 assert.equal(appParam('', preset), '');
 assert.equal(load('app=', preset), '');
 
+// The equipment range works the same way, under its own parameter.
+const RANGE = ['winch', 'lars', 'tensioner', 'hpu'];
+const loadRange = (query, own = []) => initialApp(new URLSearchParams(query), own, RANGE, 'type');
+assert.equal(loadRange('', ['winch']), 'winch');
+assert.equal(appParam(loadRange('', ['winch']), ['winch']), null, 'a range page leaves the address alone');
+assert.equal(appParam('', ['winch']), '', 'All is written as type=');
+assert.equal(loadRange('type=', ['winch']), '');
+assert.equal(loadRange('type=lars'), 'lars');
+assert.equal(loadRange('type=other'), '', 'the old Other type means All');
+assert.equal(loadRange('app=survey', ['hpu']), 'hpu');
+
 // Match any.
 assert.equal(appMatches('geotech lift', 'survey geotech'), true);
 assert.equal(appMatches('seismic', 'survey geotech'), false);

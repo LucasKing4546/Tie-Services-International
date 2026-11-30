@@ -86,7 +86,8 @@ const additionalProperty = (spec?.rows ?? [])
 
   {spec && (
     <>
-      <FeatureRow heading={spec.caption.replace(/(\d) (m|kg|Te|kW)\b/g, '$1 $2')} media={spec.media[0]} tone="off">
+      {/* \u00a0 keeps a figure and its unit on one line */}
+      <FeatureRow heading={spec.caption.replace(/(\d) (m|kg|Te|kW)\b/g, '$1\u00a0$2')} media={spec.media[0]} tone="off">
         {glance.length >= 2 && <StatsStrip items={glance} />}
         <SpecTable caption="Specification" rows={spec.rows} footnote={spec.footnote} />
         {spec.rows.some((r) => /first layer/i.test(r.k)) && (
