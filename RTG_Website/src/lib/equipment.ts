@@ -1,12 +1,35 @@
 /**
  * The standard-design vocabulary and helpers, shared by the finder
- * (EquipmentFinder.astro), the per-family lists (FamilyDesigns.astro) and
+ * (EquipmentFinder.astro), the machine pages (pages/equipment/designs/) and
  * the homepage form that links into the finder (FinderEntry.astro). The
  * label keys are the values the finder reads from the query string.
  */
-import { getCollection } from 'astro:content';
-import type { EquipmentApp, EquipmentDrive, EquipmentItem } from '@data/equipment';
+import { EQUIPMENT, type EquipmentApp, type EquipmentDrive, type EquipmentItem } from '@data/equipment';
+import { EXTRA, designSlug } from '@data/designs.js';
 import { page } from '@data/pages';
+import type { EquipmentRange, WinchType } from '@lib/finder-state.js';
+
+export { designSlug };
+
+/** Every standard design, in the generator's order: load, then capacity. */
+export const DESIGNS: EquipmentItem[] = [...EQUIPMENT, ...EXTRA].sort(
+  (a, b) => (a.wllKg ?? Infinity) - (b.wllKg ?? Infinity) || (a.capM ?? 0) - (b.capM ?? 0),
+);
+
+export const EQUIPMENT_RANGES: Record<EquipmentRange, { label: string; pageId: string }> = {
+  winch: { label: 'Winches', pageId: 'E-01' },
+  lars: { label: 'Launch and recovery systems', pageId: 'E-07' },
+  tensioner: { label: 'Cable tensioners', pageId: 'E-10' },
+  hpu: { label: 'Hydraulic power units', pageId: 'E-11' },
+};
+
+export const WINCH_TYPES: Record<WinchType, string> = {
+  geotech: 'Geotechnical and coring',
+  survey: 'Survey and oceanographic',
+  seismic: 'Seismic',
+  rov: 'ROV, tow and umbilical',
+  mooring: 'Mooring and utility',
+};
 
 export const EQUIPMENT_APPS: Record<EquipmentApp, string> = {
   survey: 'Survey',
@@ -32,47 +55,21 @@ export const EQUIPMENT_LOADS = [1, 5, 15, 30];
 export const formatLoad = (kg: number): string => (kg < 1000 ? `${kg} kg` : `${Number((kg / 1000).toFixed(2))} Te`);
 
 /** "Electric · Survey": a design's drive and duties, for the line under its name. */
-/** The three figure columns a design row can show (DesignRow.astro). */
-export type DesignFig = 'wll' | 'cap' | 'speed';
-
-/** The figure columns worth a family list: those at least half its designs
- *  have. Fewer than that and the column is mostly dashes. */
-export const familyFigs = (designs: EquipmentItem[]): DesignFig[] => {
-  const has: Record<DesignFig, (e: EquipmentItem) => unknown> = { wll: (e) => e.wllKg, cap: (e) => e.cap, speed: (e) => e.speed };
-  return (Object.keys(has) as DesignFig[]).filter((k) => designs.filter(has[k]).length * 2 >= designs.length);
-};
-
 export const designTags = (e: EquipmentItem): string =>
   [e.drive && EQUIPMENT_DRIVES[e.drive], ...e.apps.map((a) => EQUIPMENT_APPS[a])].filter(Boolean).join(' · ');
 
-/** The datasheet number a page cites: "DS38 and DS38A" is one design, DS38. */
-const designNumber = (e: EquipmentItem): string => e.code.split(' ')[0];
+/** The datasheet number a page cites: "DS38 and DS38A" is one design, DS38.
+ *  Empty for the one design that has none. */
+export const designNumber = (e: EquipmentItem): string => e.code.split(' ')[0];
 
-/** The id of a design's row in its family list (FamilyDesigns.astro). */
-export const designAnchor = (e: EquipmentItem): string => designNumber(e).toLowerCase();
+export const designPageId = (e: EquipmentItem): string => `D-${designSlug(e)}`;
 
-/** The datasheet request form, carrying this design's name (lib/forms.ts
- *  pre-fills the field). Never a file: datasheets stay gated (CLAUDE.md §5.3). */
-export const datasheetRequest = (e: EquipmentItem): string =>
-  `${page('R-01').slug}?equipment=${encodeURIComponent(`${e.code} ${e.name}`)}`;
+export const designHref = (e: EquipmentItem): string => `${page('E-00').slug}designs/${designSlug(e)}/`;
 
-/** Datasheet number -> the spec table published for it, as a link. Product.astro
- *  numbers a page's tables #config-1, #config-2... in frontmatter order. */
-export async function specTableLinks(): Promise<Map<string, string>> {
-  const links = new Map<string, string>();
-  for (const entry of await getCollection('pages')) {
-    entry.data.specs.forEach((s, i) => {
-      if (s.datasheet) links.set(s.datasheet, `${page(entry.data.pageId).slug}#config-${i + 1}`);
-    });
-  }
-  return links;
-}
-
-/** Where a design lives on the site: its own spec table if it has one, else
- *  its row in its family's list. Either way the link lands on the design. */
-export const designLink = (e: EquipmentItem, tables: Map<string, string>): { href: string; label: string } => {
-  const table = tables.get(designNumber(e));
-  return table
-    ? { href: table, label: 'View specification' }
-    : { href: `${page(e.family).slug}#${designAnchor(e)}`, label: 'View in family' };
-};
+/** The request form carrying this design's name (lib/forms.ts pre-fills the
+ *  field): a datasheet, or a quotation for a design with no datasheet number.
+ *  Never a file: datasheets stay gated (CLAUDE.md §5.3). */
+export const designRequest = (e: EquipmentItem): { href: string; label: string } => ({
+  href: `${page(e.code ? 'R-01' : 'X-03').slug}?equipment=${encodeURIComponent(`${e.code} ${e.name}`.trim())}`,
+  label: e.code ? 'Request datasheet' : 'Request a quotation',
+});

@@ -28,8 +28,12 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      // datasheet paths never appear; unfinished pages stay out until they're done
-      filter: (page) => !page.includes('/resources/datasheets/') && !unfinished.has(new URL(page).pathname),
+      // datasheet paths and the hidden machine pages never appear; unfinished
+      // pages stay out until they're done
+      filter: (page) =>
+        !page.includes('/resources/datasheets/') &&
+        !page.includes('/equipment/designs/') &&
+        !unfinished.has(new URL(page).pathname),
     }),
   ],
 });

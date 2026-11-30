@@ -62,15 +62,15 @@ export const SECTORS = [
 /** Equipment families — mirrors E-01…E-12. `ref` is a family photograph
  *  from @data/media; cranes and portable spreads have none yet. */
 export const EQUIPMENT = [
-  { title: 'Winches', ref: 'IMG-E02-G', href: '/equipment/winches/',
+  { title: 'Winches', ref: 'IMG-DS38-A', href: '/equipment/winches/',
     blurb: 'Geotechnical, survey, seismic, ROV and umbilical, mooring and utility; 240 kg to 48 t WLL.' },
-  { title: 'Launch & recovery systems', ref: 'IMG-E07-A', href: '/equipment/launch-recovery-systems/',
+  { title: 'Launch & recovery systems', ref: 'IMG-DS33-A', href: '/equipment/launch-recovery-systems/',
     blurb: 'A-frames and LARS, 5 to 40 Te WLL.' },
   { title: 'Cranes & lifting', href: '/equipment/cranes-lifting/',
     blurb: 'Knuckle boom, telescopic and utility cranes, and davits.' },
-  { title: 'Handling systems', ref: 'IMG-E10-A', href: '/equipment/handling-systems/',
+  { title: 'Handling systems', ref: 'IMG-10TE-A', href: '/equipment/handling-systems/',
     blurb: 'Cable and pipe tensioners, 5 to 20 Te.' },
-  { title: 'Power units', ref: 'IMG-E02-C', href: '/equipment/power-units/',
+  { title: 'Power units', ref: 'IMG-DS38-B', href: '/equipment/power-units/',
     blurb: 'Hydraulic power units built and flushed to a defined cleanliness class.' },
   { title: 'Portable & containerised', href: '/equipment/portable-containerised/',
     blurb: 'Self-contained spreads for chartered vessels.' },

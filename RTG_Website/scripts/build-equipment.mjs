@@ -46,7 +46,8 @@ const APPS = {
   'pipe and cable laying systems': 'cable', 'cable storage and cable spooler': 'cable',
 };
 
-/** Winch duty -> the family page that describes it. */
+/** Winch duty -> `family`, a legacy grouping key (these were once page ids)
+ *  that rangeOf/winchTypeOf in src/lib/finder-state.js read. */
 const WINCH_FAMILY = { geotech: 'E-02', survey: 'E-03', seismic: 'E-04', rov: 'E-05', mooring: 'E-06', lift: 'E-06', cable: 'E-10' };
 
 const text = (v) => (v == null ? '' : String(v).replace(/\s+/g, ' ').trim());
@@ -175,7 +176,7 @@ export interface EquipmentItem {
   cap: string | null;
   /** Line speed, m/min. */
   speed: number | null;
-  /** Page id of the family page describing this design. */
+  /** Legacy grouping key, read by rangeOf/winchTypeOf (lib/finder-state.js). */
   family: string;
 }
 

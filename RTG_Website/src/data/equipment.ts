@@ -19,7 +19,7 @@ export interface EquipmentItem {
   cap: string | null;
   /** Line speed, m/min. */
   speed: number | null;
-  /** Page id of the family page describing this design. */
+  /** Legacy grouping key, read by rangeOf/winchTypeOf (lib/finder-state.js). */
   family: string;
 }
 

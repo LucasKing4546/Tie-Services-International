@@ -1,0 +1,106 @@
+---
+/**
+ * A machine page: one per standard design, reached from the finder. Hidden
+ * (off the page map, so Base noindexes it; astro.config.mjs keeps it out of
+ * the sitemap) but not access-controlled. It shows only what the data holds:
+ * the key figures, plus a spec table and its photographs for the designs that
+ * have one (src/data/designs.js). No empty photo boxes, no contact band.
+ */
+import Base from '@layouts/Base.astro';
+import PageHero from '@components/blocks/PageHero.astro';
+import Section from '@components/blocks/Section.astro';
+import SpecTable from '@components/blocks/SpecTable.astro';
+import FeatureRow from '@components/blocks/FeatureRow.astro';
+import MediaBand from '@components/blocks/MediaBand.astro';
+import StatsStrip from '@components/blocks/StatsStrip.astro';
+import Icon from '@components/site/Icon.astro';
+import type { EquipmentItem } from '@data/equipment';
+import { SPECS } from '@data/designs.js';
+import { page } from '@data/pages';
+import { resolvePage } from '@lib/page';
+import { rangeOf, winchTypeOf } from '@lib/finder-state.js';
+import {
+  DESIGNS,
+  EQUIPMENT_APPS,
+  EQUIPMENT_DRIVES,
+  EQUIPMENT_RANGES,
+  WINCH_TYPES,
+  designNumber,
+  designPageId,
+  designRequest,
+  designSlug,
+  formatLoad,
+} from '@lib/equipment';
+
+export function getStaticPaths() {
+  return DESIGNS.map((item) => ({ params: { design: designSlug(item) }, props: { item } }));
+}
+
+interface Props {
+  item: EquipmentItem;
+}
+
+const { item } = Astro.props;
+const pageId = designPageId(item);
+const meta = resolvePage(pageId).p;
+const number = designNumber(item);
+const range = EQUIPMENT_RANGES[rangeOf(item)];
+const winchType = winchTypeOf(item);
+const spec = SPECS[designSlug(item)];
+const request = designRequest(item);
+
+const facts = [
+  { k: 'Datasheet', v: item.code },
+  { k: 'Range', v: range.label },
+  { k: 'Winch type', v: winchType ? WINCH_TYPES[winchType] : '' },
+  { k: 'Drive', v: item.drive ? EQUIPMENT_DRIVES[item.drive] : '' },
+  { k: 'Applications', v: item.apps.map((a) => EQUIPMENT_APPS[a]).join(', ') },
+  { k: 'Working load', v: item.wllKg ? formatLoad(item.wllKg) : '' },
+  { k: 'Cable capacity', v: item.cap ?? '' },
+  { k: 'Line speed', v: item.speed ? `${item.speed} m/min` : '' },
+].filter((f) => f.v);
+
+// Up to three headline figures from the spec table (load, one duty figure,
+// weight). Long values are skipped so the big type fits.
+const glance = [/working load limit|maximum tension/i, /cable capacity|line speed|linear speed|sea state/i, /dry weight/i]
+  .map((re) => spec?.rows.find((r) => re.test(r.k) && r.v !== 'TO SUPPLY' && r.v.length <= 14))
+  .filter((r) => r !== undefined)
+  .map((r) => ({ value: r.v, label: r.k, accent: false }));
+
+// Every published spec row becomes a schema.org additionalProperty, except TO
+// SUPPLY rows. No `offers`: a made-to-order machine has no price.
+const additionalProperty = (spec?.rows ?? [])
+  .filter((r) => r.v !== 'TO SUPPLY')
+  .map((r) => ({ '@type': 'PropertyValue', name: r.k, value: r.v }));
+---
+
+<Base
+  pageId={pageId}
+  jsonLdPage={{ category: range.label, ...(additionalProperty.length > 0 ? { additionalProperty } : {}) }}
+>
+  <PageHero page={meta} kicker={[number, range.label].filter(Boolean).join(' · ')} />
+
+  <Section>
+    <SpecTable caption="Key figures" rows={facts} />
+  </Section>
+
+  {spec && (
+    <>
+      <FeatureRow heading={spec.caption.replace(/(\d) (m|kg|Te|kW)\b/g, '$1 $2')} media={spec.media[0]} tone="off">
+        {glance.length >= 2 && <StatsStrip items={glance} />}
+        <SpecTable caption="Specification" rows={spec.rows} footnote={spec.footnote} />
+        {spec.rows.some((r) => /first layer/i.test(r.k)) && (
+          <p class="note-line">First layer is the innermost wrap of cable on the drum, top layer the outermost. Line pull falls and line speed rises as layers build.</p>
+        )}
+      </FeatureRow>
+      <MediaBand items={spec.media.slice(1)} captions={false} tone="off" />
+    </>
+  )}
+
+  <Section size="sm">
+    <p class="phero-cta">
+      <a class="btn b-red" href={request.href}>{request.label} <Icon name="arrow" /></a>
+      <a class="btn btn-o" href={`${page(range.pageId).slug}#finder`}>Back to the search: {range.label}</a>
+    </p>
+  </Section>
+</Base>

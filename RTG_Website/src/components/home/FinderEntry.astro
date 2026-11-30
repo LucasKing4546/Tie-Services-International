@@ -5,15 +5,14 @@
  * /equipment/#finder already filtered with no script of its own. Rendered
  * inside the homepage's Equipment section, under its rows.
  */
-import { EQUIPMENT } from '@data/equipment';
 import { page } from '@data/pages';
-import { EQUIPMENT_APPS, EQUIPMENT_LOADS } from '@lib/equipment';
+import { DESIGNS, EQUIPMENT_APPS, EQUIPMENT_LOADS } from '@lib/equipment';
 ---
 <div class="fentry">
   <div class="fentry-in">
     <div>
       <h3 class="fentry-h">Know the duty? Find the design.</h3>
-      <p class="fentry-lede">{EQUIPMENT.length} standard designs with a datasheet, by application, working load and cable capacity.</p>
+      <p class="fentry-lede">{DESIGNS.length} standard designs, by application, working load and cable capacity.</p>
     </div>
     <form class="fentry-form" action={`${page('E-00').slug}#finder`} method="get">
       <div class="field">

@@ -1,6 +1,8 @@
-// The equipment finder's application filter: `npm test`.
+// The equipment finder's filter rules and design data: `npm test`.
 import assert from 'node:assert/strict';
-import { initialApp, appMatches, appParam } from '../src/lib/finder-state.js';
+import { readFileSync } from 'node:fs';
+import { initialApp, appMatches, appParam, rangeOf, winchTypeOf } from '../src/lib/finder-state.js';
+import { EXTRA, SPECS, designSlug } from '../src/data/designs.js';
 
 const VALID = ['survey', 'geotech', 'seismic', 'rov'];
 const load = (query, preset = []) => initialApp(new URLSearchParams(query), preset, VALID);
@@ -32,5 +34,21 @@ assert.equal(appMatches('geotech lift', 'survey geotech'), true);
 assert.equal(appMatches('seismic', 'survey geotech'), false);
 assert.equal(appMatches('', 'survey'), false);
 assert.equal(appMatches('', ''), true);
+
+// Every design lands in one range and has its own machine page address.
+const generated = readFileSync(new URL('../src/data/equipment.ts', import.meta.url), 'utf8')
+  .split(/\r?\n/)
+  .flatMap((l) => (/^ {2}\{.*\},$/.test(l) ? [JSON.parse(l.trim().slice(0, -1))] : []));
+const designs = [...generated, ...EXTRA];
+const count = (list, key) => list.reduce((n, e) => ((n[key(e)] = (n[key(e)] ?? 0) + 1), n), {});
+assert.equal(designs.length, 93);
+assert.deepEqual(count(designs, rangeOf), { winch: 68, lars: 18, tensioner: 3, hpu: 4 });
+const winches = designs.filter((e) => rangeOf(e) === 'winch');
+assert.deepEqual(count(winches, (e) => winchTypeOf(e) ?? 'none'), { geotech: 9, survey: 20, seismic: 7, rov: 3, mooring: 26, none: 3 });
+assert.deepEqual(winches.filter((e) => !winchTypeOf(e)).map((e) => e.code).sort(), ['DS07', 'DS15', 'DS49A']);
+const slugs = designs.map(designSlug);
+assert.equal(new Set(slugs).size, slugs.length, 'two designs share an address');
+assert.equal(Object.keys(SPECS).length, 12);
+for (const slug of Object.keys(SPECS)) assert.ok(slugs.includes(slug), `spec table without a design: ${slug}`);
 
 console.log('finder: ok');

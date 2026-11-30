@@ -75,32 +75,31 @@ import s06c from '../assets/sectors/s06-c.png';
 import homeA from '../assets/home/home-fleet-vessel.jpg';
 import e00a from '../assets/equipment/e00-system-overview.jpg';
 import e00b from '../assets/equipment/e00-deck-spread.jpg';
-import e02a from '../assets/equipment/e02-winch-drum.jpg';
-import e02b from '../assets/equipment/e02-deployment-frame.jpg';
-import e02c from '../assets/equipment/e02-hpu.jpg';
-import e02d from '../assets/equipment/e02-ds01-guarded.jpg';
-import e02e from '../assets/equipment/e02-ds01-panel.jpg';
-import e02f from '../assets/equipment/e02-ds38-hpu-b.jpg';
-import e02g from '../assets/equipment/e02-ds38-winch.jpg';
-import e03a from '../assets/equipment/e03-compact-winch.jpg';
-import e03b from '../assets/equipment/e03-ds83-unit.jpg';
-import e03c from '../assets/equipment/e03-ds83-pair.jpg';
-import e04a from '../assets/equipment/e04-ds11-overall.jpg';
-import e04b from '../assets/equipment/e04-ds11-drive.jpg';
-import e04c from '../assets/equipment/e04-ds11-detail.jpg';
-import e05a from '../assets/equipment/e05-umbilical-winch.jpg';
-import e05b from '../assets/equipment/e05-ds63-aframe.jpg';
-import e06a from '../assets/equipment/e06-mooring-winch.jpg';
-import e06b from '../assets/equipment/e06-ds80-side.jpg';
-import e06c from '../assets/equipment/e06-ds74-a.jpg';
-import e06d from '../assets/equipment/e06-ds74-b.jpg';
-import e06e from '../assets/equipment/e06-ds74-c.jpg';
-import e07a from '../assets/equipment/e07-aframe-deployment.jpg';
-import e07b from '../assets/equipment/e07-ds96-a.jpg';
-import e07c from '../assets/equipment/e07-ds96-b.jpg';
-import e07d from '../assets/equipment/e07-ds96-c.jpg';
-import e10a from '../assets/equipment/e10-tracks-gripping.jpg';
-import e10b from '../assets/equipment/e10-skid-hpu.jpg';
+import ds01b from '../assets/designs/ds01-b.jpg';
+import ds61a from '../assets/designs/ds61-a.jpg';
+import ds38b from '../assets/designs/ds38-b.jpg';
+import ds01a from '../assets/designs/ds01-a.jpg';
+import ds01c from '../assets/designs/ds01-c.jpg';
+import ds38c from '../assets/designs/ds38-c.jpg';
+import ds38a from '../assets/designs/ds38-a.jpg';
+import ds83c from '../assets/designs/ds83-c.jpg';
+import ds83a from '../assets/designs/ds83-a.jpg';
+import ds83b from '../assets/designs/ds83-b.jpg';
+import ds11a from '../assets/designs/ds11-a.jpg';
+import ds11b from '../assets/designs/ds11-b.jpg';
+import ds11c from '../assets/designs/ds11-c.jpg';
+import ds63a from '../assets/designs/ds63-a.jpg';
+import ds63b from '../assets/designs/ds63-b.jpg';
+import ds80a from '../assets/designs/ds80-a.jpg';
+import ds74a from '../assets/designs/ds74-a.jpg';
+import ds74b from '../assets/designs/ds74-b.jpg';
+import ds74c from '../assets/designs/ds74-c.jpg';
+import ds33a from '../assets/designs/ds33-a.jpg';
+import ds96a from '../assets/designs/ds96-a.jpg';
+import ds96b from '../assets/designs/ds96-b.jpg';
+import ds96c from '../assets/designs/ds96-c.jpg';
+import te10a from '../assets/designs/10-te-cable-tensioner-a.jpg';
+import te10b from '../assets/designs/10-te-cable-tensioner-b.jpg';
 import l00a from '../assets/lifecycle/l00-deck-work.jpg';
 
 export const MEDIA: Record<string, ImageMetadata> = {
@@ -130,32 +129,31 @@ export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-S06-C': s06c,
   'IMG-E00-A': e00a,
   'IMG-E00-B': e00b,
-  'IMG-E02-A': e02a,
-  'IMG-E02-B': e02b,
-  'IMG-E02-C': e02c,
-  'IMG-E02-D': e02d,
-  'IMG-E02-E': e02e,
-  'IMG-E02-F': e02f,
-  'IMG-E02-G': e02g,
-  'IMG-E03-A': e03a,
-  'IMG-E03-B': e03b,
-  'IMG-E03-C': e03c,
-  'IMG-E04-A': e04a,
-  'IMG-E04-B': e04b,
-  'IMG-E04-C': e04c,
-  'IMG-E05-A': e05a,
-  'IMG-E05-B': e05b,
-  'IMG-E06-A': e06a,
-  'IMG-E06-B': e06b,
-  'IMG-E06-C': e06c,
-  'IMG-E06-D': e06d,
-  'IMG-E06-E': e06e,
-  'IMG-E07-A': e07a,
-  'IMG-E07-B': e07b,
-  'IMG-E07-C': e07c,
-  'IMG-E07-D': e07d,
-  'IMG-E10-A': e10a,
-  'IMG-E10-B': e10b,
+  'IMG-DS01-B': ds01b,
+  'IMG-DS61-A': ds61a,
+  'IMG-DS38-B': ds38b,
+  'IMG-DS01-A': ds01a,
+  'IMG-DS01-C': ds01c,
+  'IMG-DS38-C': ds38c,
+  'IMG-DS38-A': ds38a,
+  'IMG-DS83-C': ds83c,
+  'IMG-DS83-A': ds83a,
+  'IMG-DS83-B': ds83b,
+  'IMG-DS11-A': ds11a,
+  'IMG-DS11-B': ds11b,
+  'IMG-DS11-C': ds11c,
+  'IMG-DS63-A': ds63a,
+  'IMG-DS63-B': ds63b,
+  'IMG-DS80-A': ds80a,
+  'IMG-DS74-A': ds74a,
+  'IMG-DS74-B': ds74b,
+  'IMG-DS74-C': ds74c,
+  'IMG-DS33-A': ds33a,
+  'IMG-DS96-A': ds96a,
+  'IMG-DS96-B': ds96b,
+  'IMG-DS96-C': ds96c,
+  'IMG-10TE-A': te10a,
+  'IMG-10TE-B': te10b,
   'IMG-L00-A': l00a,
 };
 

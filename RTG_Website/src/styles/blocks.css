@@ -742,9 +742,6 @@ table.spec .gap{text-transform:uppercase;letter-spacing:.1em;font-size:.8em}
 .finder-list li{display:grid;grid-template-columns:72px minmax(0,2fr) repeat(3,minmax(0,.8fr)) minmax(0,1.1fr);
   gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule)}
 /* A family list shows only the figure columns its designs have (familyFigs). */
-.finder-list[data-figs="2"] li{grid-template-columns:72px minmax(0,2fr) repeat(2,minmax(0,.8fr)) minmax(0,1.1fr)}
-.finder-list[data-figs="1"] li{grid-template-columns:72px minmax(0,2.8fr) minmax(0,.8fr) minmax(0,1.1fr)}
-.finder-list[data-figs="0"] li{grid-template-columns:72px minmax(0,3.6fr) minmax(0,1.1fr)}
 .finder-code{color:var(--ink)}
 .finder-name{font-family:var(--f-d);font-weight:700;font-size:17px;letter-spacing:-.015em;line-height:1.25;color:var(--ink)}
 .finder-fig{font-family:var(--f-m);font-size:14px;color:var(--ink)}
@@ -773,8 +770,6 @@ table.spec .gap{text-transform:uppercase;letter-spacing:.1em;font-size:.8em}
 /* unmistakable: the list is full of rows with the same name */
 .finder-list li:target{background:rgba(255,255,255,.1);outline:1px solid var(--ink);outline-offset:-1px;
   border-radius:12px;padding-inline:16px}
-.fam .sechd .lede a{color:var(--ink)}
-.fam .btn{margin-top:0}
 table.spec .spec-opt{display:block}
 @media (max-width:900px){
   /* three lines a row: name, the datasheet number with its tags, the figures

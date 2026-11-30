@@ -19,7 +19,6 @@ import { hasBody } from '@lib/content';
 import Base from '@layouts/Base.astro';
 import PageHero from '@components/blocks/PageHero.astro';
 import Section from '@components/blocks/Section.astro';
-import FamilyDesigns from '@components/blocks/FamilyDesigns.astro';
 import Prose from '@components/blocks/Prose.astro';
 import SpecTable from '@components/blocks/SpecTable.astro';
 import FeatureRow from '@components/blocks/FeatureRow.astro';
@@ -150,8 +149,6 @@ const datasheetHref = datasheetPage ? `${datasheetPage.slug}?equipment=${encodeU
   {data.draft && data.specs.length === 0 && (
     <Skeleton label="Specification table" kind="split" count={4} />
   )}
-
-  <FamilyDesigns page={page} />
 
   <PageEnding page={page} proofBar cta={data.cta} draft={data.draft} outline={data.outline} />
 </Base>

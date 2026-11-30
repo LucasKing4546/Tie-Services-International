@@ -7,22 +7,20 @@
  * Every row is in the HTML, so with no JS the full list is still there and
  * the filter bar simply stays hidden. Filter state lives in the query
  * string (?type=winch&app=survey&wll=5), so any other page can link in
- * pre-filtered. A row ends in two links: where the design lives on the site
- * (its own spec table, or its row in its family's list) and a datasheet
- * request carrying its name.
+ * pre-filtered. A row ends in two links: the design's own machine page and a
+ * request (datasheet or quotation) carrying its name.
  *
  * `apps` pre-selects applications (match any) without touching the address;
  * lib/finder-state.js holds those rules.
  */
-import { EQUIPMENT, type EquipmentType } from '@data/equipment';
+import type { EquipmentType } from '@data/equipment';
 import { page } from '@data/pages';
 import {
   EQUIPMENT_APPS as APPS,
   EQUIPMENT_DRIVES as DRIVES,
   EQUIPMENT_LOADS as LOADS,
-  designLink,
+  DESIGNS,
   designTags,
-  specTableLinks,
 } from '@lib/equipment';
 import DesignRow from './DesignRow.astro';
 
@@ -47,7 +45,6 @@ const CAPACITIES = [500, 1500, 3000];
 const FIRST = 12;
 
 const quote = page('X-03').slug;
-const tables = await specTableLinks();
 ---
 
 <section class="sec finder" id="finder" data-finder data-first={FIRST} data-apps={apps.join(' ')}>
@@ -56,7 +53,7 @@ const tables = await specTableLinks();
       <p class="mono red">Selector</p>
       <h2 class="d3"><span class="rl"><span>Find a standard design</span></span></h2>
       <p class="lede">
-        {EQUIPMENT.length} designs with a datasheet. Every one can be adapted to the vessel, or we design from the duty.
+        {DESIGNS.length} designs. Every one can be adapted to the vessel, or we design from the duty.
       </p>
     </div>
 
@@ -102,13 +99,12 @@ const tables = await specTableLinks();
       </details>
     </form>
 
-    <p class="finder-count mono" aria-live="polite" data-count>{EQUIPMENT.length} standard designs</p>
+    <p class="finder-count mono" aria-live="polite" data-count>{DESIGNS.length} standard designs</p>
 
     <ul class="finder-list">
-      {EQUIPMENT.map((e) => (
+      {DESIGNS.map((e) => (
         <DesignRow
           item={e}
-          view={designLink(e, tables)}
           data-row
           data-type={e.type}
           data-app={e.apps.join(' ')}

@@ -15,6 +15,8 @@ import Waterline from '@components/site/Waterline.astro';
 interface Props {
   page: PageMeta;
   eyebrow?: string;
+  /** A line shown above the heading (a machine page's number and range). */
+  kicker?: string;
   lede?: string;
   ctas?: Link[];
   media?: ImgBrief;
@@ -23,7 +25,7 @@ interface Props {
   updated?: Date;
 }
 
-const { page, eyebrow, lede, ctas = [], media, crumbs = true } = Astro.props;
+const { page, eyebrow, kicker, lede, ctas = [], media, crumbs = true } = Astro.props;
 
 const photo = media ? mediaFor(media.ref) : undefined;
 ---
@@ -51,6 +53,7 @@ const photo = media ? mediaFor(media.ref) : undefined;
 
   <div class="wrap phero-in">
     {crumbs && <Breadcrumbs page={page} />}
+    {kicker && <p class="mono">{kicker}</p>}
     <h1 class="d-hero"><span class="rl"><span>{page.h1}</span></span></h1>
     {lede && <p class="lede fu">{lede}</p>}
     {ctas.length > 0 && (

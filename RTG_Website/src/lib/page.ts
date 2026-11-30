@@ -1,6 +1,6 @@
 /**
  * Resolves a page id against the workbook first, then the off-map records
- * (currently just 404). Base.astro uses this instead of calling page()
+ * (404 and the machine pages). Base.astro uses this instead of calling page()
  * directly so it can tell the two apart and force noindex on off-map pages.
  */
 import { page as lookupPage, type PageMeta } from '@data/pages';
@@ -10,7 +10,7 @@ const BY_ID = new Map(OFF_MAP_PAGES.map((p) => [p.id, p]));
 
 export interface ResolvedPage {
   p: PageMeta;
-  /** True for pages outside the Page Map workbook (e.g. 404) — always noindex. */
+  /** True for pages outside the Page Map workbook (404, machine pages) — always noindex. */
   offMap: boolean;
 }
 
