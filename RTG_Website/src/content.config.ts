@@ -25,6 +25,8 @@ const card = z
     href: sitePath.optional(),
     meta: z.string().optional(),
     cta: z.string().optional(),
+    /** Photograph for this card, instead of the target page's own. */
+    ref: z.string().optional(),
   })
   .superRefine((c, ctx) => {
     if (!c.pageId && !(c.title && c.href)) {
@@ -47,8 +49,8 @@ const imgBrief = z.object({
   position: z.string().regex(/^\d{1,3}% \d{1,3}%$/, 'position like "50% 22%"').optional(),
 });
 
-/** One spec table. Templates render several on a Product page with more than
- *  one configuration (E-07 launch and recovery systems, for instance). */
+/** One spec table. A page can carry several, one per item
+ *  (a certifications page, for instance). */
 const specTable = z.object({
   caption: z.string().default('Representative specification'),
   /** Short name for the jump link above the tables, when the caption up to
@@ -156,7 +158,7 @@ const pages = defineCollection({
         .default([]),
       faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
       stats: z
-        .array(z.object({ value: z.string(), label: z.string(), accent: z.boolean().default(false) }))
+        .array(z.object({ value: z.string(), label: z.string().default(''), accent: z.boolean().default(false) }))
         .default([]),
       media: z.array(imgBrief).default([]),
       /** Sector template: the applications its equipment finder pre-selects.
@@ -164,6 +166,9 @@ const pages = defineCollection({
       finderApps: z
         .array(z.enum(['survey', 'geotech', 'seismic', 'rov', 'mooring', 'lift', 'cable']))
         .default([]),
+      /** Product (equipment range) template: the range its finder pre-selects.
+       *  Absent for a range with no standard design. */
+      finderRange: z.enum(['winch', 'lars', 'tensioner', 'hpu']).optional(),
       /** Page ids resolved to cards via page() — used instead of hand-typed
        *  cards wherever the choice is editorial but the facts are the map's. */
       related: z.array(knownId('related')).default([]),
@@ -199,15 +204,6 @@ const pages = defineCollection({
           // '#' until a backend exists; only ever a same-site path, so a
           // pasted value can't send enquiry data to another host
           action: z.union([z.literal('#'), sitePath]).default('#'),
-        })
-        .optional(),
-
-      /** Product template. */
-      product: z
-        .object({
-          category: z.string().optional(),
-          drive: z.array(z.string()).default([]),
-          datasheetPageId: knownId('product.datasheetPageId').default('R-01'),
         })
         .optional(),
 

@@ -1,33 +1,26 @@
 ---
 /**
- * The Product template — equipment detail pages (winches, LARS, cranes,
- * power units...). Composition: hero (heading, one-line intro, two buttons)
- * -> the body's short feature lists in two columns -> one row per
- * configuration, its photograph beside its own spec table -> buttons and
- * the standard band.
- *
- * Deliberately short, like Sector.astro: the copy is a list a buyer checks
- * against a specification. The "full datasheet on request" line is each
- * table's footnote, and the datasheet request itself is the sticky bar, so
- * there is no separate datasheet section.
+ * The Product template: the six equipment range pages (E-01 to E-06).
+ * Composition, from the Canva deck: heading and intro over one photograph ->
+ * the four highlight figures -> the body's two headed lists in two columns ->
+ * the other photographs, uncaptioned -> the equipment finder, pre-selected to
+ * the range -> the figures strip. No intro buttons and no closing contact
+ * section (docs/equipment-restructure.md). Cranes and Portable have no
+ * standard design, so their finder starts with nothing selected.
  */
-import Icon from '@components/site/Icon.astro';
 import { render } from 'astro:content';
-import { page as lookupPage, type PageMeta } from '@data/pages';
+import type { PageMeta } from '@data/pages';
 import type { PageEntry } from '@lib/blocks';
 import { hasBody } from '@lib/content';
 import Base from '@layouts/Base.astro';
 import PageHero from '@components/blocks/PageHero.astro';
 import Section from '@components/blocks/Section.astro';
 import Prose from '@components/blocks/Prose.astro';
-import SpecTable from '@components/blocks/SpecTable.astro';
-import FeatureRow from '@components/blocks/FeatureRow.astro';
-import MediaBand from '@components/blocks/MediaBand.astro';
 import StatsStrip from '@components/blocks/StatsStrip.astro';
-import Skeleton from '@components/blocks/Skeleton.astro';
+import MediaBand from '@components/blocks/MediaBand.astro';
+import EquipmentFinder from '@components/blocks/EquipmentFinder.astro';
 import PageEnding from '@components/blocks/PageEnding.astro';
 import { mdxComponents } from '@lib/mdx';
-import { mediaFor } from '@data/media';
 
 interface Props {
   page: PageMeta;
@@ -38,68 +31,22 @@ const { page, entry } = Astro.props;
 const { data } = entry;
 const { Content } = await render(entry);
 
-// Every published spec row becomes a schema.org additionalProperty — except
-// TO SUPPLY rows, which render <Gap> on the page and have nothing confirmed
-// to publish either. Deliberately no `offers`: a made-to-order machine has
-// no price, and inventing one to chase a rich result is the brochure
-// behaviour CLAUDE.md forbids.
-// With several configurations the caption is prefixed so identical row names don't collide.
-const additionalProperty = data.specs.flatMap((s) =>
-  s.rows
-    .filter((r) => r.v !== 'TO SUPPLY')
-    .map((r) => ({
-      '@type': 'PropertyValue',
-      name: data.specs.length > 1 ? `${s.caption}: ${r.k}` : r.k,
-      value: r.v,
-    })),
-);
-
-// Up to three headline figures per configuration (load, one duty figure,
-// weight), taken from its own table. Long values are skipped so the big type fits.
-const glance = (rows: { k: string; v: string }[]) =>
-  [/working load limit|maximum tension/i, /cable capacity|line speed|linear speed|sea state/i, /dry weight/i]
-    .map((re) => rows.find((r) => re.test(r.k) && r.v !== 'TO SUPPLY' && r.v.length <= 14))
-    .filter((r): r is { k: string; v: string } => Boolean(r))
-    .map((r) => ({ value: r.v, label: r.k, accent: false }));
-
-const datasheetPage = data.product?.datasheetPageId ? lookupPage(data.product.datasheetPageId) : undefined;
-// Carries this product's name into R-01's "Equipment" field so the visitor
-// never has to retype it — see lib/forms.ts's generic name-matched prefill.
-// The page name, not the h1: an h1 may be a claim ("A-frames and LARS rated
-// to 3.9 m Hs") rather than something to file a request under.
-const datasheetLabel =
-  data.hero.ctas.find((c) => datasheetPage && c.href.startsWith(datasheetPage.slug))?.label ?? 'Request the datasheet';
-// Each photo shows once per page. The MDX lists a configuration's photos
-// independently, so the hero shot is often its first one and a two-photo
-// page (E-10) would cycle the same pair five times. Drop anything already
-// shown above; a configuration left with none gets a full-width copy row.
-const seen = new Set([data.hero.media?.ref]);
-// An upright shot goes beside the spec table, whose tall column suits it;
-// left for the band below, it stands alone at near-full height (E-06).
-const upright = (ref: string) => { const p = mediaFor(ref); return !!p && p.width / p.height < 0.95; };
-const configMedia = data.specs.map((s) => {
-  const fresh = s.media.filter((m) => !seen.has(m.ref) && seen.add(m.ref));
-  const lead = fresh.findIndex((m) => upright(m.ref));
-  return lead > 0 ? [fresh[lead], ...fresh.filter((_, j) => j !== lead)] : fresh;
-});
-const datasheetHref = datasheetPage ? `${datasheetPage.slug}?equipment=${encodeURIComponent(page.name)}` : undefined;
+// Four or five photographs in one justified row read as a strip of thumbnails
+// (and one upright among four leaves a hole beside it), so they set as two
+// bands: a larger pair, then the rest.
+const bands = data.media.length > 3 ? [data.media.slice(0, 2), data.media.slice(2)] : [data.media];
 ---
 
-<Base
-  pageId={page.id}
-  jsonLdPage={{
-    ...(data.product?.category ? { category: data.product.category } : {}),
-    ...(additionalProperty.length > 0 ? { additionalProperty } : {}),
-  }}
->
-  <PageHero
-    page={page}
-    eyebrow={data.eyebrow}
-    lede={data.lede}
-    media={data.hero.media}
-    ctas={data.hero.ctas}
-    updated={data.updated}
-  />
+<Base pageId={page.id}>
+  <PageHero page={page} lede={data.lede} media={data.hero.media} updated={data.updated} />
+
+  {data.stats.length > 0 && (
+    <Section size="sm">
+      <div class="range-figs">
+        <StatsStrip items={data.stats} />
+      </div>
+    </Section>
+  )}
 
   {hasBody(entry) && (
     <Section>
@@ -109,85 +56,11 @@ const datasheetHref = datasheetPage ? `${datasheetPage.slug}?equipment=${encodeU
     </Section>
   )}
 
-  {data.specs.length > 1 && (
-    <nav class="cfg-nav" aria-label="Configurations">
-      <ul class="wrap">
-        {data.specs.map((s, i) => (
-          <li><a href={`#config-${i + 1}`} title={s.caption}>{s.label ?? s.caption.split(',')[0]}</a></li>
-        ))}
-      </ul>
-    </nav>
-  )}
+  <div class="range-photos">
+    {bands.map((items) => <MediaBand items={items} captions={false} />)}
+  </div>
 
-  {/* One row per configuration: its photo beside its own table. */}
-  {data.specs.map((s, i) => (
-    <>
-      <FeatureRow
-        id={`config-${i + 1}`}
-        heading={s.caption.replace(/(\d) (m|kg|Te|kW)\b/g, '$1 $2')}
-        media={configMedia[i][0]}
-        reverse={i % 2 === 1}
-        tone={i % 2 === 1 ? 'off' : 'default'}
-      >
-        {glance(s.rows).length >= 2 && <StatsStrip items={glance(s.rows)} />}
-        <SpecTable caption="Specification" rows={s.rows} footnote={s.footnote} />
-        {s.rows.some((r) => /first layer/i.test(r.k)) && (
-          <p class="note-line">First layer is the innermost wrap of cable on the drum, top layer the outermost. Line pull falls and line speed rises as layers build.</p>
-        )}
-      </FeatureRow>
-      {configMedia[i].length > 1 && <MediaBand items={configMedia[i].slice(1)} tone={i % 2 === 1 ? 'off' : 'default'} />}
-    </>
-  ))}
-
-  {datasheetHref && data.specs.length > 0 && (
-    <div class="req-bar" data-req-bar hidden>
-      <span>Full specification, sent to you by name</span>
-      <a class="btn b-navy" href={datasheetHref}>{datasheetLabel} <Icon name="arrow" /></a>
-    </div>
-  )}
-
-  {data.draft && data.specs.length === 0 && (
-    <Skeleton label="Specification table" kind="split" count={4} />
-  )}
+  <EquipmentFinder range={data.finderRange} />
 
   <PageEnding page={page} proofBar cta={data.cta} draft={data.draft} outline={data.outline} />
 </Base>
-
-<style is:global>
-  .cfg-nav ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0 auto; padding-block: 16px; }
-  .cfg-nav a { display: inline-block; padding: 10px 16px; border: 1px solid var(--rule); border-radius:100px; color:var(--ink); text-decoration: none; font-size: 14px; }
-  .cfg-nav a:hover { border-color:var(--ink); }
-  .frow[id^="config-"] { scroll-margin-top: 96px; }
-  /* A pill docked bottom centre, sized to its content: it must not cost the
-     page a band of its height, and it leaves the corners to the chat
-     launcher and the depth readout. */
-  .req-bar { position: fixed; left: 50%; bottom: 16px; translate: -50% 0; z-index: 350; display: flex; align-items: center; gap: 14px; padding: 5px 5px 5px 18px; border-radius: 100px; background:var(--sea-2); border: 1px solid var(--rule); color:var(--ink-2); font-size: 13px; white-space: nowrap; }
-  .req-bar .btn { padding: 11px 16px; font-size: 13px; gap: 6px; min-height: 0; }
-  .req-bar[hidden], .req-bar.away { display: none; }
-  @media (max-width: 700px) { .req-bar { padding: 5px; bottom: 12px; } .req-bar > span { display: none; } }
-  @media (prefers-reduced-motion: no-preference) {
-    .req-bar { animation: req-in .25s ease-out; }
-    @keyframes req-in { from { translate: -50% 160%; } }
-  }
-</style>
-
-<script>
-  // No JS = the pill stays hidden. Shown once the first spec table has entered
-  // the viewport, and stays shown after that.
-  const init = () => {
-    const bar = document.querySelector<HTMLElement>('[data-req-bar]');
-    const first = document.querySelector('.frow[id^="config-"] table, .frow[id^="config-"]');
-    if (!bar || !first || !('IntersectionObserver' in window)) return;
-    const io = new IntersectionObserver((es) => {
-      if (es.some((e) => e.isIntersecting)) {
-        bar.hidden = false;
-        io.disconnect();
-      }
-    });
-    io.observe(first);
-    // It would sit on the footer's own links: stand aside while they are in view.
-    const footer = document.querySelector('footer.ftr');
-    if (footer) new IntersectionObserver(([e]) => bar.classList.toggle('away', e.isIntersecting)).observe(footer);
-  };
-  document.addEventListener('astro:page-load', init);
-</script>

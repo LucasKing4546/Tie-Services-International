@@ -55,6 +55,7 @@ export function cardFrom(item: PageData['cards'][number]): CardItem {
       blurb: item.blurb ?? p.description,
       meta: item.meta,
       cta: item.cta,
+      ref: item.ref,
     };
   }
   return {

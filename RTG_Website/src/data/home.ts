@@ -59,21 +59,21 @@ export const SECTORS = [
     blurb: 'Traction, towing and mooring winches.' },
 ];
 
-/** Equipment families — mirrors E-01…E-12. `ref` is a family photograph
- *  from @data/media; cranes and portable spreads have none yet. */
+/** The six equipment ranges (E-01 to E-06): the same figure, line and photo as
+ *  the cards on the Equipment overview. */
 export const EQUIPMENT = [
-  { title: 'Winches', ref: 'IMG-DS38-A', href: '/equipment/winches/',
-    blurb: 'Geotechnical, survey, seismic, ROV and umbilical, mooring and utility; 240 kg to 48 t WLL.' },
-  { title: 'Launch & recovery systems', ref: 'IMG-DS33-A', href: '/equipment/launch-recovery-systems/',
-    blurb: 'A-frames and LARS, 5 to 40 Te WLL.' },
-  { title: 'Cranes & lifting', href: '/equipment/cranes-lifting/',
-    blurb: 'Knuckle boom, telescopic and utility cranes, and davits.' },
-  { title: 'Handling systems', ref: 'IMG-10TE-A', href: '/equipment/handling-systems/',
-    blurb: 'Cable and pipe tensioners, 5 to 20 Te.' },
-  { title: 'Power units', ref: 'IMG-DS38-B', href: '/equipment/power-units/',
-    blurb: 'Hydraulic power units built and flushed to a defined cleanliness class.' },
-  { title: 'Portable & containerised', href: '/equipment/portable-containerised/',
-    blurb: 'Self-contained spreads for chartered vessels.' },
+  { title: 'Winches', ref: 'IMG-E00-A', href: '/equipment/winches/',
+    meta: '240 kg to 48 t WLL', blurb: 'Geotechnical, survey, seismic, ROV and umbilical, mooring and utility.' },
+  { title: 'Launch and recovery systems', ref: 'IMG-E00-B', href: '/equipment/launch-recovery-systems/',
+    meta: '5 to 40 Te WLL', blurb: 'A-frames and LARS for ROVs, corers and instruments.' },
+  { title: 'Cranes and lifting', ref: 'IMG-E00-C', href: '/equipment/cranes-lifting/',
+    meta: 'To specification', blurb: 'Knuckle boom, telescopic and utility cranes, and davits.' },
+  { title: 'Cable tensioners', ref: 'IMG-E04-A', href: '/equipment/cable-pipe-tensioners/',
+    meta: '5 to 20 Te', blurb: 'Cable and pipe tensioners.' },
+  { title: 'Hydraulic power units', ref: 'IMG-E00-D', href: '/equipment/power-units/',
+    meta: 'Flushed to NAS 1638', blurb: 'Hydraulic power units built and flushed to a defined cleanliness class.' },
+  { title: 'Portable and containerised spreads', ref: 'IMG-E06-B', href: '/equipment/portable-containerised/',
+    meta: 'Mobilise in days', blurb: 'Self-contained spreads for chartered vessels.' },
 ];
 
 export const MANUFACTURING = {

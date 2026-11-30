@@ -844,3 +844,14 @@ table.spec .spec-opt{display:block}
 @media (max-width:900px){.mkt-list.no-img a{grid-template-columns:minmax(0,1fr) 44px}
   .mkt-list.no-img p{grid-column:1;grid-row:2}.mkt-list.no-img .mkt-go{grid-column:2}}
 @media (max-width:520px){.mkt-list.no-img a{grid-template-columns:minmax(0,1fr)}}
+/* A card's headline figure, above its line (equipment overview and homepage). */
+.mkt-meta{display:block;margin-bottom:6px;color:var(--ink)}
+/* An equipment range page's four highlight figures: mostly words, so far
+   smaller than the proof figures. */
+.range-figs .stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.range-figs .stat{padding:0}
+/* three classes: layout.css's .stats .stat b (nowrap, larger) loads later */
+.range-figs .stats .stat b{font-size:clamp(22px,2.5vw,36px);line-height:1.15;margin-bottom:10px;white-space:normal;text-wrap:balance}
+/* a lone photo narrower than the page is never upscaled, so it sits centred */
+.range-photos .mband-grid[data-count="1"] .mband-plate{margin-inline:auto}
+@media (max-width:820px){.range-figs .stats{grid-template-columns:repeat(2,minmax(0,1fr))}}

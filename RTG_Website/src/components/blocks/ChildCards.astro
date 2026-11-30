@@ -52,7 +52,7 @@ const items: CardItem[] = [
       href: page.slug,
       blurb: entry.data.lede ?? page.description,
     }),
-    ref: photos.get(page.slug),
+    ref: curated.get(page.slug)?.ref ?? photos.get(page.slug),
   })),
   ...extra.filter((c) => !pairs.some(({ page }) => page.slug === c.href)),
 ];

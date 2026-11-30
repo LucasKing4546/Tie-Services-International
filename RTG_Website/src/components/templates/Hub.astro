@@ -27,6 +27,7 @@ import Section from '@components/blocks/Section.astro';
 import Prose from '@components/blocks/Prose.astro';
 import ChildCards from '@components/blocks/ChildCards.astro';
 import EquipmentFinder from '@components/blocks/EquipmentFinder.astro';
+import { DESIGNS } from '@lib/equipment';
 import FeatureRow from '@components/blocks/FeatureRow.astro';
 import MediaBand from '@components/blocks/MediaBand.astro';
 import Skeleton from '@components/blocks/Skeleton.astro';
@@ -86,7 +87,7 @@ const jsonLdPage =
   <PageHero
     page={page}
     eyebrow={data.eyebrow}
-    lede={data.lede}
+    lede={data.lede?.replace('{designs}', String(DESIGNS.length))}
     media={data.hero.media}
     ctas={data.hero.ctas}
     updated={data.updated}

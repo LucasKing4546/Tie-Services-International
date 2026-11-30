@@ -1,3 +1,4 @@
+// @ts-check
 /**
  * What the generated list (equipment.ts) does not hold: the two designs missing
  * from RTG's datasheet index, and the published spec tables, keyed by machine

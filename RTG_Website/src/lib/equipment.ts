@@ -18,9 +18,9 @@ export const DESIGNS: EquipmentItem[] = [...EQUIPMENT, ...EXTRA].sort(
 
 export const EQUIPMENT_RANGES: Record<EquipmentRange, { label: string; pageId: string }> = {
   winch: { label: 'Winches', pageId: 'E-01' },
-  lars: { label: 'Launch and recovery systems', pageId: 'E-07' },
-  tensioner: { label: 'Cable tensioners', pageId: 'E-10' },
-  hpu: { label: 'Hydraulic power units', pageId: 'E-11' },
+  lars: { label: 'Launch and recovery systems', pageId: 'E-02' },
+  tensioner: { label: 'Cable tensioners', pageId: 'E-04' },
+  hpu: { label: 'Hydraulic power units', pageId: 'E-05' },
 };
 
 export const WINCH_TYPES: Record<WinchType, string> = {

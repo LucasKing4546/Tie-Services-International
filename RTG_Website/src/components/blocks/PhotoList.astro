@@ -10,7 +10,7 @@ import { mediaFor } from '@data/media';
 
 interface Props {
   heading: string;
-  items: { title: string; blurb?: string; href: string; ref?: string }[];
+  items: { title: string; blurb?: string; meta?: string; href: string; ref?: string }[];
   class?: string;
   /** Accessible name for the list when the heading alone is not enough. */
   label?: string;
@@ -36,7 +36,12 @@ const withPhotos = rows.filter((r) => r.photo).length * 2 >= rows.length;
                 </span>
               )}
               <h3>{s.title}</h3>
-              {s.blurb && <p>{s.blurb}</p>}
+              {s.blurb && (
+                <p>
+                  {s.meta && <span class="mono mkt-meta">{s.meta}</span>}
+                  {s.blurb}
+                </p>
+              )}
               <span class="mkt-go" aria-hidden="true"><Icon name="arrow" /></span>
             </a>
           </li>

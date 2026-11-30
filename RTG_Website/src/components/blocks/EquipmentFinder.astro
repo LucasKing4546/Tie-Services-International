@@ -36,6 +36,8 @@ interface Props {
 const { apps = [], range } = Astro.props;
 
 const RANGES = Object.fromEntries(Object.entries(EQUIPMENT_RANGES).map(([k, r]) => [k, r.label]));
+/** Words a buyer types that the range's own label does not contain. */
+const SEARCH_ALIASES: Partial<Record<EquipmentRange, string>> = { lars: 'LARS A-frames' };
 const GROUPS = [
   { key: 'type', legend: 'Range', options: RANGES },
   { key: 'winch', legend: 'Winch type', options: WINCH_TYPES },
@@ -117,7 +119,7 @@ const quote = page('X-03').slug;
           data-drive={e.drive ?? ''}
           data-wll={e.wllKg ?? ''}
           data-cap={e.capM ?? ''}
-          data-text={`${e.code} ${e.name} ${RANGES[kind]} ${winch ? WINCH_TYPES[winch] : ''} ${designTags(e)}`.toLowerCase()}
+          data-text={`${e.code} ${e.name} ${RANGES[kind]} ${winch ? WINCH_TYPES[winch] : ''} ${SEARCH_ALIASES[kind] ?? ''} ${designTags(e)}`.toLowerCase()}
         />
         );
       })}

@@ -36,10 +36,11 @@
  * covers that one block; no written permission is on file (CLAUDE.md §5.7),
  * so no other page text names them.
  *
- * IMG-E00-A is a full-vessel cutaway CAD render, not a photograph, and its
- * ownership is unconfirmed — check it alongside the rest of the
- * non-photographic material before launch. IMG-E00-B (a real camera photo)
- * is used as E-00's hero instead; A stays on the page as a supporting image.
+ * IMG-E0* are the Equipment photos from RTG's Canva deck (pages 3 and 4). On
+ * 2026-11-30 the site owner confirmed IMG-E01-E, which had looked
+ * AI-generated, is real, and that IMG-E02-B may be published with its
+ * "romica engineering" / "REL" lettering. IMG-DS* and IMG-10TE-* are the
+ * machine pages' photos.
  *
  * The four-staff team graphic (src/assets/contact/x01-team.jpg) is not
  * registered: it has names and roles baked into the image, so PageHero's
@@ -73,8 +74,36 @@ import s06b from '../assets/sectors/s06-b.png';
 import s06c from '../assets/sectors/s06-c.png';
 
 import homeA from '../assets/home/home-fleet-vessel.jpg';
-import e00a from '../assets/equipment/e00-system-overview.jpg';
-import e00b from '../assets/equipment/e00-deck-spread.jpg';
+import e00carda from '../assets/equipment/e00-card-a.jpg';
+import e00cardb from '../assets/equipment/e00-card-b.jpg';
+import e00cardc from '../assets/equipment/e00-card-c.jpg';
+import e00cardd from '../assets/equipment/e00-card-d.jpg';
+import e01a from '../assets/equipment/e01-a.jpg';
+import e01b from '../assets/equipment/e01-b.jpg';
+import e01c from '../assets/equipment/e01-c.jpg';
+import e01d from '../assets/equipment/e01-d.jpg';
+import e01e from '../assets/equipment/e01-e.png';
+import e01f from '../assets/equipment/e01-f.jpg';
+import e02a from '../assets/equipment/e02-a.jpg';
+import e02b from '../assets/equipment/e02-b.jpg';
+import e02c from '../assets/equipment/e02-c.png';
+import e02d from '../assets/equipment/e02-d.jpg';
+import e03a from '../assets/equipment/e03-a.jpg';
+import e03b from '../assets/equipment/e03-b.jpg';
+import e03c from '../assets/equipment/e03-c.jpg';
+import e03d from '../assets/equipment/e03-d.jpg';
+import e03e from '../assets/equipment/e03-e.jpg';
+import e04a from '../assets/equipment/e04-a.jpg';
+import e04b from '../assets/equipment/e04-b.jpg';
+import e04c from '../assets/equipment/e04-c.jpg';
+import e05a from '../assets/equipment/e05-a.jpg';
+import e05b from '../assets/equipment/e05-b.jpg';
+import e05c from '../assets/equipment/e05-c.jpg';
+import e05d from '../assets/equipment/e05-d.jpg';
+import e05e from '../assets/equipment/e05-e.jpg';
+import e05f from '../assets/equipment/e05-f.jpg';
+import e06a from '../assets/equipment/e06-a.jpg';
+import e06b from '../assets/equipment/e06-b.jpg';
 import ds01b from '../assets/designs/ds01-b.jpg';
 import ds61a from '../assets/designs/ds61-a.jpg';
 import ds38b from '../assets/designs/ds38-b.jpg';
@@ -103,6 +132,36 @@ import te10b from '../assets/designs/10-te-cable-tensioner-b.jpg';
 import l00a from '../assets/lifecycle/l00-deck-work.jpg';
 
 export const MEDIA: Record<string, ImageMetadata> = {
+  'IMG-E00-A': e00carda,
+  'IMG-E00-B': e00cardb,
+  'IMG-E00-C': e00cardc,
+  'IMG-E00-D': e00cardd,
+  'IMG-E01-A': e01a,
+  'IMG-E01-B': e01b,
+  'IMG-E01-C': e01c,
+  'IMG-E01-D': e01d,
+  'IMG-E01-E': e01e,
+  'IMG-E01-F': e01f,
+  'IMG-E02-A': e02a,
+  'IMG-E02-B': e02b,
+  'IMG-E02-C': e02c,
+  'IMG-E02-D': e02d,
+  'IMG-E03-A': e03a,
+  'IMG-E03-B': e03b,
+  'IMG-E03-C': e03c,
+  'IMG-E03-D': e03d,
+  'IMG-E03-E': e03e,
+  'IMG-E04-A': e04a,
+  'IMG-E04-B': e04b,
+  'IMG-E04-C': e04c,
+  'IMG-E05-A': e05a,
+  'IMG-E05-B': e05b,
+  'IMG-E05-C': e05c,
+  'IMG-E05-D': e05d,
+  'IMG-E05-E': e05e,
+  'IMG-E05-F': e05f,
+  'IMG-E06-A': e06a,
+  'IMG-E06-B': e06b,
   'IMG-H01-A': homeA,
   'IMG-S00-A': s00a,
   'IMG-S00-D': s00d,
@@ -127,8 +186,6 @@ export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-S06-A': s06a,
   'IMG-S06-B': s06b,
   'IMG-S06-C': s06c,
-  'IMG-E00-A': e00a,
-  'IMG-E00-B': e00b,
   'IMG-DS01-B': ds01b,
   'IMG-DS61-A': ds61a,
   'IMG-DS38-B': ds38b,
