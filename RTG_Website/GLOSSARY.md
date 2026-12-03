@@ -40,3 +40,16 @@ Added capability, or new systems in place of obsolete ones, normally carried out
 
 **Re-certification**:
 Inspection, load testing and reissued documentation for the class renewal of a machine in service.
+
+**Contract manufacturing**:
+RTG building equipment to a design the client owns.
+
+**Build to print**:
+**Contract manufacturing** from the client's complete **Technical package**, delivered as complete, tested equipment.
+
+**Technical package**:
+What the client sends: drawings and models, specifications, schematics, bill of materials and test requirements.
+
+**Discipline**:
+One of the seven kinds of work done in-house: fabrication, machining, blasting and painting, mechanical assembly, electrical and automation, hydraulic installation, and testing.
+_Avoid_: Tier (the four-tier ladder is withdrawn)
