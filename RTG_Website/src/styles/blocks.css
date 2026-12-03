@@ -875,5 +875,6 @@ table.spec .spec-opt{display:block}
    leave the pair at two heights. */
 @media (min-width:901px){.lc-photos .mband-item{min-width:0}}
 .lc-notes .ecard h2{font-size:24px;letter-spacing:-.03em;margin-bottom:12px}
-/* A stack of photographs is taller than a laptop screen: let it scroll. */
-@media (max-height:950px){.frow-media:has(> .frow-plate + .frow-plate){position:static}}
+/* Three stacked photographs plus the header need about 900px of screen; on a
+   shorter one let them scroll. Pairs fit, so they stay sticky. */
+@media (max-height:900px){.frow-media:has(> .frow-plate + .frow-plate + .frow-plate){position:static}}
