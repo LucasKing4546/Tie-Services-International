@@ -17,11 +17,11 @@ Build only after the user approves this plan, including the draft texts (§6) an
 - `Card.astro` is always a link, so L-04's text cards use Contact's `.info-grid` / `.ecard` markup.
 - Indexing: L-01 and L-03 become indexable; L-04 stays `noindex`.
 - Figures: no conflict between deck and site. 150 Te is `PROOF.loadTestTe`.
-- CLAUDE.md §6: deck text has nothing forbidden. Photo exceptions are decided, except the face in 06_16 (§9).
+- CLAUDE.md §6: deck text has nothing forbidden. Photo exceptions are decided, including the face in 06_16 (§9).
 
 ## 2. Mechanisms (opt-in, so other sections do not change)
 
-1. **Label above the heading:** the breadcrumb's current item reads the workbook `name`; rename the six L rows (§9.1). Lifecycle, Refurbishment and upgrade, Decision guide, Re-certification and class renewal, Spares and support, Condition assessment.
+1. **Label above the heading:** the breadcrumb's current item reads the workbook `name`; rename the six L rows (§9). Lifecycle, Refurbishment and upgrade, Decision guide, Re-certification and class renewal, Spares and support, Condition assessment.
 2. **`Service.astro`:** `steps` + `media` puts StepList in a `FeatureRow` with the photos stacked beside it; `notes` render as text-only cards before the body; `galleries` render one `MediaBand` (no captions) per group after the body, inside `.lc-photos`. Fix the doc comment.
 3. **`content.config.ts`:** optional `galleries: [{ heading?, items[] }]` and `listHeading` (Hub).
 4. **`{loadTestTe}` token:** `withFigs()` in `site.js`, applied in `StepList` and `cardFrom()`. Unknown tokens such as `{designs}` are left alone.
@@ -55,7 +55,7 @@ Six steps beside `IMG-L01-B`, `IMG-L01-C`, `IMG-L00-B`:
 1. **Condition assessment:** Strip and inspect drum, shaft, bearings, brakes, hydraulics and structure (NDT). / Control system obsolescence reviewed. / Written report and recommendation.
 2. **Rework and reuse:** Serviceable components reworked. / Returned to service with records. / Worn parts replaced to drawing.
 3. **Upgrade:** Control system and instrumentation. / Brake, hydraulic circuit and safety systems. / Capacity, carried out during the rebuild.
-4. **Test:** Static proof and dynamic functional load. / Brake holding, render and speed tests. / Up to 150 Te, as for a new machine. (§9.6)
+4. **Test:** Static proof and dynamic functional load. / Brake holding, render and speed tests. / Up to 150 Te, as for a new machine.
 5. **Documentation:** Quality record book reissued. / User and maintenance manuals updated. / All to the as-rebuilt condition.
 6. **Spares recommendation:** Based on the measured condition of each component. / Survey kits for the next class interval. / Lead-time items identified early.
 
@@ -138,7 +138,7 @@ One ref per picture, named for the first page that uses it. Files in `src/assets
 | IMG-L03-H | 06_16 | l03-h.jpg | L-03 |
 | IMG-L04-A | today's `IMG-L00-A` | `git mv l00-deck-work.jpg l04-a.jpg` | L-04 heading |
 
-Estimated desktop height of L-03's photo groups: about 2,200 px at full width (§9.5). One CSS rule removes the padding between consecutive bands.
+Estimated desktop height of L-03's photo groups: about 2,200 px at full width before the cap. `.lc-photos` is capped at about 960 px (§9). One CSS rule removes the padding between consecutive bands.
 
 ## 5. Retouches
 
@@ -150,7 +150,7 @@ Python (`-I`) in a scratchpad folder. Show each result before and after; if one 
 
 Then `npm run strip-exif`, register in `media.ts`, and add this to its header:
 
-> IMG-L* are the Lifecycle photos from RTG's Canva deck (pages 5 and 6), placed by the site owner's decisions of 2026-11-30 (docs/lifecycle-restructure.md). Retouched: IMG-L00-A (slide number removed), IMG-L03-B (shop crane lettering and camera date stamp removed), IMG-L03-A (vessel name and port removed; the water bag maker's lettering stays). Used as they are by the site owner's decision, as exceptions to CLAUDE.md §6 on component makes: IMG-L00-C, IMG-L03-F and IMG-L03-H show marks on bought-in parts. IMG-L03-G is used as it is with a shop crane's "Street" lettering and a worker whose face is visible. IMG-L04-A is the former IMG-L00-A and is not from the deck. A ref may appear on several Lifecycle pages, never twice on one page.
+> IMG-L* are the Lifecycle photos from RTG's Canva deck (pages 5 and 6), placed by the site owner's decisions of 2026-11-30 (docs/lifecycle-restructure.md). Retouched: IMG-L00-A (slide number removed), IMG-L03-B (shop crane lettering and camera date stamp removed), IMG-L03-A (vessel name and port removed; the water bag maker's lettering stays). Used as they are by the site owner's decision, as exceptions to CLAUDE.md §6 on component makes: IMG-L00-C, IMG-L03-F and IMG-L03-H show marks on bought-in parts. IMG-L03-G is used as it is with a shop crane's "Street" lettering and a worker whose face is visible; IMG-L03-H also shows a worker's face and is used as it is. IMG-L04-A is the former IMG-L00-A and is not from the deck. A ref may appear on several Lifecycle pages, never twice on one page.
 
 ## 6. Draft texts for approval
 
@@ -213,13 +213,13 @@ Other workbook cells: `h1` for L-01, L-03, L-04 as in §3; `blocks` L-00 "servic
 - L pages: one `<h1>` each; L-04 `noindex`, the rest indexable; no captions; breadcrumbs as in §2.1.
 - Browser at 1440, 1920 and 390 px: layouts, sticky photos, keyboard order and focus, reduced motion, sharpness of the L-01 heading photo.
 
-## 9. Open questions
+## 9. Decided by the user on 2026-12-03
 
-1. Label above the heading: rename the workbook `name` cells (recommended; the card on `/contact/agents/` then reads "Condition assessment" instead of "Book a condition assessment"), rename L-00 to L-04 only, or add a separate line above the H1.
-2. "Romica Engineering Limited, Hull": as in the deck (recommended), "Ltd" as on Contact, or no company name.
-3. 06_16 shows a worker's face: crop it out (recommended), use as is, or blur.
-4. 06_04 is 1536 px wide behind a full-width heading: use as is (recommended) or upscale.
-5. L-03 length: cap its photo groups at about 960 px wide (recommended) or full width.
-6. L-01 step 4: the deck reads "…Brake holding, render and speed tests. (upto 150 Te), as for a new machine." Three points as in §3 (recommended), or the figure in brackets after the tests.
-7. L-00 numbers 1.1 to 1.5: small label above each row's line (recommended, no code) or before the title.
-8. "Remote technical diagnostics within 24 hours" beside the form note "We reply to enquiries within one working day": leave both (recommended) or align.
+1. Rename all six workbook `name` cells. The `/contact/agents/` card then reads "Condition assessment".
+2. "Romica Engineering Limited, Hull" as in the deck.
+3. 06_16 is used as it is, with the worker's face visible.
+4. 06_04 is used as it is; upscale only if wide-screen screenshots look soft (ask first).
+5. L-03 photo groups capped at about 960 px.
+6. L-01 step 4: three points, brackets dropped.
+7. L-00 numbers 1.1 to 1.5 as the small label above each line.
+8. "Remote technical diagnostics within 24 hours" and the one-working-day form note both stay.
