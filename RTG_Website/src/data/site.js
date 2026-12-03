@@ -106,5 +106,7 @@ export const PROOF_DISPLAY = {
 };
 
 /** Fills "{loadTestTe}"-style tokens in frontmatter text, which cannot use
- *  <Fig>. Unknown tokens (Hub's "{designs}") are left for their own caller. */
+ *  <Fig>. Unknown tokens (Hub's "{designs}") are left for their own caller.
+ *  @param {string | undefined} s
+ *  @returns {string | undefined} */
 export const withFigs = (s) => s?.replace(/\{(\w+)\}/g, (token, key) => PROOF_DISPLAY[key]?.value ?? token);

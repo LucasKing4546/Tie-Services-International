@@ -3,8 +3,8 @@
  * The Service template — six lifecycle/manufacturing service pages
  * (refurbishment, class renewal, spares, bespoke design, structural
  * subcontracting, deck equipment packages). Composition: hero (heading,
- * one-line intro, two buttons) -> StepList -> body -> notes -> related
- * cards -> buttons and the standard band.
+ * one-line intro, buttons) -> StepList -> notes -> body -> galleries ->
+ * related cards -> the standard ending.
  *
  * The steps run first: on L-01 the six-step process is the page, and the
  * body under it is what follows from it (third-party equipment). A page with
@@ -68,7 +68,7 @@ const related: CardItem[] = data.related.map((id) => cardFrom({ pageId: id }));
     <Section>
       <div class="info-grid lc-notes stag">
         {data.notes.map((n) => (
-          <div class="ecard"><div>{n.heading && <h3>{n.heading}</h3>}<p>{n.body}</p></div></div>
+          <div class="ecard"><div>{n.heading && <h2>{n.heading}</h2>}<p>{n.body}</p></div></div>
         ))}
       </div>
     </Section>

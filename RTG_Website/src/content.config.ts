@@ -164,7 +164,7 @@ const pages = defineCollection({
       /** Service: photo groups after the body, in order; a heading renders as
        *  an h2 over its group. */
       galleries: z.array(z.object({ heading: z.string().optional(), items: z.array(imgBrief).min(1) })).default([]),
-      /** Hub: heading over the list of pages, where it is not "Everything in …". */
+      /** L-00 only: heading over its numbered list of pages. */
       listHeading: z.string().optional(),
       /** Sector template: the applications its equipment finder pre-selects.
        *  The keys of EQUIPMENT_APPS (lib/equipment.ts). */
