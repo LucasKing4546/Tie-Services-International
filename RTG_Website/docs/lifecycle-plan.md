@@ -1,7 +1,7 @@
 # Task L: Lifecycle pages restructure, implementation plan (2026-12-03)
 
-Decisions: `lifecycle-restructure.md` (binding). **Status: draft, not approved. No site code changed.**
-Build only after the user approves this plan, including the draft texts (§6) and the open questions (§9).
+Decisions: `lifecycle-restructure.md` (binding). **Status: approved by the user on 2026-12-03, as written.**
+The draft texts (§6) and the answers (§9) are approved with it.
 
 ## 1. Findings that shape the plan
 
