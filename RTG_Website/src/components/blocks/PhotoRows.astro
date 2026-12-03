@@ -1,0 +1,42 @@
+---
+// The ruled rows of PhotoList, on their own so the Lifecycle overview can set
+// them beside its photographs.
+import Icon from '@components/site/Icon.astro';
+import { Image } from 'astro:assets';
+import { mediaFor } from '@data/media';
+
+interface Props {
+  items: { title: string; blurb?: string; meta?: string; href: string; ref?: string }[];
+  /** Accessible name for the list when the heading alone is not enough. */
+  label?: string;
+}
+const { items, label } = Astro.props;
+const rows = items.map((s) => ({ ...s, photo: s.ref ? mediaFor(s.ref) : undefined }));
+// The photo column only shows when at least half the rows have a real
+// photograph; otherwise a column of placeholders would outweigh the list.
+const withPhotos = rows.filter((r) => r.photo).length * 2 >= rows.length;
+---
+<ul class:list={['mkt-list', 'stag', { 'no-img': !withPhotos }]} aria-label={label}>
+  {rows.map((s) => {
+    const photo = s.photo;
+    return (
+      <li>
+        <a href={s.href}>
+          {withPhotos && (
+            <span class:list={['mkt-img', { 'is-plate': !photo }]}>
+              {photo && <Image src={photo} alt="" widths={[240, 480]} sizes="200px" loading="lazy" decoding="async" />}
+            </span>
+          )}
+          <h3>{s.title}</h3>
+          {s.blurb && (
+            <p>
+              {s.meta && <span class="mono mkt-meta">{s.meta}</span>}
+              {s.blurb}
+            </p>
+          )}
+          <span class="mkt-go" aria-hidden="true"><Icon name="arrow" /></span>
+        </a>
+      </li>
+    );
+  })}
+</ul>

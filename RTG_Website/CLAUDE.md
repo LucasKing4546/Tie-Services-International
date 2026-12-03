@@ -21,11 +21,13 @@ units for offshore research, hydrographic survey and geotechnical vessels.
   than "50 years".
 - **Restructure in progress (from 2026-11-30):** the site is being rebuilt from
   RTG's new Canva deck, one section at a time, and nothing deploys until all
-  sections are done (`docs/HANDOFF-restructure.md`). Sectors and Equipment are
-  done: the deck's text replaces the earlier copy of both entirely
+  sections are done (`docs/HANDOFF-restructure.md`). Sectors, Equipment and
+  Lifecycle are done: the deck's text replaces the earlier copy
   (`docs/sectors-restructure.md`, `docs/equipment-restructure.md`,
-  `docs/adr/0001-sectors-follow-the-canva-deck.md`). Other sections still carry
-  the October copy.
+  `docs/lifecycle-restructure.md`,
+  `docs/adr/0001-sectors-follow-the-canva-deck.md`). Lifecycle keeps the few
+  earlier passages listed in its decisions. Other sections still carry the
+  October copy.
 - **Equipment:** an overview (E-00) and six ranges (E-01 Winches, E-02 Launch and
   recovery, E-03 Cranes, E-04 Cable tensioners, E-05 Power units, E-06 Portable
   spreads), each with the finder. Every one of the 93 standard designs has a
@@ -216,10 +218,10 @@ Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 | Template | Pages | Status | Notes |
 |---|---|---|---|
 | `Home` | 1 | **Done** | Redesigned 2026-11-04 after the 3D was removed: the hoist line and spine were removed on 2026-11-05; restyled on 2026-11-05 in the concept file's flat-band style (see §7). Contract in `.impeccable/surfaces/src-pages-index-astro.md`. |
-| `Hub` | 9 | **Done** | Section landing pages. Sectors, Equipment, Winches, Proof, Resources… |
+| `Hub` | 9 | **Done** | Section landing pages. Sectors, Equipment, Winches, Proof, Resources… L-00 alone lists its pages as numbered text rows beside two photos. |
 | `Sector` | 6 | **Done** | S-01…S-06, in the Canva deck's order: photo hero, two lists, uncaptioned photos, the equipment finder pre-selected by `finderApps`, proof bar. No intro buttons or closing contact section. |
 | `Product` | 6 | **Done** | The six equipment range pages (E-01…E-06): photo hero, four highlight figures, two lists, uncaptioned photos, the finder pre-selected by `finderRange`, proof bar. Spec tables now live on the machine pages. |
-| `Service` | 6 | **Done** | Lifecycle and contract-manufacturing services. |
+| `Service` | 6 | **Done** | Lifecycle and contract-manufacturing services. Only Lifecycle pages set `media` beside the steps, `notes` as text cards and `galleries` (photo groups). |
 | `Tier` | 4 | **Done** | The four-tier scope ladder, C-01…C-04. |
 | `Form` | 8 | **Done** | Eight forms. See §5 — none of them have a backend yet. |
 | `Case` | 4 | **Done** | Case studies. P-03 has real data; the rest need RTG input. |

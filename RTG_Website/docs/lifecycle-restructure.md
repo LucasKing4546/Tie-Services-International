@@ -1,7 +1,7 @@
 # Task L: Lifecycle pages restructure (decisions, 2026-11-30)
 
 **Status: confirmed by the user on 2026-11-30, with the five Lifecycle terms in
-`GLOSSARY.md`. No Lifecycle code changed.**
+`GLOSSARY.md`. Built on 2026-12-03 from `docs/lifecycle-plan.md`.**
 
 Agreed in a question session. Source: Canva deck `DAHcNR8uI7M`, pages 5 and 6.
 The user relabelled the sections L 00 to L 05 during the session; this follows the

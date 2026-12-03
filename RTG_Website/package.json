@@ -9,7 +9,7 @@
     "build": "astro build && npm run audit",
     "preview": "astro preview",
     "check": "astro check",
-    "test": "node scripts/check-finder.mjs",
+    "test": "node scripts/check-finder.mjs && node scripts/check-lifecycle.mjs",
     "pagemap": "node scripts/build-page-map.mjs",
     "equipment": "node scripts/build-equipment.mjs",
     "audit:seo": "node scripts/audit-seo.mjs",

@@ -1,6 +1,6 @@
 # Task L: Lifecycle pages restructure, implementation plan (2026-12-03)
 
-Decisions: `lifecycle-restructure.md` (binding). **Status: approved by the user on 2026-12-03, as written.**
+Decisions: `lifecycle-restructure.md` (binding). **Status: approved by the user on 2026-12-03, as written. Built the same day.**
 The draft texts (§6) and the answers (§9) are approved with it.
 
 ## 1. Findings that shape the plan

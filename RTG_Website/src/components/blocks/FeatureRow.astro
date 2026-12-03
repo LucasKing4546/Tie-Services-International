@@ -16,6 +16,8 @@ interface Props {
   eyebrow?: string;
   heading?: string;
   media?: ImgBrief;
+  /** Several photographs stacked in the media column, each at its own shape. */
+  gallery?: ImgBrief[];
   /** Puts the media on the left. Alternate it down a page. */
   reverse?: boolean;
   tone?: 'default' | 'off' | 'navy';
@@ -23,8 +25,9 @@ interface Props {
   id?: string;
 }
 
-const { heading, media, reverse = false, tone = 'default', cta, id } = Astro.props;
+const { heading, media, gallery, reverse = false, tone = 'default', cta, id } = Astro.props;
 const toneClass = tone === 'off' ? 'off' : tone === 'navy' ? 'navy' : '';
+const plates = gallery ?? (media ? [media] : []);
 ---
 
 <section id={id} class:list={['sec', 'frow', toneClass, { 'frow-rev': reverse, 'frow-cutout': media?.cutout }]}>
@@ -35,9 +38,9 @@ const toneClass = tone === 'off' ? 'off' : tone === 'navy' ? 'navy' : '';
       {cta && <p class="frow-cta"><a class="arw" href={cta.href}>{cta.label} <Icon name="arrow" /></a></p>}
     </div>
 
-    {media && (
+    {plates.length > 0 && (
       <div class="frow-media">
-        <ImageSlot ref={media.ref} brief={media.brief} ratio={media.ratio} class="frow-plate" />
+        {plates.map((m) => <ImageSlot ref={m.ref} brief={m.brief} ratio={m.ratio} class="frow-plate" />)}
       </div>
     )}
   </div>

@@ -7,8 +7,12 @@
  * cards -> buttons and the standard band.
  *
  * The steps run first: on L-01 the six-step process is the page, and the
- * body under it is what follows from it (third-party equipment, lead
- * times). A page with no `steps` is just its body.
+ * body under it is what follows from it (third-party equipment). A page with
+ * no `steps` is just its body.
+ *
+ * Three things only the Lifecycle pages set: `media` beside the steps
+ * (L-01, L-03), `notes` as text cards ahead of the body (L-04), and
+ * `galleries` after the body (L-03).
  */
 import { render } from 'astro:content';
 import type { PageMeta } from '@data/pages';
@@ -20,7 +24,8 @@ import Section from '@components/blocks/Section.astro';
 import SectionHead from '@components/blocks/SectionHead.astro';
 import Prose from '@components/blocks/Prose.astro';
 import StepList from '@components/blocks/StepList.astro';
-import Note from '@components/blocks/Note.astro';
+import FeatureRow from '@components/blocks/FeatureRow.astro';
+import MediaBand from '@components/blocks/MediaBand.astro';
 import CardGrid from '@components/blocks/CardGrid.astro';
 import Card from '@components/blocks/Card.astro';
 import Skeleton from '@components/blocks/Skeleton.astro';
@@ -49,9 +54,23 @@ const related: CardItem[] = data.related.map((id) => cardFrom({ pageId: id }));
     updated={data.updated}
   />
 
-  {data.steps.length > 0 && (
+  {data.steps.length > 0 && (data.media.length > 0 ? (
+    <FeatureRow gallery={data.media}>
+      <StepList steps={data.steps} />
+    </FeatureRow>
+  ) : (
     <Section>
       <StepList steps={data.steps} />
+    </Section>
+  ))}
+
+  {data.notes.length > 0 && (
+    <Section>
+      <div class="info-grid lc-notes stag">
+        {data.notes.map((n) => (
+          <div class="ecard"><div>{n.heading && <h3>{n.heading}</h3>}<p>{n.body}</p></div></div>
+        ))}
+      </div>
     </Section>
   )}
 
@@ -67,10 +86,10 @@ const related: CardItem[] = data.related.map((id) => cardFrom({ pageId: id }));
     <Skeleton label="How the work runs" kind="rows" count={4} tone="off" />
   )}
 
-  {data.notes.length > 0 && (
-    <Section>
-      {data.notes.map((n) => <Note heading={n.heading}>{n.body}</Note>)}
-    </Section>
+  {data.galleries.length > 0 && (
+    <div class="lc-photos">
+      {data.galleries.map((g) => <MediaBand heading={g.heading} items={g.items} captions={false} tone="default" />)}
+    </div>
   )}
 
   {related.length > 0 && (

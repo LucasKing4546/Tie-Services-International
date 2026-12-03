@@ -43,6 +43,19 @@
  * IMG-E05-F, which show the old name too. IMG-DS* and IMG-10TE-* are the
  * machine pages' photos.
  *
+ * IMG-L* are the Lifecycle photos from RTG's Canva deck (pages 5 and 6),
+ * placed by the site owner's decisions of 2026-11-30
+ * (docs/lifecycle-restructure.md). Retouched: IMG-L00-A (slide number cropped
+ * off), IMG-L03-B (a shop crane's lettering and a camera date stamp cropped
+ * off), IMG-L03-A (vessel name and port painted out; the water bag maker's
+ * lettering stays). Used as they are by the site owner's decision, as
+ * exceptions to CLAUDE.md §6 on component makes: IMG-L00-C, IMG-L03-F and
+ * IMG-L03-H show marks on bought-in parts. IMG-L03-G is used as it is with a
+ * shop crane's "Street" lettering and a worker whose face is visible;
+ * IMG-L03-H also shows a worker's face and is used as it is. IMG-L04-A is the
+ * former IMG-L00-A and is not from the deck. A ref may appear on several
+ * Lifecycle pages, never twice on one page.
+ *
  * The four-staff team graphic (src/assets/contact/x01-team.jpg) is not
  * registered: it has names and roles baked into the image, so PageHero's
  * caption/scrim treatment overlaps it. Register it when a plain "meet the
@@ -130,7 +143,21 @@ import ds96b from '../assets/designs/ds96-b.jpg';
 import ds96c from '../assets/designs/ds96-c.jpg';
 import te10a from '../assets/designs/10-te-cable-tensioner-a.jpg';
 import te10b from '../assets/designs/10-te-cable-tensioner-b.jpg';
-import l00a from '../assets/lifecycle/l00-deck-work.jpg';
+import l00a from '../assets/lifecycle/l00-a.jpg';
+import l00b from '../assets/lifecycle/l00-b.jpg';
+import l00c from '../assets/lifecycle/l00-c.jpg';
+import l01a from '../assets/lifecycle/l01-a.jpg';
+import l01b from '../assets/lifecycle/l01-b.jpg';
+import l01c from '../assets/lifecycle/l01-c.jpg';
+import l03a from '../assets/lifecycle/l03-a.jpg';
+import l03b from '../assets/lifecycle/l03-b.jpg';
+import l03c from '../assets/lifecycle/l03-c.jpg';
+import l03d from '../assets/lifecycle/l03-d.jpg';
+import l03e from '../assets/lifecycle/l03-e.jpg';
+import l03f from '../assets/lifecycle/l03-f.jpg';
+import l03g from '../assets/lifecycle/l03-g.jpg';
+import l03h from '../assets/lifecycle/l03-h.jpg';
+import l04a from '../assets/lifecycle/l04-a.jpg';
 
 export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-E00-A': e00carda,
@@ -213,6 +240,20 @@ export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-10TE-A': te10a,
   'IMG-10TE-B': te10b,
   'IMG-L00-A': l00a,
+  'IMG-L00-B': l00b,
+  'IMG-L00-C': l00c,
+  'IMG-L01-A': l01a,
+  'IMG-L01-B': l01b,
+  'IMG-L01-C': l01c,
+  'IMG-L03-A': l03a,
+  'IMG-L03-B': l03b,
+  'IMG-L03-C': l03c,
+  'IMG-L03-D': l03d,
+  'IMG-L03-E': l03e,
+  'IMG-L03-F': l03f,
+  'IMG-L03-G': l03g,
+  'IMG-L03-H': l03h,
+  'IMG-L04-A': l04a,
 };
 
 /** The photograph for an Image Brief ref, or undefined while it is unshot. */

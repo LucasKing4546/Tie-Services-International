@@ -13,8 +13,8 @@ Canva: https://www.canva.com/design/DAHcNR8uI7M/6U9KsfAFh1IJ0uiREixklw/edit
 |---|---|---|
 | 3 | Sectors (S) | Built 2026-11-30 (see below) |
 | 4 | Equipment (E) | Built 2026-11-30 (`docs/equipment-restructure.md`) |
-| 5-6 | Lifecycle | Decisions confirmed 2026-11-30 (`docs/lifecycle-restructure.md`); plan next |
-| 7 | Manufacturing | Not started |
+| 5-6 | Lifecycle | Built 2026-12-03 (`docs/lifecycle-restructure.md`) |
+| 7 | Manufacturing | Decisions drafted 2026-12-03, awaiting approval (`docs/manufacturing-restructure.md`) |
 | 2 + 9 | About us | Future section, ignore for now |
 | 8 | Total Quality Management | Future section, ignore for now |
 | 10 | Contact us | Future section, ignore for now |
@@ -52,6 +52,13 @@ sections for S; do not assume the same elsewhere.
 - Equipment page IDs were renumbered, and the five winch type pages are gone:
   link to `/equipment/winches/?winch=survey` (or geotech, seismic, rov, mooring).
 - Search tags: 9 of the 12 A-frame/LARS designs have no application tag.
+
+## Section L: built 2026-12-03
+- Decisions: `docs/lifecycle-restructure.md`; plan, texts and the build-time
+  answers: `docs/lifecycle-plan.md`. Terms are in `GLOSSARY.md`.
+- Same six page IDs and addresses. L-04 stays noindex until RTG supplies the
+  spares and response-time details.
+- Frontmatter text writes the load-test figure as `{loadTestTe}`.
 
 ## Reading Canva and the photos
 - `read-design` with `page_indices` gives a page's text. The text is flattened:

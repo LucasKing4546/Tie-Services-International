@@ -7,6 +7,7 @@
  * astro:content's in-memory store cheaply, and our own cache would go stale
  * across a dev-server session whenever an MDX file changes.
  */
+import { withFigs } from '@data/site.js';
 import { getCollection } from 'astro:content';
 import { page as lookupPage, childrenOf, type PageMeta } from '@data/pages';
 import { sentenceCase, type CardItem, type PageData, type PageEntry } from './blocks';
@@ -52,7 +53,7 @@ export function cardFrom(item: PageData['cards'][number]): CardItem {
     return {
       title: item.title ?? sentenceCase(p.name),
       href: item.href ?? p.slug,
-      blurb: item.blurb ?? p.description,
+      blurb: withFigs(item.blurb) ?? p.description,
       meta: item.meta,
       cta: item.cta,
       ref: item.ref,
@@ -61,7 +62,7 @@ export function cardFrom(item: PageData['cards'][number]): CardItem {
   return {
     title: item.title as string,
     href: item.href as string,
-    blurb: item.blurb,
+    blurb: withFigs(item.blurb),
     meta: item.meta,
     cta: item.cta,
     ref: item.ref,

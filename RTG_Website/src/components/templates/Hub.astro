@@ -15,6 +15,9 @@
  *
  * E-00 alone also carries the equipment finder, the "link to selector"
  * block in its workbook row.
+ *
+ * L-00 alone lists its pages beside its photographs, as numbered text rows,
+ * instead of the photo-led ChildCards.
  */
 import { render } from 'astro:content';
 import { childrenOf, type PageMeta } from '@data/pages';
@@ -30,6 +33,7 @@ import EquipmentFinder from '@components/blocks/EquipmentFinder.astro';
 import { DESIGNS } from '@lib/equipment';
 import FeatureRow from '@components/blocks/FeatureRow.astro';
 import MediaBand from '@components/blocks/MediaBand.astro';
+import PhotoRows from '@components/blocks/PhotoRows.astro';
 import Skeleton from '@components/blocks/Skeleton.astro';
 import PageEnding from '@components/blocks/PageEnding.astro';
 import { mdxComponents } from '@lib/mdx';
@@ -45,6 +49,9 @@ const { Content } = await render(entry);
 
 const children = childrenOf(page.slug);
 const extraCards = data.cards.map(cardFrom);
+
+const sideList = page.id === 'L-00';
+const sideRows = children.map((c) => extraCards.find((x) => x.href === c.slug) ?? { title: c.name, href: c.slug, blurb: c.description });
 
 const introMedia = data.media[0];
 
@@ -112,9 +119,15 @@ const jsonLdPage =
     </FeatureRow>
   )}
 
-  <MediaBand items={data.media.slice(1)} captions={false} tone="default" />
+  {!sideList && <MediaBand items={data.media.slice(1)} captions={false} tone="default" />}
 
-  {gridItems.length > 0 && (
+  {sideList && (
+    <FeatureRow heading={data.listHeading} gallery={data.media}>
+      <PhotoRows items={sideRows} label={`Pages under ${page.h1}`} />
+    </FeatureRow>
+  )}
+
+  {!sideList && gridItems.length > 0 && (
     <ChildCards
       of={page.slug}
       extra={extraCards}

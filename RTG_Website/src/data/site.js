@@ -104,3 +104,7 @@ export const PROOF_DISPLAY = {
   cptDepthM: { value: `${PROOF.cptDepthM.toLocaleString('en-GB')} m`, label: 'Proven CPT sampling working depth' },
   loadTestTe: { value: `${PROOF.loadTestTe} Te`, label: 'Load tested in-house' },
 };
+
+/** Fills "{loadTestTe}"-style tokens in frontmatter text, which cannot use
+ *  <Fig>. Unknown tokens (Hub's "{designs}") are left for their own caller. */
+export const withFigs = (s) => s?.replace(/\{(\w+)\}/g, (token, key) => PROOF_DISPLAY[key]?.value ?? token);

@@ -853,3 +853,21 @@ table.spec .spec-opt{display:block}
 .range-figs .stats .stat b{font-size:clamp(22px,2.5vw,36px);line-height:1.15;margin-bottom:10px;white-space:normal;text-wrap:balance}
 /* a lone photo narrower than the page is never upscaled, so it sits centred */
 .range-photos .mband-grid[data-count="1"] .mband-plate{margin-inline:auto}
+
+/* Several photographs in one feature-row media column: stacked, each at its own shape. */
+.frow-media:has(> .frow-plate + .frow-plate){flex-direction:column;align-items:stretch;gap:20px}
+.frow-media:has(> .frow-plate + .frow-plate) .frow-plate{aspect-ratio:auto;max-height:none}
+/* The numbered list inside a feature row (Lifecycle overview). */
+.frow-copy .mkt-list.no-img a{grid-template-columns:minmax(0,1fr) 44px;row-gap:6px}
+.frow-copy .mkt-list h3{grid-column:1;grid-row:1}
+.frow-copy .mkt-list p{grid-column:1;grid-row:2}
+.frow-copy .mkt-list .mkt-go{grid-column:2;grid-row:1 / span 2}
+@media (max-width:520px){.frow-copy .mkt-list.no-img a{grid-template-columns:minmax(0,1fr)}}
+
+/* Lifecycle photo groups: held narrower than the page, with no double gap between groups. */
+.lc-photos .mband > .wrap{max-width:960px}
+.lc-photos > .mband + .mband{padding-top:0}
+.lc-photos .sechd h2{max-width:26ch}
+/* Text cards that lead nowhere: only as tall as their words, and no lift. */
+.lc-notes .ecard{min-height:0}
+.info-grid.lc-notes > .ecard:hover{transform:none;border-color:var(--rule)}
