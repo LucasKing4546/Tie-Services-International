@@ -13,7 +13,7 @@ Canva: https://www.canva.com/design/DAHcNR8uI7M/6U9KsfAFh1IJ0uiREixklw/edit
 |---|---|---|
 | 3 | Sectors (S) | Built 2026-11-30 (see below) |
 | 4 | Equipment (E) | Built 2026-11-30 (`docs/equipment-restructure.md`) |
-| 5-6 | Lifecycle | Not started |
+| 5-6 | Lifecycle | Decisions confirmed 2026-11-30 (`docs/lifecycle-restructure.md`); plan next |
 | 7 | Manufacturing | Not started |
 | 2 + 9 | About us | Future section, ignore for now |
 | 8 | Total Quality Management | Future section, ignore for now |

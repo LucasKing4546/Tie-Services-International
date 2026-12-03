@@ -25,3 +25,18 @@ The page for one **Standard design**. It is reached from the equipment search an
 
 **Application**:
 A duty a **Standard design** is suited to, such as survey, geotechnical or seismic. A design can have several or none. An application is not a **Sector**: one **Sector** can cover several applications.
+
+**Lifecycle**:
+The support RTG gives a machine already in service, whether RTG or another maker built it: **Condition assessment**, **Refurbishment** and **Upgrade**, **Re-certification**, spares and field service.
+
+**Condition assessment**:
+The examination of a machine in service by stripping, measuring and non-destructive testing, ending in a written report that says for each component whether to reuse, rework or replace it. It is also the first step of a **Refurbishment**.
+
+**Refurbishment**:
+The rebuild of a machine in service that reuses its sound components.
+
+**Upgrade**:
+Added capability, or new systems in place of obsolete ones, normally carried out during a **Refurbishment**.
+
+**Re-certification**:
+Inspection, load testing and reissued documentation for the class renewal of a machine in service.
