@@ -3,7 +3,7 @@
 Decisions in `docs/about-restructure.md` are binding. The Fugro name is
 "McGonnigle".
 **Status: approved and built on 2026-12-05.** Changed since approval: the Fugro
-name is "McGonnigle"; the three new photos are screenshots the user supplied.
+name is "McGonnigle" (from `docs/proof-restructure.md`, to confirm); the three new photos are screenshots the user supplied.
 **[C]** = Claude's wording, not in the deck or on today's pages.
 
 ## Layout of `/about/`

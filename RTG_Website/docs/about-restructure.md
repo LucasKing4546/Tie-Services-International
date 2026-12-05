@@ -48,8 +48,9 @@ No redirects: the new site has never been public.
 - Browser title, search description, keywords and photo alt text: Claude drafts
   them with the plan; the user approves.
 
-- The Fugro person is spelled "McGonnigle" (user, 2026-12-05, in the Proof
-  task; replaces the earlier "McGunnigle").
+- The Fugro person is built as "McGonnigle", following
+  `docs/proof-restructure.md`, which was still awaiting confirmation. The user
+  had earlier given "McGunnigle" here. To be confirmed.
 
 ## For the planner
 - Manufacturing is committed (`c0593395`, `d9de1dc2`): start from those page and
