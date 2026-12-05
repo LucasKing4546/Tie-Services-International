@@ -66,10 +66,9 @@ sections for S; do not assume the same elsewhere.
   `docs/manufacturing-plan.md`. Terms are in `GLOSSARY.md`.
 - "Tier 4" stays in the Proof wording (P-04 and one P-01 blurb) until the Proof
   restructure.
-- Not changed: the workbook's SEO Keywords and Image Brief sheets still name
-  C-01, C-03, C-04 and the tiers. The build does not read them.
-- Found, not fixed: two-column lists (`.prose.lists`) stay in two columns on a
-  phone on Sector and Product pages. Only Manufacturing is fixed.
+- The workbook's SEO Keywords rows for the old tier pages now target C-00, and
+  the Image Brief names the discipline instead of the tier.
+- Two-column lists stack in one column below 900px on every page that has them.
 
 ## Reading Canva and the photos
 - `read-design` with `page_indices` gives a page's text. The text is flattened:

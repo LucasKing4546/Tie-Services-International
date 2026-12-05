@@ -695,7 +695,8 @@ table.spec .gap{text-transform:uppercase;letter-spacing:.1em;font-size:.8em}
   margin:0 0 14px;padding-top:0;border-top:0}
 .prose.lists ul,.prose.lists ol,.prose.lists p,.prose.lists li{break-inside:avoid}
 .prose.lists p,.prose.lists ul{font-size:16px}
-@media (max-width:900px){.prose.lists{columns:1}}
+/* same selector as the two-column rule above, or it loses on specificity */
+@media (max-width:900px){.prose.lists:has(> .lgrp ~ .lgrp){columns:1}}
 
 /* ---------- equipment finder (EquipmentFinder.astro) ----------
    Filter bar over a ruled spec list. Controls reuse .field; rows follow the
@@ -867,4 +868,3 @@ table.spec .spec-opt{display:block}
 .mfg .prose h3{margin:28px 0 10px}
 /* IMG-C00-F is only 285px wide: never shown larger than that. */
 .mfg .frow-rev .frow-media > .frow-plate:nth-child(3){width:100%;max-width:285px;align-self:center}
-@media (max-width:620px){.mfg .prose.lists:has(> .lgrp){columns:1}}
