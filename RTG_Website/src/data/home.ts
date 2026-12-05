@@ -78,26 +78,14 @@ export const EQUIPMENT = [
 
 export const MANUFACTURING = {
   heading: 'Contract manufacturing',
-  body: 'Your design, built and tested in our factory. Four cumulative scopes, from structural fabrication to a commissioned machine.',
+  body: 'Your design, built and tested in our factory. Each discipline hands over to the next inside the same factory and the same quality system.',
   link: { label: 'Contract manufacturing', href: '/contract-manufacturing/' },
 };
 
-/** The four-tier contract-manufacturing scope ladder — C-01…C-04. */
-export const TIERS = [
-  { n: '01', title: 'Structural fabrication', href: '/contract-manufacturing/structural-fabrication/',
-    lede: 'Welded structures to your drawings.',
-    points: ['EN ISO 3834 discipline', 'NDT to ISO 9712 level 2', '100% traceability on main structural welds',
-             'Machining to 12 m and 10 t in one setup'] },
-  { n: '02', title: 'Mechanical assembly', href: '/contract-manufacturing/mechanical-assembly/',
-    lede: 'Drums, shafts, bearings, gearboxes, brakes, sheaves and level wind.',
-    points: ['Torqued, aligned and rotation checked'] },
-  { n: '03', title: 'Hydraulic & electrical build', href: '/contract-manufacturing/hydraulic-electrical-build/',
-    lede: 'Power units, pipework, panels and instrumentation.',
-    points: ['Pipework flushed to class', 'Valve blocks', 'Panels, cabling and instrumentation'] },
-  { n: '04', title: 'Automation, test & commissioning', href: '/contract-manufacturing/automation-test-commissioning/',
-    lede: 'PLC and HMI loading, then proof under load.',
-    points: ['Interlock proving', `Load test to ${PROOF.loadTestTe} Te under class witness`,
-             'Certification dossier', 'Vessel commissioning'] },
+/** The seven in-house disciplines, as C-00 sets them out. */
+export const DISCIPLINES = [
+  'Fabrication', 'Machining', 'Blasting and painting', 'Mechanical assembly',
+  'Electrical and automation', 'Hydraulic installation', 'Testing',
 ];
 
 export const SERVICE = {

@@ -1,0 +1,10 @@
+---
+/**
+ * A wide table that scrolls sideways on a narrow screen rather than pushing the
+ * page. The region is focusable and named so the keyboard can scroll it.
+ */
+interface Props { label: string }
+const { label } = Astro.props;
+---
+
+<div class="tscroll" role="region" aria-label={label} tabindex="0"><slot /></div>

@@ -12,7 +12,7 @@ Romanian-manufactured maker of heavy marine deck equipment: winches, launch and
 recovery systems, cable and pipe tensioners, deck cranes and hydraulic power
 units for offshore research, hydrographic survey and geotechnical vessels.
 
-- **60 pages** (plus 93 hidden machine pages) across **17 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
+- **54 pages** (plus 93 hidden machine pages) across **16 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
 - Designed in the UK, built and tested in Satu Mare, Romania. A family business in
   deck machinery since 1978; Romica Tie Group itself dates from 2003.
 - **Copy source:** `RTG_Website_Copy_Concise.docx` (Draft 1, October 2026) is the
@@ -21,13 +21,18 @@ units for offshore research, hydrographic survey and geotechnical vessels.
   than "50 years".
 - **Restructure in progress (from 2026-11-30):** the site is being rebuilt from
   RTG's new Canva deck, one section at a time, and nothing deploys until all
-  sections are done (`docs/HANDOFF-restructure.md`). Sectors, Equipment and
-  Lifecycle are done: the deck's text replaces the earlier copy
+  sections are done (`docs/HANDOFF-restructure.md`). Sectors, Equipment,
+  Lifecycle and Manufacturing are done: the deck's text replaces the earlier copy
   (`docs/sectors-restructure.md`, `docs/equipment-restructure.md`,
   `docs/lifecycle-restructure.md`,
+  `docs/manufacturing-restructure.md`,
   `docs/adr/0001-sectors-follow-the-canva-deck.md`). Lifecycle keeps the few
   earlier passages listed in its decisions. Other sections still carry the
   October copy.
+- **Manufacturing:** one long page (C-00) with the deck's content, in the deck's
+  order, plus IP protection (C-06), EU-origin fabrication (C-07) and the
+  documentation form (C-09). The four tier pages, bespoke design and capacity
+  pages are gone (`docs/manufacturing-restructure.md`).
 - **Equipment:** an overview (E-00) and six ranges (E-01 Winches, E-02 Launch and
   recovery, E-03 Cranes, E-04 Cable tensioners, E-05 Power units, E-06 Portable
   spreads), each with the finder. Every one of the 93 standard designs has a
@@ -211,7 +216,7 @@ npm run audit      # SEO + content-protection gates — must pass before deploy
 
 ---
 
-## 4. The 17 templates
+## 4. The 16 templates
 
 Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 
@@ -221,15 +226,14 @@ Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 | `Hub` | 8 | **Done** | Section landing pages. Sectors, Equipment, Winches, Proof, Resources… L-00 alone lists its pages as numbered text rows beside two photos. |
 | `Sector` | 6 | **Done** | S-01…S-06, in the Canva deck's order: photo hero, two lists, uncaptioned photos, the equipment finder pre-selected by `finderApps`, proof bar. No intro buttons or closing contact section. |
 | `Product` | 6 | **Done** | The six equipment range pages (E-01…E-06): photo hero, four highlight figures, two lists, uncaptioned photos, the finder pre-selected by `finderRange`, proof bar. Spec tables now live on the machine pages. |
-| `Service` | 4 | **Done** | Lifecycle and contract-manufacturing services. Only Lifecycle pages set `media` beside the steps, `notes` as text cards and `galleries` (photo groups). |
-| `Tier` | 4 | **Done** | The four-tier scope ladder, C-01…C-04. |
-| `Form` | 8 | **Done** | Eight forms. See §5 — none of them have a backend yet. |
+| `Service` | 3 | **Done** | Lifecycle services. `media` sits beside the steps, `notes` are text cards, `galleries` are photo groups. |
+| `Form` | 7 | **Done** | Seven forms. See §5 — none of them have a backend yet. |
 | `Case` | 4 | **Done** | Case studies. P-03 has real data; the rest need RTG input. |
 | `Proof` | 4 | **Done** | Certifications, test facility, references, testimonials. |
 | `About` | 4 | **Done** | Company, people & facility, QHSE, sustainability. A-01 and A-02 carry the copy document's text with RTG-to-supply markers; A-03 and A-04 stay draft. |
 | `Legal` | 4 | **Done** | Privacy, cookies, terms, accessibility. All four still draft — needs legal review, none have real policy text yet. |
 | `Contact` | 2 | **Done** | Contact and agents. Office addresses are published; named contacts, phones, emails and agents are still RTG-to-supply markers. |
-| `Ladder` | 1 | **Done** | Contract-manufacturing hub — the scope ladder. |
+| `Ladder` | 1 | **Done** | Contract manufacturing (C-00): photo hero, the deck's sections laid out in the MDX body (`Section`, `Prose`, `FeatureRow`, `TableScroll`), its own figures strip. No closing contact section. |
 | `Guide` | 1 | **Done** | "Refurbish, upgrade or replace?" decision guide. |
 | `Policy` | 1 | **Done** | "Your IP, protected". Commercially important. |
 | `Article` | 1 | **Done** | EU-origin fabrication. `Article` schema. |
@@ -238,7 +242,7 @@ Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 Get the exact page list for a template with `pagesByTemplate('Sector')`. A
 template's own component doc comment records where it deliberately diverges
 from the plan's original block description to match how the content was
-actually authored (Ladder, Tier, Service, Guide all do this for one block
+actually authored (Service and Guide both do this for one block
 each) — read it before assuming the plan text is exactly what the code does.
 
 ---
@@ -252,7 +256,7 @@ These are real and unresolved. Flag them; do not invent content to fill them.
    title tags said "Romica Engineering LTD", social handles say "Romica
    Engineering", datasheets are prefixed "REL", and two domains resolve. Every
    canonical, OG tag, sitemap entry and schema node depends on this.
-2. **No form backend.** Eight forms are specified. They need a server endpoint,
+2. **No form backend.** Seven forms are specified. They need a server endpoint,
    CRM integration and an alert to the account owner. A honeypot field named
    `website` must be present and any submission that fills it rejected.
 3. **Gated documents are not built.** Datasheets must be generated on request,
@@ -292,7 +296,7 @@ These are real and unresolved. Flag them; do not invent content to fill them.
    written permission from each person quoted before launch.
 7a. **Only RTG can supply**: certificate
    numbers and expiry dates; insurance limits; refurbishment lead times by scope
-   band; current capacity by tier; the tariff and origin position confirmed with
+   band; the tariff and origin position confirmed with
    a customs adviser; overall envelope and dry weight per configuration.
 8. ~~Fonts load from Google.~~ Done: Archivo, Inter and JetBrains Mono are
    self-hosted through @fontsource packages, imported in `Base.astro`.
@@ -313,7 +317,8 @@ enforces it and **fails the build**.
   diameter. Publish performance figures and an overall bounding envelope instead.
   *Publish the box, not the arrangement inside it.*
 - **No component makes or part numbers** — slip ring models, gearmotor
-  manufacturers, welding machine models. Use generic descriptions.
+  manufacturers. Use generic descriptions. RTG's own workshop machines and
+  welding sets may be named (decided by the site owner on 2026-12-03).
 - A technical drawing generally attracts copyright in its own right, and a
   derived drawing can infringe. This matters commercially as well as legally.
 
@@ -328,7 +333,7 @@ depth gauge (removed by the site owner on 2026-10-29).
 
 **Carousels never move with page scroll** (decided 2026-10-29). Card rails
 (`ScrollTrack`, `Carousel`) are native scroll-snap rows moved by swipe/drag or
-their prev/next buttons; the homepage Tiers are tabs. Nothing pins.
+their prev/next buttons. Nothing pins.
 
 **The descent is one background, not per-section colours**: `<main>` carries a
 single gradient (`--sea-0` → `--sea-1` → `--sea-2`, `src/styles/ocean.css`) and
@@ -336,8 +341,8 @@ every section sits transparent on it. Do not give a section its own opaque
 background. **Exception, the homepage (2026-11-05):** it follows
 `romica-website-concept.html` — every section below the waterline is a solid band, one
 step deeper than the last, from the teal surface to the abyss (never a light
-band under water), with ruled lists and the contract-manufacturing tiers as
-four visible columns. Corners stay the site's own. Scoped in `home.css` under
+band under water), with ruled lists and the seven manufacturing disciplines
+as a two-column list. Corners stay the site's own. Scoped in `home.css` under
 `.home-main`; inner pages are unchanged. `Section`'s `tone="off"` / `tone="navy"` are faint translucent panels.
 
 Two palettes (decided 2026-10-29). The brand navy and red from the live RTG
@@ -376,7 +381,7 @@ no reversed version.
   one rule in `tokens.css`. Red cannot reach 3:1 on the water.
 - **Motion budget, three pieces:** waves, the vessel arriving, the quiet reveals.
   Entrance motion is a closed set: masked reveals (`.rl`), `.fu` fade-up,
-  `.stag` stagger, the tier tab crossfade and the mobile menu. Hover is a closed
+  `.stag` stagger and the mobile menu. Hover is a closed
   set too: 2px button lift, 8px card lift, red fill on link targets, the image
   zoom, the index-row slide and the arrow disc. Add nothing to either. Never
   drive a carousel, pin or content switch from page scroll.
@@ -481,8 +486,8 @@ figures above, not a static file to link to.
 None open. The September 2026 folder (`Claude website/`) was superseded by
 `RTG_Website_Copy_Concise.docx` (§1), which replaced the text of 52 pages in
 October 2026. What is still missing is marked on each page: run
-`grep -rn "<Gap>|TO SUPPLY" src/content/pages` for the live list. The 18 pages
-the document does not cover (C-05, C-09, Y-04, P-02, P-04, P-05, R-00 to R-04,
+`grep -rn "<Gap>|TO SUPPLY" src/content/pages` for the live list. The pages
+the document does not cover (C-09, Y-04, P-02, P-04, P-05, R-00 to R-04,
 A-03, A-04, X-04, Z-01 to Z-04) keep their earlier text.
 
 ## graphify

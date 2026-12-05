@@ -60,6 +60,15 @@
  * registered: it has names and roles baked into the image, so PageHero's
  * caption/scrim treatment overlaps it. Register it when a plain "meet the
  * team" block exists.
+ *
+ * IMG-C00-* are the Manufacturing photos from page 7 of the deck. On
+ * 2026-12-03 the site owner confirmed that IMG-C00-C, -D, -E and -H, which
+ * look like stock or maker's images, may be published, that logos on workshop
+ * machines stay, and that IMG-C00-L and -M are used as they are although they
+ * show recognisable faces, a cap logo and printed supplier boxes. IMG-C00-J
+ * shows the shop crane lettering "Street". Trimmed to rectangles: IMG-C00-B,
+ * -F, -G, -H, -K, -L, -M (IMG-C00-B loses part of the jacket logo, decided
+ * 2026-12-05).
  */
 import type { ImageMetadata } from 'astro';
 
@@ -87,6 +96,19 @@ import s06a from '../assets/sectors/s06-a.jpg';
 import s06b from '../assets/sectors/s06-b.png';
 import s06c from '../assets/sectors/s06-c.png';
 
+import c00a from '../assets/manufacturing/c00-a.jpg';
+import c00b from '../assets/manufacturing/c00-b.jpg';
+import c00c from '../assets/manufacturing/c00-c.jpg';
+import c00d from '../assets/manufacturing/c00-d.jpg';
+import c00e from '../assets/manufacturing/c00-e.jpg';
+import c00f from '../assets/manufacturing/c00-f.jpg';
+import c00g from '../assets/manufacturing/c00-g.jpg';
+import c00h from '../assets/manufacturing/c00-h.jpg';
+import c00i from '../assets/manufacturing/c00-i.jpg';
+import c00j from '../assets/manufacturing/c00-j.jpg';
+import c00k from '../assets/manufacturing/c00-k.jpg';
+import c00l from '../assets/manufacturing/c00-l.jpg';
+import c00m from '../assets/manufacturing/c00-m.jpg';
 import homeA from '../assets/home/home-fleet-vessel.jpg';
 import e00carda from '../assets/equipment/e00-card-a.jpg';
 import e00cardb from '../assets/equipment/e00-card-b.jpg';
@@ -239,6 +261,19 @@ export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-DS96-C': ds96c,
   'IMG-10TE-A': te10a,
   'IMG-10TE-B': te10b,
+  'IMG-C00-A': c00a,
+  'IMG-C00-B': c00b,
+  'IMG-C00-C': c00c,
+  'IMG-C00-D': c00d,
+  'IMG-C00-E': c00e,
+  'IMG-C00-F': c00f,
+  'IMG-C00-G': c00g,
+  'IMG-C00-H': c00h,
+  'IMG-C00-I': c00i,
+  'IMG-C00-J': c00j,
+  'IMG-C00-K': c00k,
+  'IMG-C00-L': c00l,
+  'IMG-C00-M': c00m,
   'IMG-L00-A': l00a,
   'IMG-L00-B': l00b,
   'IMG-L00-C': l00c,

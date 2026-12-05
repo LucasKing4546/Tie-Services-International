@@ -5,10 +5,10 @@
  * derived from PROOF, so a single correction there propagates everywhere.
  * Never hardcode a figure directly in a template or MDX body.
  */
-import { PROOF, PROOF_DISPLAY } from '@data/site.js';
+import { PROOF_DISPLAY } from '@data/site.js';
 import { isNumericStat, statDigits, statLead, statSuffix } from '@lib/blocks';
 
-type ProofKey = keyof typeof PROOF;
+type ProofKey = keyof typeof PROOF_DISPLAY;
 
 interface Props {
   keys?: ProofKey[];

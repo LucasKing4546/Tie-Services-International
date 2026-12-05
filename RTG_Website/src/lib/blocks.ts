@@ -45,7 +45,7 @@ export interface ImgBrief {
   position?: string;
 }
 
-export type FieldType = 'text' | 'email' | 'tel' | 'number' | 'date' | 'textarea' | 'select' | 'file';
+export type FieldType = 'text' | 'email' | 'tel' | 'number' | 'date' | 'textarea' | 'select' | 'checkboxes' | 'file';
 
 export interface FieldSpec {
   label: string;

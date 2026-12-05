@@ -48,21 +48,6 @@
   .irows-list a:hover .irows-blurb,.irows-list a:hover .irows-go{transform:none}
 }
 
-/* ---------- TierCard: the four-tier ladder ---------- */
-.tier-card{min-height:440px;border-radius:20px;border:1px solid rgba(255,255,255,.12);
-  transition:transform .45s var(--e-heavy)}
-.tier-card::after{background:linear-gradient(180deg,rgba(13,43,59,.05) 0%,rgba(13,43,59,.6) 50%,rgba(13,43,59,.96) 100%)}
-.tier-num{top:10px;right:20px;font-size:clamp(120px,14vw,168px);letter-spacing:-.04em;color:rgba(255,255,255,.16)}
-.tier-card-body{padding:32px}
-.tier-card-body .lc-n{display:inline-block;background:var(--red);color:#fff;padding:5px 12px;border-radius:100px;
-  letter-spacing:.12em;margin:0 0 16px}
-.tier-card-body h3{font-size:clamp(26px,2.6vw,32px)!important;letter-spacing:-.03em;line-height:1.1}
-.tier-card-body p{color:rgba(255,255,255,.9);font-size:15px;line-height:1.55}
-@media (hover:hover) and (prefers-reduced-motion:no-preference){
-  .tier-card:hover{transform:translateY(-8px);
-    }
-}
-
 /* ---------- FeaturedCase ---------- */
 .case{gap:clamp(36px,6vw,96px)}
 .case h2{font-size:clamp(28px,3.6vw,50px);letter-spacing:-.04em;line-height:1.06;max-width:16ch}

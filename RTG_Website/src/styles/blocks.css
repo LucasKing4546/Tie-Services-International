@@ -476,37 +476,6 @@ html.js .cmp.sweep .cmp-handle{transition:left .8s var(--e-heavy)}
   .lc-band{padding:24px 22px;gap:20px}
 }
 
-/* ---------- tier card (TierCard.astro) ----------
-   The scope-ladder carousel on the manufacturing page (Ladder.astro): a
-   picture-background card per tier. The picture is ImageSlot's honest
-   placeholder (CLAUDE.md #5.5 - no real photography yet), positioned to
-   fill the card behind a scrim rather than an invented photo. */
-.tier-card{position:relative;border-radius:16px;overflow:hidden;min-height:360px;background:var(--panel-2);
-  display:flex;align-items:flex-end;isolation:isolate}
-.tier-card .imgslot{position:absolute;inset:0;border-radius:0;border:none;aspect-ratio:auto;
-  padding:0;background:transparent}
-/* The card carries its own tier title and body, so the plate's caption and
-   registration mark would only compete with them under the scrim. */
-.tier-card .imgslot b,.tier-card .imgslot span,.tier-card .imgslot::after{display:none}
-/* The plate's default white ground/grid would read as a washed-out box
-   under the scrim, so it's recoloured to a light-on-navy texture instead —
-   dropping in a real photograph later needs no change here. */
-.tier-card .imgslot::before{opacity:.14;mask-image:none;background-size:30px 30px;
-  background-image:linear-gradient(rgba(255,255,255,.75) 1px,transparent 1px),
-                   linear-gradient(90deg,rgba(255,255,255,.75) 1px,transparent 1px)}
-/* The tier number as a graphic element, not a label — sized as texture and
-   set well back so the title stays the thing you read first. */
-.tier-num{position:absolute;top:16px;right:24px;z-index:1;
-  font-family:var(--f-d);font-weight:800;font-size:120px;line-height:.9;
-  letter-spacing:-.06em;color:rgba(255,255,255,.13);font-variant-numeric:tabular-nums;
-  pointer-events:none}
-.tier-card::after{content:"";position:absolute;inset:0;z-index:0;
-  background:linear-gradient(180deg,rgba(13,43,59,.1) 0%,rgba(13,43,59,.55) 55%,rgba(13,43,59,.94) 100%)}
-.tier-card-body{position:relative;z-index:1;padding:30px}
-.tier-card-body .lc-n{color:rgba(255,255,255,.7)}
-.tier-card-body h3{color:#fff}
-.tier-card-body p{color:rgba(255,255,255,.78);margin:10px 0 0}
-
 /* ---------- case / quote (Quote.astro, FeaturedCase.astro) ---------- */
 .case{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
 @media (max-width:900px){.case{grid-template-columns:1fr;gap:34px}}
@@ -635,6 +604,12 @@ table.spec .gap{text-transform:uppercase;letter-spacing:.1em;font-size:.8em}
    visual cue that the field is intentionally locked, not broken. */
 .field input:read-only,.field select:disabled{background:var(--panel);color:var(--ink-2)}
 .hint{font-size:13px;color:var(--ink-2);margin:0}
+/* tick-box group (FormField.astro, type "checkboxes") */
+.checks{border:0;margin:0;padding:0;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+.checks legend{font-family:var(--f-m);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);padding:0;margin-bottom:12px}
+.checks label{display:flex;align-items:center;gap:10px;min-height:24px;font-size:15px;color:var(--ink)}
+.checks input{width:18px;height:18px;flex:none;margin:0}
+.checks .hint{grid-column:1 / -1}
 .consent{display:flex;align-items:flex-start;gap:10px}
 .consent label{font-size:14px;color:var(--ink-2);text-transform:none;letter-spacing:0;font-family:var(--f-b)}
 /* honeypot - never shown, never tabbed to; a filled value marks the submission as spam */
@@ -878,3 +853,18 @@ table.spec .spec-opt{display:block}
 /* Three stacked photographs plus the header need about 900px of screen; on a
    shorter one let them scroll. Pairs fit, so they stay sticky. */
 @media (max-height:900px){.frow-media:has(> .frow-plate + .frow-plate + .frow-plate){position:static}}
+
+/* ---------- wide tables in an MDX body (TableScroll.astro) ---------- */
+.tscroll{overflow-x:auto;margin:24px 0}
+/* parts-content.css makes a prose table its own scroller with unwrapped
+   headers; here the named region scrolls and the table stays a table. */
+.prose .tscroll table:not(.spec){display:table;width:100%;min-width:620px;overflow:visible;margin:0}
+.prose .tscroll table:not(.spec) th{white-space:normal}
+.prose .tscroll table:not(.spec) :is(th,td){vertical-align:top;padding:12px}
+/* Manufacturing (Ladder.astro): many short sections, so tighter than the default. */
+.mfg > .sec{padding-block:clamp(36px,4vw,56px)}
+.mfg .prose h2{margin-top:0}
+.mfg .prose h3{margin:28px 0 10px}
+/* IMG-C00-F is only 285px wide: never shown larger than that. */
+.mfg .frow-rev .frow-media > .frow-plate:nth-child(3){width:100%;max-width:285px;align-self:center}
+@media (max-width:620px){.mfg .prose.lists:has(> .lgrp){columns:1}}

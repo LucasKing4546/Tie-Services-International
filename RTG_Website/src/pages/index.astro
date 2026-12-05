@@ -19,7 +19,7 @@ import Voices from '@components/home/Voices.astro';
 import Conditions from '@components/home/Conditions.astro';
 import PhotoList from '@components/blocks/PhotoList.astro';
 import CaseStudies from '@components/home/CaseStudies.astro';
-import TierLadder from '@components/home/TierLadder.astro';
+import Manufacturing from '@components/home/Manufacturing.astro';
 import LifecycleSteps from '@components/home/LifecycleSteps.astro';
 import FinderEntry from '@components/home/FinderEntry.astro';
 import { EQUIPMENT, SECTORS } from '@data/home';
@@ -36,7 +36,7 @@ const sectors = SECTORS.map((s) => ({ title: s.name, blurb: s.blurb, href: s.hre
       <FinderEntry />
     </PhotoList>
     <Conditions />
-    <TierLadder />
+    <Manufacturing />
     <LifecycleSteps />
     <Voices />
     <Statement />

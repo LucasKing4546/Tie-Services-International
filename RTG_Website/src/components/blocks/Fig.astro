@@ -8,7 +8,7 @@
  */
 import { PROOF, PROOF_DISPLAY } from '@data/site.js';
 
-type ProofKey = keyof typeof PROOF;
+type ProofKey = keyof typeof PROOF & keyof typeof PROOF_DISPLAY;
 
 interface Props {
   of: ProofKey;

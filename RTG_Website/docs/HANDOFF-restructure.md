@@ -14,7 +14,7 @@ Canva: https://www.canva.com/design/DAHcNR8uI7M/6U9KsfAFh1IJ0uiREixklw/edit
 | 3 | Sectors (S) | Built 2026-11-30 (see below) |
 | 4 | Equipment (E) | Built 2026-11-30 (`docs/equipment-restructure.md`) |
 | 5-6 | Lifecycle | Built 2026-12-03 (`docs/lifecycle-restructure.md`) |
-| 7 | Manufacturing | Decisions confirmed 2026-12-03 (`docs/manufacturing-restructure.md`); plan next |
+| 7 | Manufacturing | Built 2026-12-05 (`docs/manufacturing-restructure.md`) |
 | none | Shipyards (Y) | Removed 2026-12-05 (`docs/yards-restructure.md`); Y-04 to be moved later |
 | 2 + 9 | About us | Future section, ignore for now |
 | 8 | Total Quality Management | Future section, ignore for now |
@@ -60,6 +60,16 @@ sections for S; do not assume the same elsewhere.
 - Same six page IDs and addresses. L-04 stays noindex until RTG supplies the
   spares and response-time details.
 - Frontmatter text writes the load-test figure as `{loadTestTe}`.
+
+## Section C: built 2026-12-05
+- Decisions: `docs/manufacturing-restructure.md`; plan, texts and answers:
+  `docs/manufacturing-plan.md`. Terms are in `GLOSSARY.md`.
+- "Tier 4" stays in the Proof wording (P-04 and one P-01 blurb) until the Proof
+  restructure.
+- Not changed: the workbook's SEO Keywords and Image Brief sheets still name
+  C-01, C-03, C-04 and the tiers. The build does not read them.
+- Found, not fixed: two-column lists (`.prose.lists`) stay in two columns on a
+  phone on Sector and Product pages. Only Manufacturing is fixed.
 
 ## Reading Canva and the photos
 - `read-design` with `page_indices` gives a page's text. The text is flattened:

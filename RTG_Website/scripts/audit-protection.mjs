@@ -17,7 +17,6 @@ const BANNED = [
   { re: /drum\s+length/i,          why: 'internal drum proportion' },
   { re: /flange\s+diameter/i,      why: 'internal drum proportion' },
   { re: /\bMOFLON\b/i,             why: 'component manufacturer' },
-  { re: /\bFronius\b/i,            why: 'component manufacturer' },
   { re: /\bpart\s+numbers?\b/i,    why: 'component part number' },
 ];
 

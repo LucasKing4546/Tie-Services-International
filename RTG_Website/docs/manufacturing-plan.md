@@ -1,7 +1,7 @@
 # Task C: Manufacturing, implementation plan and texts (2026-12-03)
 
 Decisions in `docs/manufacturing-restructure.md` are binding.
-**Status: approved by the user on 2026-12-05.**
+**Status: approved by the user on 2026-12-05; built the same day.**
 **[C]** = Claude's wording, not in the deck or on today's pages.
 
 ## Layout of C-00

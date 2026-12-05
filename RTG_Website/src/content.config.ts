@@ -83,8 +83,8 @@ const formField = z
     name: z.string().regex(/^[a-z][a-z0-9_]*$/, 'field name must be lower_snake_case'),
     // 'file' is C-09's upload form (multiple files; the form switches to
     // multipart encoding when any field is a file).
-    type: z.enum(['text', 'email', 'tel', 'number', 'date', 'textarea', 'select', 'file']).default('text'),
-    /** Populated only when type is 'select'. */
+    type: z.enum(['text', 'email', 'tel', 'number', 'date', 'textarea', 'select', 'checkboxes', 'file']).default('text'),
+    /** Populated only when type is 'select' or 'checkboxes'. */
     options: z.array(z.string()).default([]),
     hint: z.string().optional(),
     required: z.boolean().default(false),
@@ -92,6 +92,11 @@ const formField = z
   .refine((f) => f.type !== 'select' || f.options.length > 0, {
     message: 'a select field needs options',
     path: ['options'],
+  })
+  .refine((f) => f.type !== 'checkboxes' || (f.options.length > 0 && !f.required), {
+    // lib/forms.ts has no "tick at least one" check, so a required group would never be enforced.
+    message: 'a checkboxes field needs options and cannot be required',
+    path: ['type'],
   });
 
 /**

@@ -1,7 +1,7 @@
 # Task C: Manufacturing pages restructure (decisions, 2026-12-03)
 
 **Status: confirmed by the user on 2026-12-03, with the four Manufacturing terms
-in `GLOSSARY.md`. No Manufacturing code changed.**
+in `GLOSSARY.md`. Built on 2026-12-05.**
 
 Agreed in a question session. Source: Canva deck `DAHcNR8uI7M`, page 7.
 Nothing deploys until the whole restructure (all tasks) is done.

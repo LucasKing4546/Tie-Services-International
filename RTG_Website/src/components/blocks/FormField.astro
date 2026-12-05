@@ -27,23 +27,36 @@ const common = {
 };
 ---
 
-<div class="field">
-  <label for={field.name}>
-    {field.label}
-    {field.required && <em> *</em>}
-  </label>
-  {field.type === 'textarea' ? (
-    <textarea {...common}></textarea>
-  ) : field.type === 'select' ? (
-    <select {...common}>
-      <option value="">Please choose…</option>
-      {field.options.map((o) => <option value={o}>{o}</option>)}
-    </select>
-  ) : field.type === 'file' ? (
-    <input type="file" multiple {...common} />
-  ) : (
-    <input type={field.type} autocomplete={AUTOCOMPLETE[field.name]} {...common} />
-  )}
-  {field.hint && <p class="hint" id={hintId}>{field.hint}</p>}
-  <p class="err" id={errId} hidden></p>
-</div>
+{field.type === 'checkboxes' ? (
+  <fieldset class="checks" aria-describedby={hintId}>
+    <legend>{field.label}</legend>
+    {field.options.map((o, i) => (
+      <label for={`${field.name}-${i}`}>
+        <input type="checkbox" id={`${field.name}-${i}`} name={field.name} value={o} />
+        {o}
+      </label>
+    ))}
+    {field.hint && <p class="hint" id={hintId}>{field.hint}</p>}
+  </fieldset>
+) : (
+  <div class="field">
+    <label for={field.name}>
+      {field.label}
+      {field.required && <em> *</em>}
+    </label>
+    {field.type === 'textarea' ? (
+      <textarea {...common}></textarea>
+    ) : field.type === 'select' ? (
+      <select {...common}>
+        <option value="">Please choose…</option>
+        {field.options.map((o) => <option value={o}>{o}</option>)}
+      </select>
+    ) : field.type === 'file' ? (
+      <input type="file" multiple {...common} />
+    ) : (
+      <input type={field.type} autocomplete={AUTOCOMPLETE[field.name]} {...common} />
+    )}
+    {field.hint && <p class="hint" id={hintId}>{field.hint}</p>}
+    <p class="err" id={errId} hidden></p>
+  </div>
+)}

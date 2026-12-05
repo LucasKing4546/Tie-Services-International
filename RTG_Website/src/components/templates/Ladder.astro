@@ -1,44 +1,21 @@
 ---
 /**
- * The Ladder template — the contract-manufacturing scope ladder (C-00), the
- * only page on this template. Composition: hero -> the four tiers as
- * linked rows (`cards`, each tier page with its scope) -> the body's short
- * headed lists in two columns -> buttons and the standard band.
- *
- * The rows replace the picture carousel and the separate reference grid
- * below it, which showed the same four tiers twice. Both are still here for
- * a page that sets `steps` or `related` instead.
- *
- * The plan describes each tier's points as read from that tier's own MDX
- * frontmatter, but C-01…C-04 carry that detail as prose, not a structured
- * points list — so this reads C-00's own frontmatter `steps` (a hand-written
- * summary) instead, with `related` resolved into a reference grid linking
- * to each tier page.
- *
- * Known debt: nothing keeps C-00's step summary in sync with what each tier
- * page's own prose says. If a tier's scope changes, both need updating by
- * hand.
- *
- * The four tiers render as TierCard (picture-background) in a ScrollTrack,
- * not StepList's plain rows — every other Step[] consumer (Service, Tier,
- * Guide) still uses StepList; only Ladder wants the carousel treatment.
+ * The Ladder template — contract manufacturing (C-00), the only page on it.
+ * (The name is the page map's: it once showed a four-tier scope ladder.)
+ * Composition: photo hero with one button -> the MDX body, which lays out the
+ * deck's sections itself -> the page's own figures strip. No closing contact
+ * section (docs/manufacturing-restructure.md).
  */
 import { render } from 'astro:content';
 import type { PageMeta } from '@data/pages';
-import type { PageEntry, CardItem } from '@lib/blocks';
-import { cardFrom, hasBody } from '@lib/content';
+import type { PageEntry } from '@lib/blocks';
 import Base from '@layouts/Base.astro';
 import PageHero from '@components/blocks/PageHero.astro';
 import Section from '@components/blocks/Section.astro';
-import SectionHead from '@components/blocks/SectionHead.astro';
 import Prose from '@components/blocks/Prose.astro';
-import ScrollTrack from '@components/blocks/ScrollTrack.astro';
-import TierCard from '@components/blocks/TierCard.astro';
-import IndexRows from '@components/blocks/IndexRows.astro';
-import CardGrid from '@components/blocks/CardGrid.astro';
-import Card from '@components/blocks/Card.astro';
-import Skeleton from '@components/blocks/Skeleton.astro';
-import PageEnding from '@components/blocks/PageEnding.astro';
+import FeatureRow from '@components/blocks/FeatureRow.astro';
+import TableScroll from '@components/blocks/TableScroll.astro';
+import ProofBar from '@components/blocks/ProofBar.astro';
 import { mdxComponents } from '@lib/mdx';
 
 interface Props {
@@ -49,52 +26,17 @@ interface Props {
 const { page, entry } = Astro.props;
 const { data } = entry;
 const { Content } = await render(entry);
-
-const references: CardItem[] = data.related.map((id) => cardFrom({ pageId: id }));
-const tiers: CardItem[] = data.cards.map(cardFrom);
+const components = { ...mdxComponents, Section, Prose, FeatureRow, TableScroll };
 ---
 
 <Base pageId={page.id}>
-  <PageHero
-    page={page}
-    eyebrow={data.eyebrow}
-    lede={data.lede}
-    media={data.hero.media}
-    ctas={data.hero.ctas}
-    updated={data.updated}
-  />
+  <PageHero page={page} media={data.hero.media} ctas={data.hero.ctas} />
 
-  <IndexRows items={tiers} heading="Four tiers, cumulative" tone="default" />
+  <div class="mfg">
+    <Content components={components} />
+  </div>
 
-  {data.steps.length > 0 && (
-    <ScrollTrack
-      eyebrow="The scope ladder"
-      heading="Four tiers, cumulative"
-    >
-      {data.steps.map((s) => <TierCard step={s} label="Tier" />)}
-    </ScrollTrack>
-  )}
-
-  {references.length > 0 && (
-    <Section>
-      <SectionHead eyebrow="References" heading="Each tier in detail" level={2} />
-      <CardGrid cols={2} label="Each tier in detail">
-        {references.map((item) => <Card item={item} />)}
-      </CardGrid>
-    </Section>
-  )}
-
-  {hasBody(entry) && (
-    <Section>
-      <Prose class="lists">
-        <Content components={mdxComponents} />
-      </Prose>
-    </Section>
-  )}
-
-  {data.draft && !hasBody(entry) && (
-    <Skeleton label="Tier detail" kind="rows" count={4} />
-  )}
-
-  <PageEnding page={page} proofBar cta={data.cta} draft={data.draft} outline={data.outline} />
+  <Section tone="off" size="sm">
+    <ProofBar keys={['disciplines', 'envelope', 'loadTestTe', 'classMarks']} />
+  </Section>
 </Base>

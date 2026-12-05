@@ -85,6 +85,11 @@ export const PROOF = {
   clients: 50,
   cptDepthM: 3000,
   loadTestTe: 150,
+  /** Workshop figures from the Manufacturing page of the deck. */
+  disciplines: 7,
+  envelopeM: 12,
+  envelopeT: 25,
+  pressureBar: 400,
 };
 
 /**
@@ -101,6 +106,10 @@ export const PROOF_DISPLAY = {
   clients: { value: `${PROOF.clients}+`, label: 'Clients served' },
   cptDepthM: { value: `${PROOF.cptDepthM.toLocaleString('en-GB')} m`, label: 'Proven CPT sampling working depth' },
   loadTestTe: { value: `${PROOF.loadTestTe} Te`, label: 'Load tested in-house' },
+  disciplines: { value: `${PROOF.disciplines}`, label: 'Disciplines in-house, from plate cutting to load testing' },
+  envelope: { value: `${PROOF.envelopeM} m / ${PROOF.envelopeT} t`, label: 'Blasting, painting and crane envelope' },
+  pressureBar: { value: `${PROOF.pressureBar} bar`, label: 'Hydraulic pressure testing' },
+  classMarks: { value: 'DNV & BV', label: 'Class-certified marine production' },
 };
 
 /** Fills "{loadTestTe}"-style tokens in frontmatter text, which cannot use

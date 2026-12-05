@@ -23,7 +23,7 @@ if (!existsSync(outDir)) mkdirSync(outDir, { recursive: true });
 // the site is never blocked on unwritten prose. Ids drop out of this set as
 // their MDX gets hand-written for real.
 const SKIP = new Set([
-  'S-02', 'E-02', 'E-01', 'R-01', 'C-00', 'C-01', 'C-02', 'C-03', 'C-04',
+  'S-02', 'E-02', 'E-01', 'R-01', 'C-00',
   'L-00', 'L-01', 'L-02', 'C-06', 'C-07', 'P-00', 'P-03', 'P-06',
 ]);
 

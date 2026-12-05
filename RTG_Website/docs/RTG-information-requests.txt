@@ -50,7 +50,7 @@ D. MISSING COMPANY / SECTOR FACTS
 D1. S-07 Defence: current class and approval details to state publicly - workshop recognition scheme, welding procedure approval bodies, welder and NDT personnel qualification standards - with current certificate references. The supplied text names some but gives no certificate numbers or dates, so they were held back.
 D2. S-02 marine geotechnical: operator, vessel and year of the 3,000 m CPT working depth record, and whether RTG may name the operator (written permission).
 D3. Written permission to name any client anywhere on the site. A press article names a survey company as a client; it is not named on the site.
-D4. Certificate numbers and expiry dates, insurance limits, refurbishment lead times by scope band, current capacity by manufacturing tier.
+D4. Certificate numbers and expiry dates, insurance limits, refurbishment lead times by scope band.
 D5. Proof figures on the site come from these numbers: 22 years, 1,500 machines, 250 projects, 50 clients, 3,000 m CPT depth record, 150 Te load test. Please confirm each is current and correct. "Seven vessels, fourteen years" (one survey operator's fleet) is also used - please confirm.
 D6. The statement on the defence page that RTG is "around eighty people, privately held, same ownership since 2003" needs confirming as current.
 D7. Contact details: office addresses, phone, email, named contacts and response times. The contact pages are still drafts. The "Talk to an engineer" and "Request the survey range datasheets" buttons need a destination email/phone/WhatsApp (marked TO BE DEFINED in the supplied documents).
