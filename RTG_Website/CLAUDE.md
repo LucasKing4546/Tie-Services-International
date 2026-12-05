@@ -487,7 +487,7 @@ None open. The September 2026 folder (`Claude website/`) was superseded by
 `RTG_Website_Copy_Concise.docx` (§1), which replaced the text of 52 pages in
 October 2026. What is still missing is marked on each page: run
 `grep -rn "<Gap>|TO SUPPLY" src/content/pages` for the live list. The pages
-the document does not cover (C-09, Y-04, P-02, P-04, P-05, R-00 to R-04,
+the document does not cover (Y-04, P-02, P-04, P-05, R-00 to R-04,
 A-03, A-04, X-04, Z-01 to Z-04) keep their earlier text.
 
 ## graphify
