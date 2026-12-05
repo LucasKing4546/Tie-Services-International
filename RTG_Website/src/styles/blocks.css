@@ -2,7 +2,7 @@
    Shared block primitives. Imported by Base.astro, so every page gets them -
    unlike home.css, which is homepage-only. Promoted rules keep their exact
    declarations from home.css; anything genuinely homepage-specific (hero,
-   tiers, .scard, .case-vis, .ecard.lc) stays there.
+   .scard, .case-vis, .ecard.lc) stays there.
    ========================================================================== */
 
 /* ---------- generic section ---------- */
@@ -25,7 +25,7 @@
 
 /* ---------- section head (SectionHead.astro) ----------
    A hairline rule, deliberately no number — numbering is reserved for the
-   places order is a real sequence: StepList and the tiers. Elsewhere a section head's content isn't a numbered step. */
+   places order is a real sequence: StepList. Elsewhere a section head's content isn't a numbered step. */
 .sechd{position:relative;margin-bottom:32px}
 .sechd > *{max-width:900px}
 .strack-head{position:relative}

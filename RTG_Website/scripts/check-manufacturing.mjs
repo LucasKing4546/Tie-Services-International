@@ -28,8 +28,9 @@ for (const [id, text] of [['C-00', c00], ['C-06', c06], ['C-09', c09]]) {
   assert.ok(!/150 Te|400 bar/.test(text), `${id}: use <Fig>, not the figure`);
 }
 assert.ok(c06.includes('returned or archived'), 'C-06: documents are returned or archived');
+// Remove this line in the same edit that closes the Gap.
 assert.ok(c09.includes('<Gap>'), 'C-09: what comes back is still to supply');
-assert.ok(!/Tier/.test(c09), 'C-09: no tiers');
+assert.ok(!/\btiers?\b/i.test(c09), 'C-09: no tiers');
 const boxes = c09.match(/type: "?checkboxes"?[\s\S]*?options:\r?\n((?: {8}- .+\r?\n)+)/);
 assert.equal(boxes?.[1].trim().split('\n').length, 8, 'C-09: eight "Work required" tick boxes');
 
