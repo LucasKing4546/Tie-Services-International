@@ -39,8 +39,8 @@ units for offshore research, hydrographic survey and geotechnical vessels.
   People and facility, QHSE and sustainability are gone.
 - **Header, footer and removed pages (2026-12-05):** menu order About us,
   Sectors, Equipment, Manufacturing, Lifecycle, Quality (the test facility page
-  for now), Case studies, then "Contact us". The footer has Buying and
-  Capabilities columns. Careers (H-02, `/careers/`) sits directly under Home.
+  for now), Case studies, then "Contact us". The footer has Buying,
+  Capabilities and Company columns. Careers (H-02, `/careers/`) sits directly under Home.
   Technical notes, News, the Resources hub and Agents are gone; Datasheets and
   Catalogues stay at their `/resources/` addresses.
 - **Equipment:** an overview (E-00) and six ranges (E-01 Winches, E-02 Launch and

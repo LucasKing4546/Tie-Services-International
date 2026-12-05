@@ -29,7 +29,7 @@
 
 /* ---------- footer ---------- */
 .ftr{padding:88px 0 84px}
-.ftr-g{grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr));gap:48px;margin-bottom:56px}
+.ftr-g{grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:48px;margin-bottom:56px}
 .ftr-g > div:first-child{padding:28px;border-radius:20px;background:rgba(255,255,255,.05);
   border:1px solid rgba(255,255,255,.12);align-self:start}
 .ftr-g > div:first-child .brand{display:inline-flex;padding:10px 14px;border-radius:12px;background:#fff}

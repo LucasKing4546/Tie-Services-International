@@ -93,7 +93,6 @@ export const SERVICE = {
   body: 'Condition assessment, refurbishment, upgrade, re-certification and spares for RTG equipment and machines from other manufacturers. A traction winch built by RTG in 2009 returned to offshore service in 2021 after refurbishment and re-certification.',
   ctas: [
     { label: 'Book a condition assessment', href: '/lifecycle/condition-assessment/' },
-    { label: 'Talk to an engineer', href: '/contact/' },
   ],
 };
 

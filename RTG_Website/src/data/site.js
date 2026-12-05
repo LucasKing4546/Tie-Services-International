@@ -46,9 +46,6 @@ export const FOOTER_NAV = [
       { label: 'Equipment', href: '/equipment/' },
       { label: 'Lifecycle', href: '/lifecycle/' },
       { label: 'Contract manufacturing', href: '/contract-manufacturing/' },
-      { label: 'About RTG', href: '/about/' },
-      { label: 'Careers', href: '/careers/' },
-      { label: 'Contact', href: '/contact/' },
     ],
   },
   {
@@ -59,6 +56,14 @@ export const FOOTER_NAV = [
       { label: 'Certifications', href: '/proof/certifications-approvals/' },
       { label: 'Datasheets', href: '/resources/datasheets/' },
       { label: 'Catalogues', href: '/resources/catalogues/' },
+    ],
+  },
+  {
+    heading: 'Company',
+    links: [
+      { label: 'About RTG', href: '/about/' },
+      { label: 'Careers', href: '/careers/' },
+      { label: 'Contact', href: '/contact/' },
     ],
   },
 ];
