@@ -15,6 +15,7 @@ Canva: https://www.canva.com/design/DAHcNR8uI7M/6U9KsfAFh1IJ0uiREixklw/edit
 | 4 | Equipment (E) | Built 2026-11-30 (`docs/equipment-restructure.md`) |
 | 5-6 | Lifecycle | Built 2026-12-03 (`docs/lifecycle-restructure.md`) |
 | 7 | Manufacturing | Decisions confirmed 2026-12-03 (`docs/manufacturing-restructure.md`); plan next |
+| none | Shipyards (Y) | Removed 2026-12-05 (`docs/yards-restructure.md`); Y-04 to be moved later |
 | 2 + 9 | About us | Future section, ignore for now |
 | 8 | Total Quality Management | Future section, ignore for now |
 | 10 | Contact us | Future section, ignore for now |

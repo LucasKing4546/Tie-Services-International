@@ -22,7 +22,6 @@ export const NAV = [
   { label: 'Equipment', href: '/equipment/' },
   { label: 'Lifecycle', href: '/lifecycle/' },
   { label: 'Manufacturing', href: '/contract-manufacturing/' },
-  { label: 'Shipyards', href: '/yards-integrators/' },
   { label: 'Proof', href: '/proof/' },
 ];
 
@@ -34,7 +33,6 @@ export const FOOTER_NAV = [
       { label: 'Equipment', href: '/equipment/' },
       { label: 'Lifecycle', href: '/lifecycle/' },
       { label: 'Contract manufacturing', href: '/contract-manufacturing/' },
-      { label: 'Shipyards & integrators', href: '/yards-integrators/' },
     ],
   },
   {
@@ -42,7 +40,7 @@ export const FOOTER_NAV = [
     links: [
       { label: 'Case studies', href: '/proof/case-studies/' },
       { label: 'Test facility', href: '/proof/test-facility/' },
-      { label: 'Certifications', href: '/yards-integrators/certifications-approvals/' },
+      { label: 'Certifications', href: '/proof/certifications-approvals/' },
       { label: 'Technical notes', href: '/resources/technical-notes/' },
     ],
   },

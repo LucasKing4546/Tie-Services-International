@@ -12,7 +12,7 @@ Romanian-manufactured maker of heavy marine deck equipment: winches, launch and
 recovery systems, cable and pipe tensioners, deck cranes and hydraulic power
 units for offshore research, hydrographic survey and geotechnical vessels.
 
-- **63 pages** (plus 93 hidden machine pages) across **17 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
+- **60 pages** (plus 93 hidden machine pages) across **17 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
 - Designed in the UK, built and tested in Satu Mare, Romania. A family business in
   deck machinery since 1978; Romica Tie Group itself dates from 2003.
 - **Copy source:** `RTG_Website_Copy_Concise.docx` (Draft 1, October 2026) is the
@@ -218,10 +218,10 @@ Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 | Template | Pages | Status | Notes |
 |---|---|---|---|
 | `Home` | 1 | **Done** | Redesigned 2026-11-04 after the 3D was removed: the hoist line and spine were removed on 2026-11-05; restyled on 2026-11-05 in the concept file's flat-band style (see §7). Contract in `.impeccable/surfaces/src-pages-index-astro.md`. |
-| `Hub` | 9 | **Done** | Section landing pages. Sectors, Equipment, Winches, Proof, Resources… L-00 alone lists its pages as numbered text rows beside two photos. |
+| `Hub` | 8 | **Done** | Section landing pages. Sectors, Equipment, Winches, Proof, Resources… L-00 alone lists its pages as numbered text rows beside two photos. |
 | `Sector` | 6 | **Done** | S-01…S-06, in the Canva deck's order: photo hero, two lists, uncaptioned photos, the equipment finder pre-selected by `finderApps`, proof bar. No intro buttons or closing contact section. |
 | `Product` | 6 | **Done** | The six equipment range pages (E-01…E-06): photo hero, four highlight figures, two lists, uncaptioned photos, the finder pre-selected by `finderRange`, proof bar. Spec tables now live on the machine pages. |
-| `Service` | 6 | **Done** | Lifecycle and contract-manufacturing services. Only Lifecycle pages set `media` beside the steps, `notes` as text cards and `galleries` (photo groups). |
+| `Service` | 4 | **Done** | Lifecycle and contract-manufacturing services. Only Lifecycle pages set `media` beside the steps, `notes` as text cards and `galleries` (photo groups). |
 | `Tier` | 4 | **Done** | The four-tier scope ladder, C-01…C-04. |
 | `Form` | 8 | **Done** | Eight forms. See §5 — none of them have a backend yet. |
 | `Case` | 4 | **Done** | Case studies. P-03 has real data; the rest need RTG input. |
