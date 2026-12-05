@@ -35,6 +35,9 @@
 .ftr-g > div:first-child .brand{display:inline-flex;padding:10px 14px;border-radius:12px;background:#fff}
 .ftr-g > div:first-child .brand .logo{filter:none}
 .ftr-blurb{color:rgba(255,255,255,.78)}
+.ftr-social{display:flex;flex-wrap:wrap;gap:4px;margin:18px 0 -10px -12px}
+.ftr-social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:rgba(255,255,255,.82)}
+.ftr-social a:hover{color:#fff;background:var(--red)}
 .ftr h3{color:rgba(255,255,255,.7);padding-bottom:14px;margin-bottom:8px;border-bottom:1px solid rgba(255,255,255,.16);position:relative}
 .ftr h3::after{content:"";position:absolute;left:0;bottom:-1px;width:28px;height:2px;background:var(--red)}
 .ftr ul{gap:2px}

@@ -263,22 +263,6 @@ const pages = defineCollection({
         )
         .default([]),
 
-      /** Careers template. A JobPosting node is emitted per vacancy — never
-       *  when this is empty, since a JobPosting with no real datePosted /
-       *  validThrough is a Search Console error, not a harmless placeholder. */
-      vacancies: z
-        .array(
-          z.object({
-            title: z.string(),
-            discipline: z.string(),
-            location: z.string(),
-            employmentType: z.string().default('FULL_TIME'),
-            summary: z.string(),
-            posted: z.coerce.date().optional(),
-            validThrough: z.coerce.date().optional(),
-          }),
-        )
-        .default([]),
     })
     .strict(),
 });

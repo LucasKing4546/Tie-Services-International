@@ -1,89 +1,107 @@
 ---
 /**
- * The About template — A-01…A-04. Composition: prose -> stats -> facility
- * media slots -> siblings from childrenOf('/about/').
- *
- * There's no separate About hub — A-01 sits at '/about/' and doubles as the
- * section landing page, so siblings are read from the fixed '/about/' path
- * rather than each page's own slug (childrenOf(own slug) would return
- * nothing for A-02…A-04). This also surfaces A-05 (Careers, a different
- * template but slugged under /about/) in A-01's sibling grid.
- *
- * Only A-01 has real, confirmed prose; A-02…A-04 stay `draft: true` —
- * CLAUDE.md §5/§7 treats headcount, facility specifics and certificate
- * numbers as RTG-only-supplied facts, not to be invented.
+ * The About template — A-01 only. The heading, then four solid bands in the
+ * homepage's style: story and photos, experience, process, client quotes.
+ * Text in @data/about. No buttons and no closing contact section
+ * (docs/about-restructure.md).
  */
-import { render } from 'astro:content';
-import { childrenOf, type PageMeta } from '@data/pages';
+import { Image } from 'astro:assets';
+import type { PageMeta } from '@data/pages';
 import type { PageEntry } from '@lib/blocks';
-import { hasBody } from '@lib/content';
-import { articleJsonLd } from '@lib/seo';
+import { EXPERIENCE, PHOTOS, PROCESS, QUOTES, STORY } from '@data/about';
+import { HERO_PROOF } from '@data/home';
+import { mediaFor } from '@data/media';
 import Base from '@layouts/Base.astro';
 import PageHero from '@components/blocks/PageHero.astro';
-import Section from '@components/blocks/Section.astro';
-import SectionHead from '@components/blocks/SectionHead.astro';
-import Prose from '@components/blocks/Prose.astro';
-import StatsStrip from '@components/blocks/StatsStrip.astro';
-import ImageSlot from '@components/blocks/ImageSlot.astro';
-import ChildCards from '@components/blocks/ChildCards.astro';
-import PageEnding from '@components/blocks/PageEnding.astro';
-import { mdxComponents } from '@lib/mdx';
+import TableScroll from '@components/blocks/TableScroll.astro';
+import Voices from '@components/home/Voices.astro';
+import '@/styles/about.css';
 
 interface Props {
   page: PageMeta;
   entry: PageEntry;
 }
 
-const { page, entry } = Astro.props;
-const { data } = entry;
-const { Content } = await render(entry);
-
-const siblings = childrenOf('/about/').filter((p) => p.id !== page.id);
-// A-03/A-04's workbook schema is Article, matching every other
-// Article-schema template — wired through even though neither sets
-// `article` frontmatter yet.
-const jsonLdPage = articleJsonLd(data);
+const { page } = Astro.props;
 ---
 
-<Base pageId={page.id} jsonLdPage={jsonLdPage}>
-  <PageHero
-    page={page}
-    eyebrow={data.eyebrow}
-    lede={data.lede}
-    media={data.hero.media}
-    ctas={data.hero.ctas}
-    updated={data.updated}
-  />
+<Base pageId={page.id}>
+  <PageHero page={page} />
 
-  {hasBody(entry) && (
-    <Section>
-      <Prose>
-        <Content components={mdxComponents} />
-      </Prose>
-    </Section>
-  )}
-
-  {data.stats.length > 0 && (
-    <Section tone="off" size="sm">
-      <StatsStrip items={data.stats} />
-    </Section>
-  )}
-
-  {data.media.length > 0 && (
-    <Section>
-      <SectionHead eyebrow="The facility" heading="Where the work happens" level={2} />
-      <div class="two">
-        {data.media.map((m) => <ImageSlot ref={m.ref} brief={m.brief} ratio={m.ratio} />)}
+  <div class="about-main">
+    <section class="sec a-story">
+      <div class="wrap about">
+        <div>
+          <ol class="timeline stag">
+            {STORY.points.map((p) => (
+              <li><span class="tl-year">{p.year}</span><span class="tl-text"><b>{p.title}.</b> {p.text}</span></li>
+            ))}
+          </ol>
+          <p class="a-delivered fu"><b>{STORY.delivered.figure}</b> {STORY.delivered.label}</p>
+          <div class="stmt-side">
+            <h2>{STORY.trustedHeading}</h2>
+            <p>{STORY.trusted}</p>
+          </div>
+        </div>
+        <div class="a-photos fu">
+          {PHOTOS.map(({ ref, alt }) => {
+            const photo = mediaFor(ref);
+            if (!photo) throw new Error(`About: ${ref} is not in media.ts`);
+            return (
+              <figure class="band-photo">
+                <Image src={photo} alt={alt} widths={[320, 640, 1200].filter((w) => w < photo.width).concat(photo.width)}
+                  sizes="(max-width:900px) 100vw, 600px" loading="lazy" />
+              </figure>
+            );
+          })}
+        </div>
       </div>
-    </Section>
-  )}
+    </section>
 
-  {siblings.length > 0 && (
-    <Section tone="off">
-      <SectionHead eyebrow="About" heading="More about RTG" level={2} />
-      <ChildCards of="/about/" exclude={[page.id]} label="More about RTG" />
-    </Section>
-  )}
+    <section class="sec a-exp">
+      <div class="wrap">
+        <h2 class="d2"><span class="rl"><span>{EXPERIENCE.heading}</span></span></h2>
+        <p class="lede a-lede">{EXPERIENCE.lede}</p>
+        <div class="a-cols stag">
+          {EXPERIENCE.columns.map((c) => (
+            <div>
+              <h3>{c.title}</h3>
+              <ul class="a-list">{c.items.map((i) => <li>{i}</li>)}</ul>
+            </div>
+          ))}
+        </div>
+        <div class="stats stag">
+          {HERO_PROOF.map((s) => <div class="stat"><b>{s.value}</b><span>{s.label}</span></div>)}
+        </div>
+      </div>
+    </section>
 
-  <PageEnding page={page} proofBar cta={data.cta} draft={data.draft} outline={data.outline} />
+    <section class="sec a-process">
+      <div class="wrap">
+        <h2 class="d2"><span class="rl"><span>{PROCESS.heading}</span></span></h2>
+        <p class="lede a-lede">{PROCESS.lede}</p>
+        <ol class="a-steps stag">
+          {PROCESS.steps.map((s) => <li><b>{s.title}</b>{s.text}</li>)}
+        </ol>
+        <div class="prose a-table">
+          <TableScroll label="Applications, typical equipment and what matters">
+            <table>
+              <thead>
+                <tr><th scope="col">Application</th><th scope="col">Typical equipment</th><th scope="col">What matters</th></tr>
+              </thead>
+              <tbody>
+                {PROCESS.applications.map(([name, kit, matters]) => (
+                  <tr><th scope="row">{name}</th><td>{kit}</td><td>{matters}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </TableScroll>
+        </div>
+        <h3 class="a-h3">{PROCESS.rangesHeading}</h3>
+        <ul class="a-list a-ranges">{PROCESS.ranges.map((r) => <li>{r}</li>)}</ul>
+      </div>
+    </section>
+
+    <Voices quotes={QUOTES} />
+  </div>
 </Base>

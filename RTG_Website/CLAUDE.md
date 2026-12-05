@@ -12,20 +12,22 @@ Romanian-manufactured maker of heavy marine deck equipment: winches, launch and
 recovery systems, cable and pipe tensioners, deck cranes and hydraulic power
 units for offshore research, hydrographic survey and geotechnical vessels.
 
-- **54 pages** (plus 93 hidden machine pages) across **16 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
+- **50 pages** (plus 93 hidden machine pages) across **15 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
 - Designed in the UK, built and tested in Satu Mare, Romania. A family business in
   deck machinery since 1978; Romica Tie Group itself dates from 2003.
 - **Copy source:** `RTG_Website_Copy_Concise.docx` (Draft 1, October 2026) is the
   text for 52 of the 70 pages. Where it contradicts itself on a figure, the lower,
   datasheet-backed value is used: survey 300 to 4,000 m, and "since 1978" rather
-  than "50 years".
+  than "50 years". One exception: About (A-01) follows the Canva deck, "winches
+  from 240 kg to 150 t WLL" and "Fifty years of family experience" (decided by
+  the site owner on 2026-12-05).
 - **Restructure in progress (from 2026-11-30):** the site is being rebuilt from
   RTG's new Canva deck, one section at a time, and nothing deploys until all
   sections are done (`docs/HANDOFF-restructure.md`). Sectors, Equipment,
-  Lifecycle and Manufacturing are done: the deck's text replaces the earlier copy
+  Lifecycle, Manufacturing and About are done: the deck's text replaces the earlier copy
   (`docs/sectors-restructure.md`, `docs/equipment-restructure.md`,
   `docs/lifecycle-restructure.md`,
-  `docs/manufacturing-restructure.md`,
+  `docs/manufacturing-restructure.md`, `docs/about-restructure.md`,
   `docs/adr/0001-sectors-follow-the-canva-deck.md`). Lifecycle keeps the few
   earlier passages listed in its decisions. Other sections still carry the
   October copy.
@@ -33,6 +35,8 @@ units for offshore research, hydrographic survey and geotechnical vessels.
   order, plus IP protection (C-06), EU-origin fabrication (C-07) and the
   documentation form (C-09). The four tier pages, bespoke design and capacity
   pages are gone (`docs/manufacturing-restructure.md`).
+- **About:** one page (A-01) from deck page 2, text in `src/data/about.ts`.
+  People and facility, QHSE, sustainability and careers are gone.
 - **Equipment:** an overview (E-00) and six ranges (E-01 Winches, E-02 Launch and
   recovery, E-03 Cranes, E-04 Cable tensioners, E-05 Power units, E-06 Portable
   spreads), each with the finder. Every one of the 93 standard designs has a
@@ -216,7 +220,7 @@ npm run audit      # SEO + content-protection gates — must pass before deploy
 
 ---
 
-## 4. The 16 templates
+## 4. The 15 templates
 
 Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 
@@ -230,14 +234,13 @@ Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 | `Form` | 7 | **Done** | Seven forms. See §5 — none of them have a backend yet. |
 | `Case` | 4 | **Done** | Case studies. P-03 has real data; the rest need RTG input. |
 | `Proof` | 4 | **Done** | Certifications, test facility, references, testimonials. |
-| `About` | 4 | **Done** | Company, people & facility, QHSE, sustainability. A-01 and A-02 carry the copy document's text with RTG-to-supply markers; A-03 and A-04 stay draft. |
+| `About` | 1 | **Done** | A-01: heading, then four solid bands in the homepage style (story and photos, experience, process, client quotes). No buttons or closing contact section. |
 | `Legal` | 4 | **Done** | Privacy, cookies, terms, accessibility. All four still draft — needs legal review, none have real policy text yet. |
 | `Contact` | 2 | **Done** | Contact and agents. Office addresses are published; named contacts, phones, emails and agents are still RTG-to-supply markers. |
 | `Ladder` | 1 | **Done** | Contract manufacturing (C-00): photo hero, the deck's sections laid out in the MDX body (`Section`, `Prose`, `FeatureRow`, `TableScroll`), its own figures strip. No closing contact section. |
 | `Guide` | 1 | **Done** | "Refurbish, upgrade or replace?" decision guide. |
 | `Policy` | 1 | **Done** | "Your IP, protected". Commercially important. |
 | `Article` | 1 | **Done** | EU-origin fabrication. `Article` schema. |
-| `Careers` | 1 | **Done** | No real vacancies yet — `vacancies: []` until RTG supplies real openings; a JobPosting node is only ever emitted per vacancy, never for an empty list. |
 
 Get the exact page list for a template with `pagesByTemplate('Sector')`. A
 template's own component doc comment records where it deliberately diverges
@@ -293,7 +296,9 @@ These are real and unresolved. Flag them; do not invent content to fill them.
    say" band carries the three quotes from `romica-website-concept.html`
    (Fugro, Hyundai Heavy Industries, Fisher Offshore). They are not in the
    copy document and Fisher Offshore is not among its clients: RTG must hold
-   written permission from each person quoted before launch.
+   written permission from each person quoted before launch. About carries the
+   deck's four quotes (Fugro, Hyundai Heavy Industries, Spectrum, Atlantis
+   Geoservices; 2026-12-05): the same permission is needed for each.
 7a. **Only RTG can supply**: certificate
    numbers and expiry dates; insurance limits; refurbishment lead times by scope
    band; the tariff and origin position confirmed with
@@ -343,7 +348,8 @@ background. **Exception, the homepage (2026-11-05):** it follows
 step deeper than the last, from the teal surface to the abyss (never a light
 band under water), with ruled lists and the seven manufacturing disciplines
 as a two-column list. Corners stay the site's own. Scoped in `home.css` under
-`.home-main`; inner pages are unchanged. `Section`'s `tone="off"` / `tone="navy"` are faint translucent panels.
+`.home-main`; inner pages are unchanged, except About, which uses the same
+bands (`about.css`, 2026-12-05). `Section`'s `tone="off"` / `tone="navy"` are faint translucent panels.
 
 Two palettes (decided 2026-10-29). The brand navy and red from the live RTG
 stylesheet, unchanged, colour the logo, the header, the footer and the
@@ -488,7 +494,7 @@ None open. The September 2026 folder (`Claude website/`) was superseded by
 October 2026. What is still missing is marked on each page: run
 `grep -rn "<Gap>|TO SUPPLY" src/content/pages` for the live list. The pages
 the document does not cover (Y-04, P-02, P-04, P-05, R-00 to R-04,
-A-03, A-04, X-04, Z-01 to Z-04) keep their earlier text.
+X-04, Z-01 to Z-04) keep their earlier text.
 
 ## graphify
 

@@ -1,5 +1,15 @@
 // Site-level constants. Plain .js so astro.config.mjs can import it too.
 
+/** The company's profiles, as the live site links them. Footer icons and the
+ *  Organization sameAs both read this list. */
+export const SOCIAL = [
+  { id: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=228650280545572' },
+  { id: 'x', label: 'X', href: 'https://twitter.com/romicaengineer1' },
+  { id: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/romicaengineering/' },
+  { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/company/romica-engineering' },
+  { id: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/channel/UCykVMDI8lQjUoDZO03wy8bg' },
+];
+
 export const SITE = {
   /** BLOCKING DECISION before launch — see CLAUDE.md. Every canonical, OG tag,
    *  sitemap entry and schema node depends on this value. */
@@ -12,7 +22,7 @@ export const SITE = {
     { country: 'GB', locality: 'United Kingdom', role: 'Design' },
     { country: 'RO', locality: 'Satu Mare', role: 'Manufacture' },
   ],
-  sameAs: ['https://www.linkedin.com/company/romica-engineering'],
+  sameAs: SOCIAL.map((s) => s.href),
   ogImageDir: '/assets/og',
 };
 
@@ -23,6 +33,7 @@ export const NAV = [
   { label: 'Lifecycle', href: '/lifecycle/' },
   { label: 'Manufacturing', href: '/contract-manufacturing/' },
   { label: 'Proof', href: '/proof/' },
+  { label: 'About', href: '/about/' },
 ];
 
 export const FOOTER_NAV = [
@@ -48,7 +59,6 @@ export const FOOTER_NAV = [
     heading: 'Company',
     links: [
       { label: 'About RTG', href: '/about/' },
-      { label: 'Careers', href: '/about/careers/' },
       { label: 'Contact', href: '/contact/' },
       { label: 'Agents worldwide', href: '/contact/agents/' },
     ],

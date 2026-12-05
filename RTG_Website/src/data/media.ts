@@ -56,6 +56,12 @@
  * former IMG-L00-A and is not from the deck. A ref may appear on several
  * Lifecycle pages, never twice on one page.
  *
+ * IMG-A01-* are page 2 of the Canva deck, for About. A is the factory
+ * building (old TIE and REL signs, parked cars whose
+ * number plates are blurred); B to D were supplied by the
+ * site owner on 2026-12-05 as small screenshots, so replace them with larger
+ * originals when there are any. B and C show a shop crane's lettering.
+ *
  * The four-staff team graphic (src/assets/contact/x01-team.jpg) is not
  * registered: it has names and roles baked into the image, so PageHero's
  * caption/scrim treatment overlaps it. Register it when a plain "meet the
@@ -181,6 +187,11 @@ import l03g from '../assets/lifecycle/l03-g.jpg';
 import l03h from '../assets/lifecycle/l03-h.jpg';
 import l04a from '../assets/lifecycle/l04-a.jpg';
 
+import a01a from '../assets/about/a01-a.jpg';
+import a01b from '../assets/about/a01-b.png';
+import a01c from '../assets/about/a01-c.png';
+import a01d from '../assets/about/a01-d.png';
+
 export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-E00-A': e00carda,
   'IMG-E00-B': e00cardb,
@@ -289,6 +300,10 @@ export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-L03-G': l03g,
   'IMG-L03-H': l03h,
   'IMG-L04-A': l04a,
+  'IMG-A01-A': a01a,
+  'IMG-A01-B': a01b,
+  'IMG-A01-C': a01c,
+  'IMG-A01-D': a01d,
 };
 
 /** The photograph for an Image Brief ref, or undefined while it is unshot. */

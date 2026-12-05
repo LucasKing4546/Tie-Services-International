@@ -1,32 +1,23 @@
 # Template inventory
 
-Generated from `research/RTG_Website_Page_Map.xlsx`. 54 pages, 16 templates.
+Generated from `research/RTG_Website_Page_Map.xlsx`. 50 pages, 15 templates.
 
 Priority comes from the workbook: **P1** earns revenue or unblocks a sale, **P2**
 is second phase, **P3** is when time allows.
 
 See `CLAUDE.md` §4 for build order and status.
 
-## About — 4 pages
+## About — 1 page
 
 | ID | Page | URL | Avatar | Access | Pri |
 |---|---|---|---|---|---|
 | `A-01` | The Company | `/about/` | ALL | Open | P1 |
-| `A-02` | People & Facility | `/about/people-facility/` | ALL | Open | P1 |
-| `A-03` | QHSE | `/about/qhse/` | ALL | Open | P2 |
-| `A-04` | Sustainability | `/about/sustainability/` | ALL | Open | P3 |
 
 ## Article — 1 page
 
 | ID | Page | URL | Avatar | Access | Pri |
 |---|---|---|---|---|---|
 | `C-07` | EU-Origin Fabrication | `/contract-manufacturing/eu-origin-fabrication/` | AV02 | Open | P2 |
-
-## Careers — 1 page
-
-| ID | Page | URL | Avatar | Access | Pri |
-|---|---|---|---|---|---|
-| `A-05` | Careers | `/about/careers/` | ALL | Open | P1 |
 
 ## Case — 4 pages
 

@@ -27,7 +27,7 @@ import '@/styles/ocean.css';
 interface Props {
   /** Page Map id, e.g. 'S-02'. Unknown ids throw at build time. */
   pageId: string;
-  /** Extra JSON-LD graph nodes for this template (FAQPage, per-vacancy JobPosting…) */
+  /** Extra JSON-LD graph nodes for this template (FAQPage…) */
   jsonLd?: Record<string, unknown>[];
   /** Fields merged into the page's own JSON-LD node (Product additionalProperty, Article dates…) */
   jsonLdPage?: Record<string, unknown>;

@@ -16,8 +16,9 @@ Canva: https://www.canva.com/design/DAHcNR8uI7M/6U9KsfAFh1IJ0uiREixklw/edit
 | 5-6 | Lifecycle | Built 2026-12-03 (`docs/lifecycle-restructure.md`) |
 | 7 | Manufacturing | Built 2026-12-05 (`docs/manufacturing-restructure.md`) |
 | none | Shipyards (Y) | Removed 2026-12-05 (`docs/yards-restructure.md`); Y-04 to be moved later |
-| 2 + 9 | About us | Future section, ignore for now |
-| 8 | Total Quality Management | Future section, ignore for now |
+| 2 | About us | Built 2026-12-05 (`docs/about-restructure.md`) |
+| 9 | Supplier and partnership | Part of the Proof task (`docs/proof-restructure.md`) |
+| 8 | Total Quality Management, with the Proof dissolution (P) | Decided 2026-12-05 (`docs/proof-restructure.md`); build after About is committed |
 | 10 | Contact us | Future section, ignore for now |
 
 The user did not mention page 1. Its content was not checked page by page.
@@ -69,6 +70,13 @@ sections for S; do not assume the same elsewhere.
 - The workbook's SEO Keywords rows for the old tier pages now target C-00, and
   the Image Brief names the discipline instead of the tier.
 - Two-column lists stack in one column below 900px on every page that has them.
+
+## Section A: built 2026-12-05
+- Decisions: `docs/about-restructure.md`; plan and texts: `docs/about-plan.md`.
+- Three of the four photos are small screenshots (about 300 px wide, the strip
+  626 px). Ask RTG for the originals.
+- The Fugro name is "McGonnigle" on About; the homepage still reads
+  "McGunnigle" until the Proof task changes it.
 
 ## Reading Canva and the photos
 - `read-design` with `page_indices` gives a page's text. The text is flattened:

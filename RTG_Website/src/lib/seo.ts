@@ -53,8 +53,7 @@ const breadcrumbNode = (p: PageMeta) => {
  * Page-level JSON-LD graph: Organization on every page, BreadcrumbList
  * site-wide, plus the page's own schema type from the workbook.
  *
- * `extra` appends independent graph nodes (Product offers, FAQPage, per-
- * vacancy JobPosting…). `pageNode` instead *extends* the page's own node —
+ * `extra` appends independent graph nodes (Product offers, FAQPage…). `pageNode` instead *extends* the page's own node —
  * spread last, so a template's fields win over the defaults — for fields
  * like Product's `additionalProperty` that belong on the page node itself
  * rather than as a sibling.

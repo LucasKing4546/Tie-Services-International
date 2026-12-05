@@ -1,13 +1,17 @@
 ---
-// "What our clients say": three quotes side by side, as in the concept's
-// voices band. Source and permission note on VOICES in @data/home.
+// "What our clients say", as in the concept's voices band: the homepage's three
+// quotes by default, About passes its own four. Source and permission notes on
+// VOICES in @data/home and QUOTES in @data/about.
 import { VOICES } from '@data/home';
+
+interface Props { quotes?: typeof VOICES }
+const { quotes = VOICES } = Astro.props;
 ---
 <section class="sec voices-sec">
   <div class="wrap">
     <h2 class="d2"><span class="rl"><span>What our clients say</span></span></h2>
     <div class="voices stag">
-      {VOICES.map((v) => (
+      {quotes.map((v) => (
         <figure class="voice">
           <blockquote>{v.quote}</blockquote>
           <figcaption><b>{v.name}</b>{v.role}</figcaption>

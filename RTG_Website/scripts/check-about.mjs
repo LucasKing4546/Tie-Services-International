@@ -1,0 +1,41 @@
+// About (A-01): the rules agreed in docs/about-restructure.md that a content
+// edit could quietly break.
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+import { FOOTER_NAV, NAV, SITE, SOCIAL } from '../src/data/site.js';
+
+const src = fileURLToPath(new URL('../src/', import.meta.url));
+const read = (p) => readFileSync(join(src, p), 'utf8');
+
+// Astro does not fail on a dead internal link, so nothing may name a removed page.
+const REMOVED = /about\/(people-facility|qhse|sustainability|careers)|\bA-0[2-5]\b|Careers\b|[Vv]acanc/;
+for (const f of readdirSync(src, { recursive: true })) {
+  if (!/\.(astro|mdx|ts|js|css)$/.test(f)) continue;
+  assert.ok(!REMOVED.test(read(f)), `${f}: names a removed page (${read(f).match(REMOVED)?.[0]})`);
+}
+
+const about = read('data/about.ts');
+const page = read('components/templates/About.astro') + read('content/pages/a-01.mdx');
+const media = read('data/media.ts');
+
+assert.ok(!/class="btn|\bctas\b|cta:/.test(page), 'About has no buttons');
+for (const letter of 'ABCD') {
+  const ref = `IMG-A01-${letter}`;
+  assert.equal(about.split(ref).length - 1, 1, `${ref} must appear once in about.ts`);
+  assert.ok(media.includes(`'${ref}':`), `${ref} is not in media.ts`);
+}
+assert.equal([...about.matchAll(/\bquote:/g)].length, 4, 'four client quotes');
+assert.ok(about.includes('Blair McGonnigle'), 'the Fugro name is McGonnigle');
+assert.ok(about.includes('240 kg to 150 t WLL'), 'About follows the deck on the winch range');
+assert.ok(read('data/home.ts').includes('240 kg to 48 t WLL'), 'the rest of the site keeps 48 t');
+assert.ok(!/150 Te/.test(about), 'the load-test figure comes from PROOF');
+
+const labels = NAV.map((n) => n.label);
+assert.equal(labels[labels.indexOf('Proof') + 1], 'About', 'menu: About follows Proof');
+assert.ok(!FOOTER_NAV.some((c) => c.links.some((l) => l.label === 'Careers')), 'footer: no Careers');
+assert.equal(SOCIAL.length, 5, 'five social links');
+assert.deepEqual(SITE.sameAs, SOCIAL.map((s) => s.href), 'sameAs lists the social profiles');
+
+console.log('about: ok');
