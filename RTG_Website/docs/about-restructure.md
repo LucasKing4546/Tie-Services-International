@@ -15,6 +15,9 @@ and 9 are not part of About. Nothing deploys until the whole restructure is done
 
 No redirects: the new site has never been public.
 
+**Superseded later on 2026-12-05:** Careers is back, as H-02 at `/careers/`,
+directly under Home, with the text it had before.
+
 ## Decided by the user
 - The page looks like the homepage (solid bands, each a shade deeper) and tells
   a story the way the homepage does, in its own sections.

@@ -1,6 +1,6 @@
 # Template inventory
 
-Generated from `research/RTG_Website_Page_Map.xlsx`. 50 pages, 15 templates.
+Generated from `research/RTG_Website_Page_Map.xlsx`. 47 pages, 15 templates.
 
 Priority comes from the workbook: **P1** earns revenue or unblocks a sale, **P2**
 is second phase, **P3** is when time allows.
@@ -28,12 +28,11 @@ See `CLAUDE.md` §4 for build order and status.
 | `P-04` | CS-03 Contract manufacturing | `/proof/case-studies/contract-manufacturing/` | AV02 | Open | P1 |
 | `P-05` | CS-04 Yard programme | `/proof/case-studies/newbuild-yard-programme/` | AV03 | Open | P2 |
 
-## Contact — 2 pages
+## Contact — 1 page
 
 | ID | Page | URL | Avatar | Access | Pri |
 |---|---|---|---|---|---|
 | `X-01` | Contact | `/contact/` | ALL | Open | P1 |
-| `X-02` | Agents - Americas & APAC | `/contact/agents/` | ALL | Open | P1 |
 
 ## Form — 7 pages
 
@@ -59,7 +58,7 @@ See `CLAUDE.md` §4 for build order and status.
 |---|---|---|---|---|---|
 | `H-01` | Homepage | `/` | ALL | Open | P1 |
 
-## Hub — 8 pages
+## Hub — 5 pages
 
 | ID | Page | URL | Avatar | Access | Pri |
 |---|---|---|---|---|---|
@@ -68,9 +67,6 @@ See `CLAUDE.md` §4 for build order and status.
 | `L-00` | Lifecycle | `/lifecycle/` | AV01 | Open | P1 |
 | `P-00` | Proof hub | `/proof/` | ALL | Open | P1 |
 | `P-01` | Case Studies index | `/proof/case-studies/` | ALL | Open | P1 |
-| `R-00` | Technical Notes index | `/resources/technical-notes/` | ALL | Open | P1 |
-| `R-03` | News & Insight | `/resources/news/` | ALL | Open | P2 |
-| `R-04` | Resources hub | `/resources/` | ALL | Open | P1 |
 
 ## Ladder — 1 page
 
@@ -78,10 +74,11 @@ See `CLAUDE.md` §4 for build order and status.
 |---|---|---|---|---|---|
 | `C-00` | Contract manufacturing | `/contract-manufacturing/` | AV02 | Open | P1 |
 
-## Legal — 4 pages
+## Legal — 5 pages
 
 | ID | Page | URL | Avatar | Access | Pri |
 |---|---|---|---|---|---|
+| `H-02` | Careers | `/careers/` | ALL | Open | P1 |
 | `Z-01` | Privacy Notice | `/privacy/` | ALL | Open | P1 |
 | `Z-02` | Cookie Policy | `/cookies/` | ALL | Open | P1 |
 | `Z-03` | Terms of Use | `/terms/` | ALL | Open | P2 |

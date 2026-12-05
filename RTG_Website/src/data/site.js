@@ -26,14 +26,16 @@ export const SITE = {
   ogImageDir: '/assets/og',
 };
 
-/** Primary navigation. Order is deliberate: the three buyer routes first. */
+/** Primary navigation, in the order the site owner set. "Quality" points at the
+ *  test facility until the Proof restructure builds its replacement. */
 export const NAV = [
+  { label: 'About us', href: '/about/' },
   { label: 'Sectors', href: '/sectors/' },
   { label: 'Equipment', href: '/equipment/' },
-  { label: 'Lifecycle', href: '/lifecycle/' },
   { label: 'Manufacturing', href: '/contract-manufacturing/' },
-  { label: 'Proof', href: '/proof/' },
-  { label: 'About', href: '/about/' },
+  { label: 'Lifecycle', href: '/lifecycle/' },
+  { label: 'Quality', href: '/proof/test-facility/' },
+  { label: 'Case studies', href: '/proof/case-studies/' },
 ];
 
 export const FOOTER_NAV = [
@@ -44,23 +46,19 @@ export const FOOTER_NAV = [
       { label: 'Equipment', href: '/equipment/' },
       { label: 'Lifecycle', href: '/lifecycle/' },
       { label: 'Contract manufacturing', href: '/contract-manufacturing/' },
+      { label: 'About RTG', href: '/about/' },
+      { label: 'Careers', href: '/careers/' },
+      { label: 'Contact', href: '/contact/' },
     ],
   },
   {
-    heading: 'Evidence',
+    heading: 'Capabilities',
     links: [
       { label: 'Case studies', href: '/proof/case-studies/' },
       { label: 'Test facility', href: '/proof/test-facility/' },
       { label: 'Certifications', href: '/proof/certifications-approvals/' },
-      { label: 'Technical notes', href: '/resources/technical-notes/' },
-    ],
-  },
-  {
-    heading: 'Company',
-    links: [
-      { label: 'About RTG', href: '/about/' },
-      { label: 'Contact', href: '/contact/' },
-      { label: 'Agents worldwide', href: '/contact/agents/' },
+      { label: 'Datasheets', href: '/resources/datasheets/' },
+      { label: 'Catalogues', href: '/resources/catalogues/' },
     ],
   },
 ];

@@ -13,7 +13,7 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
       {NAV.map((item) => (
         <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>{item.label}</a>
       ))}
-      <a class="btn b-red" href="/contact/">Talk to an engineer</a>
+      <a class="btn b-red" href="/contact/">Contact us</a>
     </nav>
 
     {/* <details> disclosure, not a JS-driven button — opens, closes and is
@@ -30,7 +30,7 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
           {NAV.map((item) => (
             <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>{item.label}</a>
           ))}
-          <a class="btn b-red" href="/contact/">Talk to an engineer</a>
+          <a class="btn b-red" href="/contact/">Contact us</a>
         </nav>
       </div>
     </details>

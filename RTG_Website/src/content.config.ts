@@ -250,18 +250,6 @@ const pages = defineCollection({
         )
         .default([]),
 
-      /** Contact template (X-02, agents by region). */
-      agents: z
-        .array(
-          z.object({
-            region: z.string(),
-            company: z.string(),
-            country: z.string(),
-            email: z.string().optional(),
-            phone: z.string().optional(),
-          }),
-        )
-        .default([]),
 
     })
     .strict(),

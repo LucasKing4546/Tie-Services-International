@@ -1,13 +1,10 @@
 ---
 /**
- * The Contact template — X-01 (offices) and X-02 (agents by region).
- * Composition: offices/agents -> enquiry routing from
+ * The Contact template — X-01, the only page on it.
+ * Composition: offices -> enquiry routing from
  * pagesByTemplate('Form') -> contactPoint.
  *
- * X-01 populates `offices`, X-02 populates `agents`; each section only
- * renders when its own array is non-empty, so one template serves both
- * pages with no per-page branch. Neither has real data yet (no address,
- * phone, email or named contact confirmed anywhere — CLAUDE.md §5/§7).
+ * No phone, email or named contact is confirmed yet (CLAUDE.md §5/§7).
  */
 import { render } from 'astro:content';
 import { pagesByTemplate, type PageMeta } from '@data/pages';
@@ -38,22 +35,13 @@ const forms: CardItem[] = data.cards.length > 0
   ? data.cards.map(cardFrom)
   : pagesByTemplate('Form').map((p) => cardFrom({ pageId: p.id }));
 
-const contactPoints = [
-  ...data.offices.map((o) => ({
-    '@type': 'ContactPoint',
-    contactType: 'sales',
-    areaServed: o.country,
-    ...(o.phone ? { telephone: o.phone } : {}),
-    ...(o.email ? { email: o.email } : {}),
-  })),
-  ...data.agents.map((a) => ({
-    '@type': 'ContactPoint',
-    contactType: 'sales',
-    areaServed: a.region,
-    ...(a.phone ? { telephone: a.phone } : {}),
-    ...(a.email ? { email: a.email } : {}),
-  })),
-];
+const contactPoints = data.offices.map((o) => ({
+  '@type': 'ContactPoint',
+  contactType: 'sales',
+  areaServed: o.country,
+  ...(o.phone ? { telephone: o.phone } : {}),
+  ...(o.email ? { email: o.email } : {}),
+}));
 const jsonLdPage = contactPoints.length > 0 ? { contactPoint: contactPoints } : {};
 ---
 
@@ -92,25 +80,6 @@ const jsonLdPage = contactPoints.length > 0 ? { contactPoint: contactPoints } : 
                   {o.people.map((person) => <li>{person.name}, {person.role}</li>)}
                 </ul>
               )}
-            </div>
-          </div>
-        ))}
-      </div>
-    </Section>
-  )}
-
-  {data.agents.length > 0 && (
-    <Section tone="off">
-      <SectionHead eyebrow="Agents" heading="By region" level={2} />
-      <div class="info-grid stag">
-        {data.agents.map((a) => (
-          <div class="ecard">
-            <div>
-              <p class="lc-n" style="margin-bottom:8px">{a.region}</p>
-              <h3>{a.company}</h3>
-              <p style="margin:0">{a.country}</p>
-              {a.phone && <p style="margin-top:12px">{a.phone}</p>}
-              {a.email && <p style="margin:0"><a href={`mailto:${a.email}`}>{a.email}</a></p>}
             </div>
           </div>
         ))}

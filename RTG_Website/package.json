@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Romica Tie Group — marine deck equipment. Static site, 50 pages across 15 templates, plus machine pages.",
+  "description": "Romica Tie Group — marine deck equipment. Static site, 47 pages across 15 templates, plus machine pages.",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && npm run audit",

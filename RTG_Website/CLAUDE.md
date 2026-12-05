@@ -12,7 +12,7 @@ Romanian-manufactured maker of heavy marine deck equipment: winches, launch and
 recovery systems, cable and pipe tensioners, deck cranes and hydraulic power
 units for offshore research, hydrographic survey and geotechnical vessels.
 
-- **50 pages** (plus 93 hidden machine pages) across **15 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
+- **47 pages** (plus 93 hidden machine pages) across **15 templates**, defined in `research/RTG_Website_Page_Map.xlsx`.
 - Designed in the UK, built and tested in Satu Mare, Romania. A family business in
   deck machinery since 1978; Romica Tie Group itself dates from 2003.
 - **Copy source:** `RTG_Website_Copy_Concise.docx` (Draft 1, October 2026) is the
@@ -36,7 +36,13 @@ units for offshore research, hydrographic survey and geotechnical vessels.
   documentation form (C-09). The four tier pages, bespoke design and capacity
   pages are gone (`docs/manufacturing-restructure.md`).
 - **About:** one page (A-01) from deck page 2, text in `src/data/about.ts`.
-  People and facility, QHSE, sustainability and careers are gone.
+  People and facility, QHSE and sustainability are gone.
+- **Header, footer and removed pages (2026-12-05):** menu order About us,
+  Sectors, Equipment, Manufacturing, Lifecycle, Quality (the test facility page
+  for now), Case studies, then "Contact us". The footer has Buying and
+  Capabilities columns. Careers (H-02, `/careers/`) sits directly under Home.
+  Technical notes, News, the Resources hub and Agents are gone; Datasheets and
+  Catalogues stay at their `/resources/` addresses.
 - **Equipment:** an overview (E-00) and six ranges (E-01 Winches, E-02 Launch and
   recovery, E-03 Cranes, E-04 Cable tensioners, E-05 Power units, E-06 Portable
   spreads), each with the finder. Every one of the 93 standard designs has a
@@ -227,7 +233,7 @@ Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 | Template | Pages | Status | Notes |
 |---|---|---|---|
 | `Home` | 1 | **Done** | Redesigned 2026-11-04 after the 3D was removed: the hoist line and spine were removed on 2026-11-05; restyled on 2026-11-05 in the concept file's flat-band style (see §7). Contract in `.impeccable/surfaces/src-pages-index-astro.md`. |
-| `Hub` | 8 | **Done** | Section landing pages. Sectors, Equipment, Winches, Proof, Resources… L-00 alone lists its pages as numbered text rows beside two photos. |
+| `Hub` | 5 | **Done** | Section landing pages. Sectors, Equipment, Lifecycle, Proof, Case studies. L-00 alone lists its pages as numbered text rows beside two photos. |
 | `Sector` | 6 | **Done** | S-01…S-06, in the Canva deck's order: photo hero, two lists, uncaptioned photos, the equipment finder pre-selected by `finderApps`, proof bar. No intro buttons or closing contact section. |
 | `Product` | 6 | **Done** | The six equipment range pages (E-01…E-06): photo hero, four highlight figures, two lists, uncaptioned photos, the finder pre-selected by `finderRange`, proof bar. Spec tables now live on the machine pages. |
 | `Service` | 3 | **Done** | Lifecycle services. `media` sits beside the steps, `notes` are text cards, `galleries` are photo groups. |
@@ -235,8 +241,8 @@ Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 | `Case` | 4 | **Done** | Case studies. P-03 has real data; the rest need RTG input. |
 | `Proof` | 4 | **Done** | Certifications, test facility, references, testimonials. |
 | `About` | 1 | **Done** | A-01: heading, then four solid bands in the homepage style (story and photos, experience, process, client quotes). No buttons or closing contact section. |
-| `Legal` | 4 | **Done** | Privacy, cookies, terms, accessibility. All four still draft — needs legal review, none have real policy text yet. |
-| `Contact` | 2 | **Done** | Contact and agents. Office addresses are published; named contacts, phones, emails and agents are still RTG-to-supply markers. |
+| `Legal` | 5 | **Done** | Privacy, cookies, terms, accessibility, all four still draft (needs legal review, no real policy text yet). Also Careers (H-02), a plain text page whose vacancies are still RTG-to-supply. |
+| `Contact` | 1 | **Done** | Contact. Office addresses are published; named contacts, phones and emails are still RTG-to-supply markers. |
 | `Ladder` | 1 | **Done** | Contract manufacturing (C-00): photo hero, the deck's sections laid out in the MDX body (`Section`, `Prose`, `FeatureRow`, `TableScroll`), its own figures strip. No closing contact section. |
 | `Guide` | 1 | **Done** | "Refurbish, upgrade or replace?" decision guide. |
 | `Policy` | 1 | **Done** | "Your IP, protected". Commercially important. |
@@ -493,7 +499,7 @@ None open. The September 2026 folder (`Claude website/`) was superseded by
 `RTG_Website_Copy_Concise.docx` (§1), which replaced the text of 52 pages in
 October 2026. What is still missing is marked on each page: run
 `grep -rn "<Gap>|TO SUPPLY" src/content/pages` for the live list. The pages
-the document does not cover (Y-04, P-02, P-04, P-05, R-00 to R-04,
+the document does not cover (Y-04, P-02, P-04, P-05, R-01, R-02,
 X-04, Z-01 to Z-04) keep their earlier text.
 
 ## graphify

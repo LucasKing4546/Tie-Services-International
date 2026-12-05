@@ -10,7 +10,7 @@ const src = fileURLToPath(new URL('../src/', import.meta.url));
 const read = (p) => readFileSync(join(src, p), 'utf8');
 
 // Astro does not fail on a dead internal link, so nothing may name a removed page.
-const REMOVED = /about\/(people-facility|qhse|sustainability|careers)|\bA-0[2-5]\b|Careers\b|[Vv]acanc/;
+const REMOVED = /about\/(people-facility|qhse|sustainability|careers)|\bA-0[2-5]\b|resources\/(technical-notes|news)|contact\/agents|\b(R-0[034]|X-02)\b/;
 for (const f of readdirSync(src, { recursive: true })) {
   if (!/\.(astro|mdx|ts|js|css)$/.test(f)) continue;
   assert.ok(!REMOVED.test(read(f)), `${f}: names a removed page (${read(f).match(REMOVED)?.[0]})`);
@@ -32,9 +32,12 @@ assert.ok(about.includes('240 kg to 150 t WLL'), 'About follows the deck on the 
 assert.ok(read('data/home.ts').includes('240 kg to 48 t WLL'), 'the rest of the site keeps 48 t');
 assert.ok(!/150 Te/.test(about), 'the load-test figure comes from PROOF');
 
-const labels = NAV.map((n) => n.label);
-assert.equal(labels[labels.indexOf('Proof') + 1], 'About', 'menu: About follows Proof');
-assert.ok(!FOOTER_NAV.some((c) => c.links.some((l) => l.label === 'Careers')), 'footer: no Careers');
+assert.deepEqual(NAV.map((n) => n.label),
+  ['About us', 'Sectors', 'Equipment', 'Manufacturing', 'Lifecycle', 'Quality', 'Case studies'], 'menu order');
+const slugs = new Set([...read('data/pages.ts').matchAll(/slug: "([^"]+)"/g)].map((m) => m[1]));
+for (const { href } of [...NAV, ...FOOTER_NAV.flatMap((c) => c.links)]) {
+  assert.ok(slugs.has(href), `menu or footer links to a missing page: ${href}`);
+}
 assert.equal(SOCIAL.length, 5, 'five social links');
 assert.deepEqual(SITE.sameAs, SOCIAL.map((s) => s.href), 'sameAs lists the social profiles');
 
