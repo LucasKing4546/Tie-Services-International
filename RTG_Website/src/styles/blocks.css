@@ -868,3 +868,12 @@ table.spec .spec-opt{display:block}
 .mfg .prose h3{margin:28px 0 10px}
 /* IMG-C00-F is only 285px wide: never shown larger than that. */
 .mfg .frow-rev .frow-media > .frow-plate:nth-child(3){width:100%;max-width:285px;align-self:center}
+
+/* Total Quality Management (Q-00): eight test photo slots, two rows of four, two
+   a row on phones; #certifications and #testing clear the sticky header. */
+.mfg > .sec[id]{scroll-margin-top:72px}
+.mfg .mband-grid[data-count="8"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mfg .mband-grid[data-count="8"] .mband-item{min-width:0}
+@media (max-width:900px){.mfg .mband-grid[data-count="8"]{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* a two-up phone tile is too small at 4:3 for a placeholder's ref and caption */
+@media (max-width:520px){.mfg .mband-grid[data-count="8"] .imgslot:not(.imgslot-shot){aspect-ratio:auto;min-height:240px;padding:14px}}

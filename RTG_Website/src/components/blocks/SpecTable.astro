@@ -9,10 +9,6 @@
  * A row whose value is the literal string "TO SUPPLY" renders <Gap> instead
  * of the raw text — frontmatter never carries HTML, so this is the one
  * place that convention gets interpreted.
- *
- * Known gap: Proof (Y-03) uses this as a certifications table, where every
- * certificate number should be "TO SUPPLY" too, but nothing enforces that —
- * a real certificate number typed as a row value builds clean with no warning.
  */
 import type { SpecRow } from '@lib/blocks';
 import Gap from './Gap.astro';

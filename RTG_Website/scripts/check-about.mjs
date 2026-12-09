@@ -36,7 +36,7 @@ assert.deepEqual(NAV.map((n) => n.label),
   ['About us', 'Sectors', 'Equipment', 'Manufacturing', 'Lifecycle', 'Quality', 'Case studies'], 'menu order');
 const slugs = new Set([...read('data/pages.ts').matchAll(/slug: "([^"]+)"/g)].map((m) => m[1]));
 for (const { href } of [...NAV, ...FOOTER_NAV.flatMap((c) => c.links)]) {
-  assert.ok(slugs.has(href), `menu or footer links to a missing page: ${href}`);
+  assert.ok(slugs.has(href.split('#')[0]), `menu or footer links to a missing page: ${href}`);
 }
 assert.equal(SOCIAL.length, 5, 'five social links');
 assert.deepEqual(SITE.sameAs, SOCIAL.map((s) => s.href), 'sameAs lists the social profiles');

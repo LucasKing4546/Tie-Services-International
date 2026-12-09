@@ -26,16 +26,16 @@ export const SITE = {
   ogImageDir: '/assets/og',
 };
 
-/** Primary navigation, in the order the site owner set. "Quality" points at the
- *  test facility until the Proof restructure builds its replacement. */
+/** Primary navigation, in the order the site owner set. "Quality" is the short
+ *  menu label for Total Quality Management. */
 export const NAV = [
   { label: 'About us', href: '/about/' },
   { label: 'Sectors', href: '/sectors/' },
   { label: 'Equipment', href: '/equipment/' },
   { label: 'Manufacturing', href: '/contract-manufacturing/' },
   { label: 'Lifecycle', href: '/lifecycle/' },
-  { label: 'Quality', href: '/proof/test-facility/' },
-  { label: 'Case studies', href: '/proof/case-studies/' },
+  { label: 'Quality', href: '/total-quality-management/' },
+  { label: 'Case studies', href: '/case-studies/' },
 ];
 
 export const FOOTER_NAV = [
@@ -51,9 +51,9 @@ export const FOOTER_NAV = [
   {
     heading: 'Capabilities',
     links: [
-      { label: 'Case studies', href: '/proof/case-studies/' },
-      { label: 'Test facility', href: '/proof/test-facility/' },
-      { label: 'Certifications', href: '/proof/certifications-approvals/' },
+      { label: 'Case studies', href: '/case-studies/' },
+      { label: 'Total Quality Management', href: '/total-quality-management/' },
+      { label: 'Certifications', href: '/total-quality-management/#certifications' },
       { label: 'Datasheets', href: '/resources/datasheets/' },
       { label: 'Catalogues', href: '/resources/catalogues/' },
     ],

@@ -17,11 +17,14 @@ for (const f of readdirSync(src, { recursive: true })) {
 
 const [c00, c06, c09] = ['c-00', 'c-06', 'c-09'].map((n) => read(`content/pages/${n}.mdx`));
 const media = read('data/media.ts');
+const q00 = read('content/pages/q-00.mdx');
 
 assert.equal([...c00.matchAll(/^ {4}- label: /gm)].length, 1, 'C-00: one heading button');
+// J and K went with the verification block to Total Quality Management (Q-00).
 for (const letter of 'ABCDEFGHIJKLM') {
+  const [id, page] = 'JK'.includes(letter) ? ['Q-00', q00] : ['C-00', c00];
   const ref = `IMG-C00-${letter}`;
-  assert.equal(c00.split(ref).length - 1, 1, `C-00: ${ref} must appear once`);
+  assert.equal(page.split(ref).length - 1, 1, `${id}: ${ref} must appear once`);
   assert.ok(media.includes(`'${ref}':`), `${ref} is not in media.ts`);
 }
 for (const [id, text] of [['C-00', c00], ['C-06', c06], ['C-09', c09]]) {

@@ -3,7 +3,7 @@
 // 2026-11-05): the Fugro fleet programme leads with its vessel, the yard
 // programme and the OEM manufacturing follow, the single-winch rebuild
 // closes as a strip. Titles and blurbs are the Case studies index's own
-// (P-01); the figures are read from those blurbs (CASE_FIGS). Three of the
+// (K-00); the figures are read from those blurbs (CASE_FIGS). Three of the
 // four case pages are still drafts awaiting RTG's figures.
 import Icon from '@components/site/Icon.astro';
 import { Image } from 'astro:assets';
@@ -11,13 +11,12 @@ import SectionHead from '@components/blocks/SectionHead.astro';
 import { entryFor } from '@lib/content';
 import { page } from '@data/pages';
 import { mediaFor } from '@data/media';
-import { CASE_FIGS } from '@data/home';
+import { CASE_FIGS, CASE_INTRO } from '@data/home';
 
-const index = await entryFor('P-01');
-const intro = await entryFor('P-00');
+const index = await entryFor('K-00');
 const cards = CASE_FIGS.map((f) => {
   const card = index.data.cards?.find((c) => c.pageId === f.id);
-  if (!card) throw new Error(`CaseStudies: no P-01 card for ${f.id}`);
+  if (!card) throw new Error(`CaseStudies: no K-00 card for ${f.id}`);
   // The index titles lead with the workbook code ("CS-01 Fleet standardisation").
   const title = (card.title ?? '').replace(/^CS-\d+\s+/, '');
   return { ...f, title, blurb: card.blurb, href: page(f.id).slug };
@@ -25,7 +24,7 @@ const cards = CASE_FIGS.map((f) => {
 ---
 <section class="sec cases-sec">
   <div class="wrap">
-    <SectionHead heading="Case studies" lede={intro.data.lede} />
+    <SectionHead heading="Case studies" lede={CASE_INTRO} />
     <div class="cs-grid">
       {cards.map((c, i) => {
         const photo = c.photo ? mediaFor(c.photo) : undefined;

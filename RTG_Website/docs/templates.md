@@ -1,6 +1,6 @@
 # Template inventory
 
-Generated from `research/RTG_Website_Page_Map.xlsx`. 47 pages, 15 templates.
+Generated from `research/RTG_Website_Page_Map.xlsx`. 42 pages, 14 templates.
 
 Priority comes from the workbook: **P1** earns revenue or unblocks a sale, **P2**
 is second phase, **P3** is when time allows.
@@ -23,10 +23,10 @@ See `CLAUDE.md` §4 for build order and status.
 
 | ID | Page | URL | Avatar | Access | Pri |
 |---|---|---|---|---|---|
-| `P-02` | CS-01 Fleet standardisation | `/proof/case-studies/fleet-standardisation/` | AV01 | Open | P1 |
-| `P-03` | CS-02 Refurbishment 21REL-05 | `/proof/case-studies/traction-winch-refurbishment/` | AV01 | Open | P1 |
-| `P-04` | CS-03 Contract manufacturing | `/proof/case-studies/contract-manufacturing/` | AV02 | Open | P1 |
-| `P-05` | CS-04 Yard programme | `/proof/case-studies/newbuild-yard-programme/` | AV03 | Open | P2 |
+| `K-01` | CS-01 Fleet standardisation | `/case-studies/fleet-standardisation/` | AV01 | Open | P1 |
+| `K-02` | CS-02 Refurbishment 21REL-05 | `/case-studies/traction-winch-refurbishment/` | AV01 | Open | P1 |
+| `K-03` | CS-03 Contract manufacturing | `/case-studies/contract-manufacturing/` | AV02 | Open | P1 |
+| `K-04` | CS-04 Yard programme | `/case-studies/newbuild-yard-programme/` | AV03 | Open | P2 |
 
 ## Contact — 1 page
 
@@ -34,13 +34,12 @@ See `CLAUDE.md` §4 for build order and status.
 |---|---|---|---|---|---|
 | `X-01` | Contact | `/contact/` | ALL | Open | P1 |
 
-## Form — 7 pages
+## Form — 6 pages
 
 | ID | Page | URL | Avatar | Access | Pri |
 |---|---|---|---|---|---|
 | `L-05` | Condition assessment | `/lifecycle/condition-assessment/` | AV01 | Gated | P1 |
 | `C-09` | Send Us Documentation | `/contract-manufacturing/send-documentation/` | AV02 | Gated | P1 |
-| `Y-04` | Vendor Qualification Pack | `/proof/vendor-qualification-pack/` | AV03 | Gated | P1 |
 | `R-01` | Datasheet Library | `/resources/datasheets/` | AV01 | Gated | P1 |
 | `R-02` | Catalogues | `/resources/catalogues/` | ALL | Gated | P2 |
 | `X-03` | Request a Quotation | `/contact/request-a-quotation/` | ALL | Gated | P1 |
@@ -58,21 +57,21 @@ See `CLAUDE.md` §4 for build order and status.
 |---|---|---|---|---|---|
 | `H-01` | Homepage | `/` | ALL | Open | P1 |
 
-## Hub — 5 pages
+## Hub — 4 pages
 
 | ID | Page | URL | Avatar | Access | Pri |
 |---|---|---|---|---|---|
 | `S-00` | Sectors hub | `/sectors/` | ALL | Open | P1 |
 | `E-00` | Equipment hub | `/equipment/` | AV01 | Open | P1 |
 | `L-00` | Lifecycle | `/lifecycle/` | AV01 | Open | P1 |
-| `P-00` | Proof hub | `/proof/` | ALL | Open | P1 |
-| `P-01` | Case Studies index | `/proof/case-studies/` | ALL | Open | P1 |
+| `K-00` | Case Studies index | `/case-studies/` | ALL | Open | P1 |
 
-## Ladder — 1 page
+## Ladder — 2 pages
 
 | ID | Page | URL | Avatar | Access | Pri |
 |---|---|---|---|---|---|
 | `C-00` | Contract manufacturing | `/contract-manufacturing/` | AV02 | Open | P1 |
+| `Q-00` | Total Quality Management | `/total-quality-management/` | ALL | Open | P1 |
 
 ## Legal — 5 pages
 
@@ -100,15 +99,6 @@ See `CLAUDE.md` §4 for build order and status.
 | `E-04` | Cable tensioners | `/equipment/cable-pipe-tensioners/` | AV01 | Open | P1 |
 | `E-05` | Hydraulic power units | `/equipment/power-units/` | AV01 | Open | P3 |
 | `E-06` | Portable and containerised spreads | `/equipment/portable-containerised/` | AV01 | Open | P1 |
-
-## Proof — 4 pages
-
-| ID | Page | URL | Avatar | Access | Pri |
-|---|---|---|---|---|---|
-| `P-06` | Test Facility | `/proof/test-facility/` | ALL | Open | P1 |
-| `P-07` | Vessel & Client References | `/proof/references/` | ALL | Open | P2 |
-| `P-08` | What Clients Say | `/proof/testimonials/` | ALL | Open | P2 |
-| `Y-03` | Certifications & Approvals | `/proof/certifications-approvals/` | AV03 | Open | P1 |
 
 ## Sector — 6 pages
 

@@ -1,18 +1,20 @@
 ---
 /**
- * The About template — A-01 only. The heading, then four solid bands in the
- * homepage's style: story and photos, experience, process, client quotes.
- * Text in @data/about. No buttons and no closing contact section
- * (docs/about-restructure.md).
+ * The About template — A-01 only. The heading, then solid bands in the
+ * homepage's style: story as a horizontal timeline with its photos,
+ * experience, process, clients, client quotes, supply chain. Text in
+ * @data/about. No buttons and no closing contact section
+ * (docs/about-restructure.md, docs/proof-restructure.md).
  */
 import { Image } from 'astro:assets';
 import type { PageMeta } from '@data/pages';
 import type { PageEntry } from '@lib/blocks';
-import { EXPERIENCE, PHOTOS, PROCESS, QUOTES, STORY } from '@data/about';
+import { CLIENTS, EXPERIENCE, PROCESS, QUOTES, STORY, SUPPLY } from '@data/about';
 import { HERO_PROOF } from '@data/home';
 import { mediaFor } from '@data/media';
 import Base from '@layouts/Base.astro';
 import PageHero from '@components/blocks/PageHero.astro';
+import Carousel from '@components/blocks/Carousel.astro';
 import TableScroll from '@components/blocks/TableScroll.astro';
 import Voices from '@components/home/Voices.astro';
 import '@/styles/about.css';
@@ -23,6 +25,8 @@ interface Props {
 }
 
 const { page } = Astro.props;
+
+const clients = CLIENTS.groups.flatMap(({ sector, names }) => names.split(', ').map((name) => ({ name, sector })));
 ---
 
 <Base pageId={page.id}>
@@ -30,30 +34,35 @@ const { page } = Astro.props;
 
   <div class="about-main">
     <section class="sec a-story">
-      <div class="wrap about">
-        <div>
-          <ol class="timeline stag">
-            {STORY.points.map((p) => (
-              <li><span class="tl-year">{p.year}</span><span class="tl-text"><b>{p.title}.</b> {p.text}</span></li>
-            ))}
-          </ol>
+      <div class="wrap">
+        <ol class="a-time stag">
+          {STORY.points.map((p) => (
+            <li>
+              <span class="tl-year">{p.year}</span>
+              <p class="tl-text"><b>{p.title}.</b> {p.text}</p>
+              {p.photos.length > 0 && (
+                <div class="a-photos">
+                  {p.photos.map(({ ref, alt }) => {
+                    const photo = mediaFor(ref);
+                    if (!photo) throw new Error(`About: ${ref} is not in media.ts`);
+                    return (
+                      <figure class="band-photo">
+                        <Image src={photo} alt={alt} widths={[320, 640, 1200].filter((w) => w < photo.width).concat(photo.width)}
+                          sizes="(max-width:900px) 100vw, 460px" loading="lazy" />
+                      </figure>
+                    );
+                  })}
+                </div>
+              )}
+            </li>
+          ))}
+        </ol>
+        <div class="a-after">
           <p class="a-delivered fu"><b>{STORY.delivered.figure}</b> {STORY.delivered.label}</p>
           <div class="stmt-side">
             <h2>{STORY.trustedHeading}</h2>
             <p>{STORY.trusted}</p>
           </div>
-        </div>
-        <div class="a-photos fu">
-          {PHOTOS.map(({ ref, alt }) => {
-            const photo = mediaFor(ref);
-            if (!photo) throw new Error(`About: ${ref} is not in media.ts`);
-            return (
-              <figure class="band-photo">
-                <Image src={photo} alt={alt} widths={[320, 640, 1200].filter((w) => w < photo.width).concat(photo.width)}
-                  sizes="(max-width:900px) 100vw, 600px" loading="lazy" />
-              </figure>
-            );
-          })}
         </div>
       </div>
     </section>
@@ -102,6 +111,34 @@ const { page } = Astro.props;
       </div>
     </section>
 
+    <section class="sec a-clients" id="clients">
+      <div class="wrap">
+        <h2 class="d2"><span class="rl"><span>{CLIENTS.heading}</span></span></h2>
+        <Carousel label={CLIENTS.heading}>
+          {clients.map((c) => <div class="a-client"><b>{c.name}</b><span>{c.sector}</span></div>)}
+        </Carousel>
+      </div>
+    </section>
+
     <Voices quotes={QUOTES} />
+
+    <section class="sec a-supply">
+      <div class="wrap">
+        <h2 class="d2"><span class="rl"><span>{SUPPLY.heading}</span></span></h2>
+        <div class="a-two stag">
+          {SUPPLY.columns.map((c) => (
+            <div>
+              <h3>{c.title}</h3>
+              <ul class="a-list">{c.items.map(([term, text]) => <li><b>{term}:</b> {text}</li>)}</ul>
+            </div>
+          ))}
+        </div>
+        <h3 class="a-h3">{SUPPLY.audit}</h3>
+        <div class="a-two">
+          {SUPPLY.addresses.map((a) => <p><b>{a.country}:</b> {a.text}</p>)}
+        </div>
+        <p class="a-desk">{SUPPLY.desk}: <a href={`mailto:${SUPPLY.email}`}>{SUPPLY.email}</a></p>
+      </div>
+    </section>
   </div>
 </Base>

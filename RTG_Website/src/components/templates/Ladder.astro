@@ -1,10 +1,10 @@
 ---
 /**
- * The Ladder template — contract manufacturing (C-00), the only page on it.
- * (The name is the page map's: it once showed a four-tier scope ladder.)
- * Composition: photo hero with one button -> the MDX body, which lays out the
- * deck's sections itself -> the page's own figures strip. No closing contact
- * section (docs/manufacturing-restructure.md).
+ * The Ladder template — contract manufacturing (C-00) and Total Quality
+ * Management (Q-00). (The name is the page map's: C-00 once showed a four-step
+ * scope ladder.) Composition: photo hero -> the MDX body, which lays out the
+ * deck's sections itself -> C-00's figures strip (Q-00 sets proofBar: false).
+ * No closing contact section.
  */
 import { render } from 'astro:content';
 import type { PageMeta } from '@data/pages';
@@ -15,6 +15,7 @@ import Section from '@components/blocks/Section.astro';
 import Prose from '@components/blocks/Prose.astro';
 import FeatureRow from '@components/blocks/FeatureRow.astro';
 import TableScroll from '@components/blocks/TableScroll.astro';
+import MediaBand from '@components/blocks/MediaBand.astro';
 import ProofBar from '@components/blocks/ProofBar.astro';
 import { mdxComponents } from '@lib/mdx';
 
@@ -26,7 +27,7 @@ interface Props {
 const { page, entry } = Astro.props;
 const { data } = entry;
 const { Content } = await render(entry);
-const components = { ...mdxComponents, Section, Prose, FeatureRow, TableScroll };
+const components = { ...mdxComponents, Section, Prose, FeatureRow, TableScroll, MediaBand };
 ---
 
 <Base pageId={page.id}>
@@ -36,7 +37,9 @@ const components = { ...mdxComponents, Section, Prose, FeatureRow, TableScroll }
     <Content components={components} />
   </div>
 
-  <Section tone="off" size="sm">
-    <ProofBar keys={['disciplines', 'envelope', 'loadTestTe', 'classMarks']} />
-  </Section>
+  {data.proofBar !== false && (
+    <Section tone="off" size="sm">
+      <ProofBar keys={['disciplines', 'envelope', 'loadTestTe', 'classMarks']} />
+    </Section>
+  )}
 </Base>
