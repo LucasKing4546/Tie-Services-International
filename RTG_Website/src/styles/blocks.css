@@ -47,7 +47,8 @@
 .phero{position:relative;isolation:isolate;overflow:hidden;
   min-height:clamp(400px,52svh,600px);padding:190px 0 0;
   background:var(--panel-2);color:#fff;
-  display:flex;flex-direction:column;justify-content:flex-end}
+  /* Top-aligned, so every page title starts at the same height. */
+  display:flex;flex-direction:column}
 
 /* A real <img>/<video> drops in here and needs only object-fit:cover. */
 .phero-media{position:absolute;inset:0;z-index:-2;overflow:hidden}
@@ -77,6 +78,16 @@
 .phero h1{color:#fff;max-width:17ch}
 .phero .lede{color:rgba(255,255,255,.76);max-width:54ch;margin-top:26px}
 .phero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}
+/* A machine page's first photograph, to the right of its title. */
+.phero-row:has(> .phero-shot){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);
+  gap:clamp(32px,5vw,84px);align-items:center}
+.phero-row > .phero-shot{width:100%;height:auto;aspect-ratio:var(--imgslot-ratio,4/3);max-height:min(56svh,480px)}
+.phero-row > .phero-shot:is([data-orient="portrait"],[data-orient="square"]){
+  width:auto;height:min(56svh,480px);max-width:100%;justify-self:end}
+@media (max-width:900px){
+  .phero-row:has(> .phero-shot){grid-template-columns:minmax(0,1fr)}
+  .phero-row > .phero-shot[data-orient]{justify-self:start}
+}
 
 
 @media (max-width:900px){
@@ -695,6 +706,31 @@ table.spec .gap{text-transform:uppercase;letter-spacing:.1em;font-size:.8em}
   margin:0 0 14px;padding-top:0;border-top:0}
 .prose.lists ul,.prose.lists ol,.prose.lists p,.prose.lists li{break-inside:avoid}
 .prose.lists p,.prose.lists ul{font-size:16px}
+/* A pair of lists is a side-by-side comparison (What we supply / Key
+   requirements, What we build / How we build it): two equal hairline cards on
+   the strip's 32px gutter, each item a ruled row with its red marker, so the
+   halves read as a pair and fill the width. A numeral in the corner tells
+   them apart. */
+.prose.lists:has(> .lgrp:nth-child(2):last-child){columns:auto;display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;counter-reset:lg}
+.prose.lists:has(> .lgrp:nth-child(2):last-child) .lgrp{position:relative;counter-increment:lg;
+  background:var(--panel);border:1px solid var(--rule);border-radius:20px;padding:34px 36px 20px}
+.prose.lists:has(> .lgrp:nth-child(2):last-child) .lgrp::after{content:"0" counter(lg);position:absolute;
+  top:36px;right:36px;font-family:var(--f-m);font-size:12px;letter-spacing:.1em;color:var(--ink-2)}
+.prose.lists:has(> .lgrp:nth-child(2):last-child) h2{margin:0 0 14px;font-size:clamp(24px,2.2vw,32px)}
+.prose.lists:has(> .lgrp:nth-child(2):last-child) ul{max-width:none;margin:0;font-size:17px}
+.prose.lists:has(> .lgrp:nth-child(2):last-child) li{margin:0;padding-block:15px;border-top:1px solid var(--rule)}
+.prose.lists:has(> .lgrp:nth-child(2):last-child) li::before{top:1.38em}
+@media (max-width:900px){.prose.lists:has(> .lgrp:nth-child(2):last-child){grid-template-columns:minmax(0,1fr);gap:20px}
+  .prose.lists:has(> .lgrp:nth-child(2):last-child) .lgrp{padding:26px 22px 12px}
+  .prose.lists:has(> .lgrp:nth-child(2):last-child) .lgrp::after{top:28px;right:22px}}
+/* Figures, comparison cards and photographs read as one run, ~44px apart.
+   Doubled classes: layout.css loads after this file and sets .sec padding. */
+.sec.sec:has(.range-figs){padding-bottom:0}
+.sec.sec:has(.range-figs) + .sec{padding-top:28px}
+.sec.sec:has(> .wrap > .prose.lists > .lgrp:nth-child(2):last-child){padding-bottom:0}
+.sec.sec:has(> .wrap > .prose.lists > .lgrp:nth-child(2):last-child) + .mband.mband,
+.sec.sec:has(> .wrap > .prose.lists > .lgrp:nth-child(2):last-child) + .range-photos .mband.mband:first-child{padding-top:44px}
 /* same selector as the two-column rule above, or it loses on specificity */
 @media (max-width:900px){.prose.lists:has(> .lgrp ~ .lgrp){columns:1}}
 
@@ -840,15 +876,14 @@ table.spec .spec-opt{display:block}
 .frow-copy .mkt-list.no-img .mkt-go{grid-column:2;grid-row:1 / span 2}
 @media (max-width:520px){.frow-copy .mkt-list.no-img a{grid-template-columns:minmax(0,1fr)}}
 
-/* Lifecycle photo groups: held narrower than the page, with no double gap between groups. */
-.lc-photos .mband > .wrap{max-width:960px}
+/* Lifecycle photo groups: page width, with no double gap between groups. */
 .lc-photos > .mband + .mband{padding-top:0}
 .lc-photos .sechd h2{max-width:26ch}
 /* Text cards that lead nowhere: only as tall as their words, and no lift. */
 .lc-notes .ecard{min-height:0}
 .info-grid.lc-notes > .ecard:hover{transform:none;border-color:var(--rule)}
-/* The 960px cap would push an upright under the shared 280px minimum and
-   leave the pair at two heights. */
+/* The shared 280px minimum would push an upright wider than its share and
+   leave the row at two heights. */
 @media (min-width:901px){.lc-photos .mband-item{min-width:0}}
 .lc-notes .ecard h2{font-size:24px;letter-spacing:-.03em;margin-bottom:12px}
 /* Three stacked photographs plus the header need about 900px of screen; on a
@@ -863,15 +898,44 @@ table.spec .spec-opt{display:block}
 .prose .tscroll table:not(.spec) th{white-space:normal}
 .prose .tscroll table:not(.spec) :is(th,td){vertical-align:top;padding:12px}
 /* Manufacturing (Ladder.astro): many short sections, so tighter than the default. */
-.mfg > .sec{padding-block:clamp(36px,4vw,56px)}
+.mfg > .sec{padding-block:clamp(26px,2.8vw,40px)}
+.mfg > .frow:last-child{padding-bottom:clamp(64px,7vw,104px)}
 .mfg .prose h2{margin-top:0}
+.mfg .prose.wide p{max-width:none;font-size:clamp(17px,1.6vw,22px)}
 .mfg .prose h3{margin:28px 0 10px}
-/* IMG-C00-F is only 285px wide: never shown larger than that. */
-.mfg .frow-rev .frow-media > .frow-plate:nth-child(3){width:100%;max-width:285px;align-self:center}
+/* A photo band that closes a text section: one gap, not both paddings. */
+.mfg > .sec + .mband{padding-block:0}
+/* Photo columns are exactly as tall as the text beside them: size containment
+   takes the photos out of the row height, then they share it and crop. */
+@media (min-width:901px){
+  .mfg .frow-grid{align-items:stretch;gap:clamp(32px,4vw,64px);
+    grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+  .mfg .frow-media{position:static;align-self:stretch;contain:size;margin:0;flex-direction:column;align-items:stretch}
+  .mfg .frow-media .frow-plate{flex:1;min-height:0;width:100%;max-height:none;aspect-ratio:auto}
+  /* Text-only sections: heading left, copy right, lists as columns across. */
+  .mfg .prose.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);
+    column-gap:clamp(36px,5vw,84px);align-items:start}
+  .mfg .prose.split > *{grid-column:2}
+  /* The opening text is set large enough to stand as tall as its heading. */
+  .mfg .prose.split > h2 + p{font-size:clamp(17px,1.55vw,23px);line-height:1.5;color:var(--ink)}
+  .mfg .prose.split > h2{grid-column:1;grid-row:1 / span 2;
+    font-size:clamp(28px,3.6vw,52px);letter-spacing:-.04em;line-height:1.06}
+  .mfg .prose.split > ul{grid-column:1 / -1;max-width:none;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px 32px;margin-top:28px}
+  .mfg .prose.split > ul ~ p{grid-column:1 / -1}
+  /* No opening text: the heading takes the whole line. */
+  .mfg .prose.split > h2:has(+ ul){grid-column:1 / -1;max-width:none}
+  .mfg .prose.split > h2 + ul{margin-top:0}
+  /* A table and its note run the whole page under the split heading. */
+  .mfg .prose.split > .tscroll,.mfg .prose.split > .tscroll ~ p{grid-column:1 / -1;max-width:none}
+  .mfg .prose.split > .tscroll{margin-top:28px}
+}
 
 /* Total Quality Management (Q-00): eight test photo slots, two rows of four, two
    a row on phones; #certifications and #testing clear the sticky header. */
 .mfg > .sec[id]{scroll-margin-top:72px}
+/* Test photos RTG has not supplied yet take no room; each appears once registered. */
+.mfg .mband-item:has(.imgslot:not(.imgslot-shot)),.mfg > .mband:not(:has(.imgslot-shot)){display:none}
 .mfg .mband-grid[data-count="8"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .mfg .mband-grid[data-count="8"] .mband-item{min-width:0}
 @media (max-width:900px){.mfg .mband-grid[data-count="8"]{grid-template-columns:repeat(2,minmax(0,1fr))}}

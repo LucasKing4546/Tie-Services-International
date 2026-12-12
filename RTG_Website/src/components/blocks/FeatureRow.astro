@@ -40,7 +40,7 @@ const plates = gallery ?? (media ? [media] : []);
 
     {plates.length > 0 && (
       <div class="frow-media">
-        {plates.map((m) => <ImageSlot ref={m.ref} brief={m.brief} ratio={m.ratio} class="frow-plate" />)}
+        {plates.map((m) => <ImageSlot ref={m.ref} brief={m.brief} ratio={m.ratio} class="frow-plate fu" />)}
       </div>
     )}
   </div>

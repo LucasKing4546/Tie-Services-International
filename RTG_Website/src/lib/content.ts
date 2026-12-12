@@ -90,3 +90,14 @@ export function isIntro(entry: PageEntry): boolean {
   const body = entry.body ?? '';
   return !/^##\s/m.test(body) && body.trim().length > 0;
 }
+
+/** Share `items` across `count` rows as evenly as they go, in order. */
+export function spread<T>(items: T[], count: number): T[][] {
+  return Array.from({ length: count }, (_, i) =>
+    items.slice(Math.round((i * items.length) / count), Math.round(((i + 1) * items.length) / count)));
+}
+
+/** Fix each step's number before the list is split across rows. */
+export function numbered<T extends { n?: string }>(steps: T[]): T[] {
+  return steps.map((s, i) => ({ ...s, n: s.n ?? String(i + 1).padStart(2, '0') }));
+}

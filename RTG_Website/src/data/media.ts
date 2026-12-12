@@ -115,6 +115,7 @@ import c00j from '../assets/manufacturing/c00-j.jpg';
 import c00k from '../assets/manufacturing/c00-k.jpg';
 import c00l from '../assets/manufacturing/c00-l.jpg';
 import c00m from '../assets/manufacturing/c00-m.jpg';
+import c00n from '../assets/manufacturing/c00-n.jpg';
 import homeA from '../assets/home/home-fleet-vessel.jpg';
 import e00carda from '../assets/equipment/e00-card-a.jpg';
 import e00cardb from '../assets/equipment/e00-card-b.jpg';
@@ -285,6 +286,7 @@ export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-C00-K': c00k,
   'IMG-C00-L': c00l,
   'IMG-C00-M': c00m,
+  'IMG-C00-N': c00n,
   'IMG-L00-A': l00a,
   'IMG-L00-B': l00b,
   'IMG-L00-C': l00c,

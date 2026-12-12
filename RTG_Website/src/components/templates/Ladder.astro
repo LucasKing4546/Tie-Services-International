@@ -31,7 +31,7 @@ const components = { ...mdxComponents, Section, Prose, FeatureRow, TableScroll, 
 ---
 
 <Base pageId={page.id}>
-  <PageHero page={page} media={data.hero.media} ctas={data.hero.ctas} />
+  <PageHero page={page} lede={data.lede} media={data.hero.media} ctas={data.hero.ctas} />
 
   <div class="mfg">
     <Content components={components} />

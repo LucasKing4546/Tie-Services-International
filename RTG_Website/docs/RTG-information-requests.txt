@@ -57,6 +57,7 @@ D7. Contact details: office addresses, phone, email, named contacts and response
 D8. Refurbishment case study (before/after slides and the traction winch refurbishment video in the Marine Geotechnical folder): please confirm the customer may be described, and whether the video is a refurbishment record or a load-test clip.
 D9. The other case studies (fleet standardisation, contract manufacturing, yard programme), the certifications page, test facility page, testimonials, careers vacancies and legal texts (privacy, cookies, terms, accessibility) still need real content.
 D10. Company text: the canonical web address (romicatiegroup.com vs the older Romica Engineering names), and whether "Romica Tie Group" or "Romica Engineering" is the trading name to use.
+D11. About page, Clients by sector: please supply a logo file (SVG or PNG, ideally with a transparent background) for each of the 32 clients listed, and confirm in writing that each client agrees to its name and logo being shown. Until then the page shows a placeholder tile with the client's name.
 
 
 E. THINGS THE WEBSITE DOES NOT YET DO (FOR RTG TO DECIDE)

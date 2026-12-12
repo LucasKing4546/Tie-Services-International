@@ -6,11 +6,10 @@
 .hero{position:relative;overflow:clip}
 .hero-sky{position:relative;background:var(--sky);padding:clamp(132px,17svh,170px) 0 126px;
   display:flex;align-items:center}
-.hero .d1{max-width:17ch;font-size:clamp(34px,4.7vw,68px);letter-spacing:-.04em}
+.hero .d1{max-width:17ch;font-size:clamp(34px,min(4.7vw,8.5svh),68px);letter-spacing:-.04em}
 .hero .d1 i{font-style:normal;color:var(--accent)}
 .hero .lede{margin:26px 0 0;max-width:44ch;color:var(--ink);opacity:.84}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.hero-origin{margin:26px 0 0;font-size:14px;color:var(--ink-2)}
 
 .hero{--vw:clamp(280px,48vw,760px);--vr:max(64px,6vw)}
 @media (max-width:820px){.hero{--vr:76px}}
@@ -96,12 +95,12 @@
    is its own solid band, one shade deeper than the last, from the teal the
    hero ends on down to the abyss above the seabed footer. */
 .home-main > .mkts{background:var(--sea-0)}
-.home-main > .cases-sec{background:#1A4B5D}
-.home-main > .equip{background:#164253}
-.home-main > .cond{background:#123A4A}
+.home-main > .cases-sec{background:#245E72}
+.home-main > .equip{background:#1F576B}
+.home-main > .cond{background:#1B5165}
 .home-main > .mfg-sec{background:var(--sea-1)}
-.home-main > .service{background:#0A2231}
-.home-main > .voices-sec{background:#081B28}
+.home-main > .service{background:#103B4D}
+.home-main > .voices-sec{background:#0D3243}
 .home-main > .stmt{background:var(--sea-2)}
 .home-main > .sec{padding:clamp(40px,4vw,60px) 0}
 .home-main > .mkts{padding-top:clamp(28px,3vw,44px)}
@@ -148,22 +147,25 @@
   .cond-list{grid-column:2;grid-row:2;align-self:center}
 }
 
-/* Contract manufacturing: the A-frame beside the seven disciplines, sharing
-   one height. */
-.mfg-in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,56px);align-items:stretch}
-.mfg-photo{min-height:320px}
-.mfg-photo img{object-position:50% 35%}
-@media (max-width:900px){.mfg-in{grid-template-columns:minmax(0,1fr)}.mfg-photo{min-height:0;aspect-ratio:4/3}}
+/* Contract manufacturing: one column on the left (heading, lede, the seven
+   disciplines in hand-over order, then the link) beside the photograph. */
+.mfg-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(32px,5vw,80px);align-items:stretch}
+.mfg-photo{aspect-ratio:4/3;align-self:center}
+.mfg-copy{display:flex;flex-direction:column;justify-content:center}
+.mfg-copy .lede{margin:18px 0 clamp(22px,2.4vw,32px);max-width:46ch}
+@media (max-width:900px){.mfg-in{grid-template-columns:minmax(0,1fr)}.mfg-photo{align-self:auto}}
 
 /* Service: words and actions, then the deck. */
 .service-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
 .service-photo{aspect-ratio:16/10}
 @media (max-width:900px){.service-in{grid-template-columns:minmax(0,1fr)}}
 
-/* The seven disciplines: a ruled two-column list of names. */
-.mfg-list{list-style:none;margin:0;padding:0;align-self:center;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(20px,2.4vw,36px)}
-.mfg-list li{padding:18px 0;border-top:1px solid var(--rule);font-family:var(--f-d);font-weight:800;font-size:clamp(18px,1.6vw,22px);letter-spacing:-.02em;line-height:1.2}
-.mfg-more{margin:30px 0 0}
-@media (max-width:520px){.mfg-list{grid-template-columns:minmax(0,1fr)}.mfg-list li{padding:13px 0}}
+/* The seven disciplines: one ruled column, numbered because the order is the hand-over. */
+.mfg-list{list-style:none;margin:0;padding:0;counter-reset:d;border-top:1px solid var(--rule)}
+.mfg-list li{counter-increment:d;display:flex;align-items:baseline;gap:18px;padding:13px 0;border-bottom:1px solid var(--rule);font-family:var(--f-d);font-weight:800;font-size:clamp(18px,1.6vw,22px);letter-spacing:-.02em;line-height:1.2}
+.mfg-list li::before{content:counter(d,decimal-leading-zero);flex:0 0 2ch;font-weight:500;font-size:13px;letter-spacing:0;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.mfg-more{margin:22px 0 0}
 
 .stmt-side .hero-cta{margin-top:28px}
+/* .band-photo's margin:0 above beats .about-photo's gap in blocks.css */
+.stmt .about-photo{margin-bottom:28px}

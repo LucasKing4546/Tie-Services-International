@@ -12,6 +12,7 @@ import Section from '@components/blocks/Section.astro';
 import SpecTable from '@components/blocks/SpecTable.astro';
 import FeatureRow from '@components/blocks/FeatureRow.astro';
 import MediaBand from '@components/blocks/MediaBand.astro';
+import ImageSlot from '@components/blocks/ImageSlot.astro';
 import StatsStrip from '@components/blocks/StatsStrip.astro';
 import Icon from '@components/site/Icon.astro';
 import type { EquipmentItem } from '@data/equipment';
@@ -84,7 +85,12 @@ const additionalProperty = (spec?.rows ?? [])
   pageId={pageId}
   jsonLdPage={{ category: range.label, ...(additionalProperty.length > 0 ? { additionalProperty } : {}) }}
 >
-  <PageHero page={meta} kicker={[number, range.label].filter(Boolean).join(' · ')} />
+  <div class="machine">
+  <PageHero page={meta} kicker={[number, range.label].filter(Boolean).join(' · ')}>
+    {spec?.media[0] && (
+      <ImageSlot slot="aside" class="phero-shot" ref={spec.media[0].ref} brief={spec.media[0].brief} sizes="(max-width: 900px) 100vw, 45vw" eager />
+    )}
+  </PageHero>
 
   <Section>
     <SpecTable caption="Key figures" rows={facts} />
@@ -93,12 +99,16 @@ const additionalProperty = (spec?.rows ?? [])
   {spec && (
     <>
       {/* \u00a0 keeps a figure and its unit on one line */}
-      <FeatureRow heading={spec.caption.replace(/(\d) (m|kg|Te|kW)\b/g, '$1\u00a0$2')} media={spec.media[0]} tone="off">
+      <FeatureRow heading={spec.caption.replace(/(\d) (m|kg|Te|kW)\b/g, '$1\u00a0$2')} tone="off">
         {glance.length >= 2 && <StatsStrip items={glance} />}
-        <SpecTable caption="Specification" rows={spec.rows} footnote={spec.footnote} />
-        {spec.rows.some((r) => /first layer/i.test(r.k)) && (
-          <p class="note-line">First layer is the innermost wrap of cable on the drum, top layer the outermost. Line pull falls and line speed rises as layers build.</p>
-        )}
+        <SpecTable caption="Specification" rows={spec.rows} />
+        {/* side by side, so the two notes cost two lines of height, not six */}
+        <div class="spec-notes">
+          {spec.footnote && <p class="foot">{spec.footnote}</p>}
+          {spec.rows.some((r) => /first layer/i.test(r.k)) && (
+            <p class="note-line">First layer is the innermost wrap of cable on the drum, top layer the outermost. Line pull falls and line speed rises as layers build.</p>
+          )}
+        </div>
       </FeatureRow>
       <MediaBand items={spec.media.slice(1)} captions={false} tone="off" />
     </>
@@ -110,4 +120,5 @@ const additionalProperty = (spec?.rows ?? [])
       <a class="btn btn-o" href={`${page(range.pageId).slug}#finder`}>Back to the search: {range.label}</a>
     </p>
   </Section>
+  </div>
 </Base>

@@ -35,8 +35,9 @@ for (const [id, slug] of Object.entries(ids)) {
 
 // Total Quality Management: deck page 8, no buttons, eight photo slots.
 const q00 = read('content/pages/q-00.mdx');
+// The deck's first heading is the line under the page title.
+assert.ok(/^lede: Customised equipment with standardised quality/m.test(q00), 'Q-00: no line under the title');
 for (const heading of [
-  'Customised equipment with standardised quality',
   'Audited management systems and marine class',
   'Independent quality control and organisation',
   'Five mandatory hold and witness points',

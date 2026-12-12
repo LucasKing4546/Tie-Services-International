@@ -1,29 +1,29 @@
-# Graph Report - RTG_Website  (2026-11-04)
+# Graph Report - RTG_Website  (2026-12-12)
 
 ## Corpus Check
-- 197 files · ~3,131,117 words
+- 196 files · ~6,743,241 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 11 file(s) not represented in the graph (top: .css 9, (none) 1, .xml 1)
+- Unclassified: 14 file(s) not represented in the graph (top: .css 11, (none) 1, .xml 1)
 
 ## Summary
-- 997 nodes · 1453 edges · 141 communities (67 shown, 74 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 21 edges (avg confidence: 0.92)
+- 1393 nodes · 1881 edges · 190 communities (93 shown, 97 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 56 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e079a49c`
+- Built from commit: `0f9ca1a0`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - blocks.ts
-- site_data.py
+- cta
 - media.ts
 - Contract manufacturing audit (C-00 to C-09), review only
 - build.py
 - RTG Website — project guide for Claude Code
 - package.json
-- home.ts
+- About.astro
 - RTG design language
 - Template inventory
 - build-page-map.mjs
@@ -32,33 +32,54 @@
 - tsconfig.json
 - audit-seo.mjs
 - motion.ts
-- l-01.mdx
+- check-proof.mjs
+- scripts
 - audit-protection.mjs
 - build-equipment.mjs
-- ref_node_fs
+- ref_node_path
 - c-00.mdx
-- c-01.mdx
-- c-02.mdx
-- c-03.mdx
-- c-04.mdx
+- Task P: Proof restructure (decisions, 2026-12-05)
+- q-00.mdx
+- Task A: About restructure (decisions, 2026-12-05)
+- Task P: Proof restructure, implementation plan and texts (2026-12-05)
+- e-01.mdx
 - s-02.mdx
-- a-01.mdx
 - s-06.mdx
+- You send the technical package. We return working equipment.
+- e-02.mdx
 - s-01.mdx
 - s-04.mdx
 - l-02.mdx
 - s-03.mdx
 - s-05.mdx
-- s-07.mdx
+- Task E: equipment pages restructure (decisions, 2026-11-30)
+- dependencies
+- Task C: Manufacturing, implementation plan and texts (2026-12-03)
+- devDependencies
+- Task A: About, implementation plan and texts (2026-12-05)
+- Q-00 text (deck page 8)
+- Page text (deck page 2)
+- Page text
+- e-03.mdx
 - e-04.mdx
-- e-08.mdx
-- e-10.mdx
+- e-05.mdx
+- e-06.mdx
+- check-finder.mjs
+- Page text
+- Task E: implementation plan (2026-11-30, approved by the user 2026-11-30)
+- [design].astro
+- Task S: implementation plan (2026-11-30, approved 2026-11-30)
+- Commissioning, warranty and vessel lifecycle support
 - l-05.mdx
+- TemplateName
+- s-00.mdx
+- C-00 `/contract-manufacturing/`
+- Task Y: remove the Shipyards section (decisions and plan, 2026-12-05)
 - z-01.mdx
 - z-02.mdx
 - z-03.mdx
 - z-04.mdx
-- ImageSlot.astro
+- Page text
 - src_assets_equipment_e04_reel_winch
 - lib/equipment.ts
 - src_assets_equipment_e07_aframe_dusk
@@ -80,7 +101,7 @@
 - 12. THE BLOCK LIBRARY (Contract - Implementations Land Here Iteratively)
 - 5. CONTEXT-AWARE PROACTIVITY
 - 8. DARK MODE PROTOCOL
-- Design System: Romica Tie Group
+- Components
 - 2026-10-13T10-00-11Z__src-pages-index-astro.md
 - 2026-10-13T16-18-36Z__src-components-templates-product-astro.md
 - vercel.json
@@ -96,59 +117,114 @@
 - Findings
 - Audit brief (shared by every review agent)
 - B. Broken or below standard: fixable in code now
-- ProofBar.astro
 - site.js
 - src_lib_blocks_type
 - Audit: equipment / winches (E-02 to E-06, Product template)
 - forms-check.cjs
 - 0. BRIEF INFERENCE (Read the Room Before Anything Else)
-- page.ts
-- astro.config.mjs
-- seo.ts
-- forms.ts
-- 1. THE THREE DIALS (Core Configuration)
-- FormField.astro
+- pages-extra.ts
+- Handoff: site restructure from the new Canva deck, state at 2026-11-30
+- Task S: sector pages restructure (decisions, 2026-11-30)
+- 7. DIAL DEFINITIONS (Technical Reference)
+- Sectors follow the new Canva deck
+- RTG Website
+- src_assets_sectors_s01_deck_spread
+- src_assets_sectors_s01_equipment_a
+- src_assets_sectors_s01_equipment_b
+- src_assets_sectors_s02_deck_installation
+- src_assets_sectors_s04_acquisition
+- src_assets_sectors_s04_equipment_a
+- src_assets_sectors_s04_equipment_b
+- src_assets_sectors_s04_equipment_c
+- src_assets_sectors_s04_reel_deck
+- src_assets_sectors_s05_instrument_deployment
+- src_assets_sectors_s06_dive_spread
+- src_assets_sectors_s06_equipment_a
+- src_assets_sectors_s06_rov_launch
+- src_assets_sectors_s07_lars_build_a
+- src_assets_sectors_s07_lars_build_b
+- src_assets_sectors_s07_naval_vessel
+- Task C: Manufacturing pages restructure (decisions, 2026-12-03)
+- src_assets_equipment_e00_system_overview
+- src_assets_equipment_e02_deployment_frame
+- src_assets_equipment_e02_ds01_guarded
+- src_assets_equipment_e02_ds01_panel
+- src_assets_equipment_e02_ds38_hpu_b
+- src_assets_equipment_e02_ds38_winch
+- src_assets_equipment_e02_hpu
+- src_assets_equipment_e02_winch_drum
+- src_assets_equipment_e03_compact_winch
+- src_assets_equipment_e03_ds83_pair
+- src_assets_equipment_e03_ds83_unit
+- src_assets_equipment_e04_ds11_detail
+- src_assets_equipment_e04_ds11_drive
+- src_assets_equipment_e04_ds11_overall
+- src_assets_equipment_e05_ds63_aframe
+- src_assets_equipment_e05_umbilical_winch
+- src_assets_equipment_e06_ds74_a
+- src_assets_equipment_e06_ds74_b
+- src_assets_equipment_e06_ds74_c
+- src_assets_equipment_e06_ds80_side
+- src_assets_equipment_e06_mooring_winch
+- src_assets_equipment_e07_aframe_deployment
+- src_assets_equipment_e07_ds96_a
+- src_assets_equipment_e07_ds96_b
+- src_assets_equipment_e07_ds96_c
+- src_assets_equipment_e10_skid_hpu
+- src_assets_equipment_e10_tracks_gripping
+- src_assets_sectors_s00_b
+- src_assets_sectors_s00_c
+- Task L: Lifecycle pages restructure, implementation plan (2026-12-03)
+- site_data.py
+- Handoff: audit fixes and homepage redesign, state at 2026-11-04
+- Audit: sectors-a (S-00 /sectors/, S-01 /sectors/ocean-survey-hydrography/, S-02 /sectors/marine-geotechnical/)
+- Task L: Lifecycle pages restructure (decisions, 2026-11-30)
+- 3. Pages (deck wording; only clear typos fixed)
+- Audit: Proof and Resources (15 pages)
+- Audit: sectors-c (S-06, S-07 in depth, plus S-01 to S-07 consistency)
+- ref_node_fs
+- src_assets_lifecycle_l00_deck_work
 
 ## God Nodes (most connected - your core abstractions)
-1. `[]` - 29 edges
-2. `[]` - 28 edges
-3. `[]` - 26 edges
-4. `PageMeta` - 26 edges
-5. `[]` - 25 edges
-6. `[]` - 23 edges
-7. `[]` - 21 edges
-8. `PageEntry` - 20 edges
-9. `mdxComponents` - 18 edges
-10. `Template inventory` - 18 edges
+1. `[]` - 28 edges
+2. `PageMeta` - 23 edges
+3. `PageEntry` - 17 edges
+4. `tasteskill: Anti-Slop Frontend Skill` - 16 edges
+5. `Appendix B - Canonical Sources (read these before reinventing)` - 15 edges
+6. `Template inventory` - 15 edges
+7. `mdxComponents` - 14 edges
+8. `mediaFor()` - 13 edges
+9. `Task E: implementation plan (2026-11-30, approved by the user 2026-11-30)` - 13 edges
+10. `C-00 `/contract-manufacturing/`` - 13 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Routing` --references--> `entryFor()`  [INFERRED]
-  CLAUDE.md → src/lib/content.ts
-- `Critical` --references--> `cardFrom()`  [INFERRED]
-  docs/audit-2026-10-29/about-contact-legal.md → src/lib/content.ts
-- `Medium` --references--> `articleJsonLd()`  [INFERRED]
-  docs/audit-2026-10-29/lifecycle-yards.md → src/lib/seo.ts
-- `Medium` --references--> `render()`  [INFERRED]
-  docs/audit-2026-10-29/equipment-hubs.md → research/rtg-website/rtg-website/site_build/build.py
 - `Low` --references--> `cta()`  [INFERRED]
   docs/audit-2026-10-29/proof-resources.md → research/rtg-website/rtg-website/site_build/site_data.py
+- `Medium` --references--> `cta()`  [INFERRED]
+  docs/audit-2026-10-29/sectors-a.md → research/rtg-website/rtg-website/site_build/site_data.py
+- `6. Draft texts for approval` --references--> `cta()`  [INFERRED]
+  docs/lifecycle-plan.md → research/rtg-website/rtg-website/site_build/site_data.py
+- `Critical` --references--> `cardFrom()`  [INFERRED]
+  docs/audit-2026-10-29/about-contact-legal.md → src/lib/content.ts
+- `Commit 3: new range pages (all together)` --references--> `cardFrom()`  [INFERRED]
+  docs/equipment-plan.md → src/lib/content.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (141 total, 74 thin omitted)
+## Communities (190 total, 97 thin omitted)
 
 ### Community 0 - "blocks.ts"
-Cohesion: 0.09
-Nodes (53): ref_astro_content, trail, lists, PATHS, jsonLdPage, siblings, [], jsonLdPage (+45 more)
+Cohesion: 0.07
+Nodes (57): ref_astro_content, trail, common, string, photo, tiles, uprights, wides (+49 more)
 
-### Community 1 - "site_data.py"
-Cohesion: 0.05
-Nodes (36): Audit: About, Contact, Forms, Legal, 404 (14 pages), Critical, High, Low, Medium, Audit: Proof and Resources (15 pages), High, Low (+28 more)
+### Community 1 - "cta"
+Cohesion: 0.18
+Nodes (11): Audit: About, Contact, Forms, Legal, 404 (14 pages), Critical, High, Low, Medium, High, Done on 2026-11-03, 1. Findings that shape the plan (+3 more)
 
 ### Community 2 - "media.ts"
-Cohesion: 0.04
-Nodes (46): src_assets_equipment_e00_deck_spread, src_assets_equipment_e00_system_overview, src_assets_equipment_e02_deployment_frame, src_assets_equipment_e02_ds01_guarded, src_assets_equipment_e02_ds01_panel, src_assets_equipment_e02_ds38_hpu_b, src_assets_equipment_e02_ds38_winch, src_assets_equipment_e02_hpu (+38 more)
+Cohesion: 0.02
+Nodes (113): src_assets_about_a01_a, src_assets_about_a01_b, src_assets_about_a01_c, src_assets_about_a01_d, src_assets_designs_10_te_cable_tensioner_a, src_assets_designs_10_te_cable_tensioner_b, src_assets_designs_ds01_a, src_assets_designs_ds01_b (+105 more)
 
 ### Community 3 - "Contract manufacturing audit (C-00 to C-09), review only"
 Cohesion: 0.22
@@ -160,23 +236,23 @@ Nodes (27): collections, datetime, Audit: equipment hubs — `/equipment/` (E-00
 
 ### Community 5 - "RTG Website — project guide for Claude Code"
 Cohesion: 0.07
-Nodes (28): 1. What this is, 2. The workflow — follow this for every feature and every page, 3. Stack and conventions, 4. The 17 templates, 5. Known gaps — do not paper over these, 6. What must never be published, 7. Design system, 8. Tone of voice (+20 more)
+Nodes (25): 2. The workflow — follow this for every feature and every page, 3. Stack and conventions, 4. The 14 templates, 5. Known gaps — do not paper over these, 6. What must never be published, 7. Design system, 8. Tone of voice, 9.1 How the site actually takes real content (+17 more)
 
 ### Community 6 - "package.json"
-Cohesion: 0.06
-Nodes (34): dependencies, astro, @astrojs/mdx, @astrojs/sitemap, @fontsource/jetbrains-mono, @fontsource-variable/archivo, @fontsource-variable/inter, description (+26 more)
+Cohesion: 0.15
+Nodes (12): description, name, private, type, version, astro, @astrojs/check, @fontsource/jetbrains-mono (+4 more)
 
-### Community 7 - "home.ts"
-Cohesion: 0.14
-Nodes (12): ref_astro_assets, src_assets_home_home_fleet_vessel, CONDITIONS, EQUIPMENT, HERO, HERO_PROOF, MANUFACTURING, SECTORS (+4 more)
+### Community 7 - "About.astro"
+Cohesion: 0.07
+Nodes (33): ref_astro_assets, src_assets_equipment_e00_deck_spread, rows, photo, photo, PATHS, clients, slug() (+25 more)
 
 ### Community 8 - "RTG design language"
 Cohesion: 0.10
 Nodes (20): 2.1 Full-bleed hero → rework `PageHero`, 2.2 Numbered sequence with per-step media → the signature device, 2.3 Old-way / RTG-way comparison → `VersusTable`, 2.4 Big bare figures → a `bare` variant of `.stats`, 2.5 End-of-page sibling cards → already built, 2.6 Media-to-text ratio → `FeatureRow`, the one genuinely missing block, Colour, Images (+12 more)
 
 ### Community 9 - "Template inventory"
-Cohesion: 0.11
-Nodes (18): About — 4 pages, Article — 1 page, Careers — 1 page, Case — 4 pages, Contact — 2 pages, Form — 8 pages, Guide — 1 page, Home — 1 page (+10 more)
+Cohesion: 0.12
+Nodes (15): About — 1 page, Article — 1 page, Case — 4 pages, Contact — 1 page, Form — 6 pages, Guide — 1 page, Home — 1 page, Hub — 4 pages (+7 more)
 
 ### Community 10 - "build-page-map.mjs"
 Cohesion: 0.14
@@ -202,49 +278,117 @@ Nodes (9): descs, dist, fails, ids, root, slugs, src, titles (+1 more)
 Cohesion: 0.13
 Nodes (15): Baseline (passes), Critical, Design-system audit: shared tokens, CSS, header/footer, blocks, type, Gaps present (intentional, not bugs), High, Low, Medium, Scores (impeccable audit) (+7 more)
 
+### Community 16 - "check-proof.mjs"
+Cohesion: 0.13
+Nodes (13): ref_node_child_process, about, c00, certificates, files, footer, groups, home (+5 more)
+
+### Community 18 - "scripts"
+Cohesion: 0.17
+Nodes (12): scripts, audit, audit:protection, audit:seo, build, check, dev, equipment (+4 more)
+
 ### Community 19 - "audit-protection.mjs"
-Cohesion: 0.22
-Nodes (8): ref_node_url, BANNED, ds, EXIF, exts, hits, root, roots
+Cohesion: 0.25
+Nodes (7): BANNED, ds, EXIF, exts, hits, root, roots
 
 ### Community 20 - "build-equipment.mjs"
-Cohesion: 0.11
-Nodes (13): ref_node_assert_strict, APPS, COL, items, num(), OUT, root, rows (+5 more)
+Cohesion: 0.12
+Nodes (12): APPS, COL, items, num(), OUT, root, rows, seen (+4 more)
 
-### Community 21 - "ref_node_fs"
-Cohesion: 0.18
-Nodes (10): ref_node_fs, ref_node_path, ref_sharp, outDir, root, SKIP, EXIF, root (+2 more)
+### Community 21 - "ref_node_path"
+Cohesion: 0.20
+Nodes (9): ref_node_path, ref_node_url, ref_sharp, outDir, root, SKIP, EXIF, root (+1 more)
 
 ### Community 22 - "c-00.mdx"
-Cohesion: 0.40
-Nodes (4): Approvals, EU manufacture, Getting started, IP protection
+Cohesion: 0.10
+Nodes (19): Approvals, Build to print: your technical package, delivered complete, Cutting, class welding and marine coating, Documented, certified and ready to install, Engineering review before steel is cut, EU manufacture, Functional, dynamic and static proof testing, Getting started (+11 more)
 
-### Community 26 - "c-04.mdx"
-Cohesion: 0.50
-Nodes (3): Deliverables, Required from you, Testing
+### Community 23 - "Task P: Proof restructure (decisions, 2026-12-05)"
+Cohesion: 0.17
+Nodes (11): About (added after the other chat has built and committed it), For the planner, Manufacturing (C-00), Menu, Not asked, taken as follows unless the user says otherwise, Order of work, Other, Page codes (+3 more)
 
-### Community 28 - "s-02.mdx"
-Cohesion: 0.40
-Nodes (4): <Fig of="cptDepthM" /> working-depth record, Sizing at depth, Track record, What we supply
+### Community 24 - "q-00.mdx"
+Cohesion: 0.22
+Nodes (8): Audited management systems and marine class, FAT bench and metrology, Five mandatory hold and witness points, Functional, dynamic and static proof testing, Independent quality control and organisation, Manufacturing record book, NDT, full-load FAT and an audit-ready record book, Non-destructive testing
 
-### Community 29 - "a-01.mdx"
-Cohesion: 0.50
-Nodes (3): Our values, RTG today, Visit us
-
-### Community 34 - "s-01.mdx"
-Cohesion: 0.50
-Nodes (3): Testing, Track record, What we supply
-
-### Community 38 - "s-03.mdx"
+### Community 25 - "Task A: About restructure (decisions, 2026-12-05)"
 Cohesion: 0.33
-Nodes (5): Cable handling, Lead times, Site investigation, To specify a tensioner, Vessels of opportunity
+Nodes (5): Decided by the user, For the planner, Not asked, taken as follows unless the user says otherwise, Pages, Task A: About restructure (decisions, 2026-12-05)
 
-### Community 39 - "s-05.mdx"
+### Community 26 - "Task P: Proof restructure, implementation plan and texts (2026-12-05)"
+Cohesion: 0.20
+Nodes (9): About, Answers (user, 2026-12-05), How Q-00 is built, Manufacturing (C-00), Pages, Search texts, Taken as follows unless you say otherwise, Task P: Proof restructure, implementation plan and texts (2026-12-05) (+1 more)
+
+### Community 32 - "You send the technical package. We return working equipment."
 Cohesion: 0.40
-Nodes (4): Design choices, Testing, What we supply, Who we work with
+Nodes (4): Control of IPR: your design remains your intellectual property, What we return: complete, tested equipment, What you send us: your technical package, You send the technical package. We return working equipment.
 
-### Community 40 - "s-07.mdx"
+### Community 40 - "Task E: equipment pages restructure (decisions, 2026-11-30)"
+Cohesion: 0.17
+Nodes (11): Build order, Elsewhere, For the planner, Layout, Machine pages, Pages and addresses, Photos, Search (+3 more)
+
+### Community 42 - "dependencies"
+Cohesion: 0.29
+Nodes (7): dependencies, astro, @astrojs/mdx, @astrojs/sitemap, @fontsource/jetbrains-mono, @fontsource-variable/archivo, @fontsource-variable/inter
+
+### Community 44 - "Task C: Manufacturing, implementation plan and texts (2026-12-03)"
+Cohesion: 0.22
+Nodes (8): Accepted unless you say otherwise, Answers (2026-12-05), Layout of C-00, Photo alt text [C], Photo trims, Search texts [C], Task C: Manufacturing, implementation plan and texts (2026-12-03), Workbook changes
+
+### Community 45 - "devDependencies"
 Cohesion: 0.50
-Nodes (3): Class and acceptance, Security of supply, Traceability and documentation
+Nodes (4): devDependencies, @astrojs/check, typescript, xlsx
+
+### Community 46 - "Task A: About, implementation plan and texts (2026-12-05)"
+Cohesion: 0.29
+Nodes (6): Build notes, Layout of `/about/`, Photos, Search texts, Taken as follows unless the user says otherwise, Task A: About, implementation plan and texts (2026-12-05)
+
+### Community 47 - "Q-00 text (deck page 8)"
+Cohesion: 0.29
+Nodes (7): Audited management systems and marine class (`#certifications`), Customised equipment with standardised quality, Five mandatory hold and witness points, Functional, dynamic and static proof testing (`#testing`), Independent quality control and organisation, NDT, full-load FAT and an audit-ready record book, Q-00 text (deck page 8)
+
+### Community 48 - "Page text (deck page 2)"
+Cohesion: 0.33
+Nodes (6): Engineering deck machinery since 1978, From the specification to tested equipment [C: deck says "to a tested equipment"], Heading, Page text (deck page 2), Story, What our clients say
+
+### Community 49 - "Page text"
+Cohesion: 0.33
+Nodes (6): C-06 `/contract-manufacturing/your-ip-protected/`, C-09 `/contract-manufacturing/send-documentation/`, Control of IPR: your design remains your intellectual property, Homepage band, Page text, You send the technical package. We return working equipment.
+
+### Community 56 - "check-finder.mjs"
+Cohesion: 0.16
+Nodes (14): 1. What this is, The three buyer routes (avatars), Findings that shape the plan, designs, generated, preset, RANGE, slugs (+6 more)
+
+### Community 57 - "Page text"
+Cohesion: 0.14
+Nodes (13): E-00 Equipment overview, E-01 Winches, E-02 Launch and recovery systems, E-03 Cranes and lifting, E-04 Cable tensioners, E-05 Hydraulic power units, E-06 Portable and containerised spreads, Machine pages (93, hidden from search engines) (+5 more)
+
+### Community 58 - "Task E: implementation plan (2026-11-30, approved by the user 2026-11-30)"
+Cohesion: 0.13
+Nodes (19): Answered on 2026-11-30, Approval gate (moved: before commit 1), Canva copy (only extraction gaps closed; section labels and "Photo TN6" left out), Commit 2: search ranges and winch types, Commit 3: new range pages (all together), Commit 4: docs, Highlight figures (value / label, from element positions), Risks (+11 more)
+
+### Community 60 - "[design].astro"
+Cohesion: 0.11
+Nodes (19): Routing, cards, OFF_MAP_IDS, OFF_MAP_PAGES, page(), designRequest(), src_lib_equipment_designslug, BY_ID (+11 more)
+
+### Community 61 - "Task S: implementation plan (2026-11-30, approved 2026-11-30)"
+Cohesion: 0.33
+Nodes (5): Check to leave behind, Notes, Open before building, Task S: implementation plan (2026-11-30, approved 2026-11-30), Verify
+
+### Community 64 - "Commissioning, warranty and vessel lifecycle support"
+Cohesion: 0.40
+Nodes (4): Commissioning and sea trials, Commissioning, warranty and vessel lifecycle support, Spare parts for 20+ years, Warranty and rapid response
+
+### Community 76 - "TemplateName"
+Cohesion: 0.50
+Nodes (4): Build order, Build order, each step checked, Build order, TemplateName
+
+### Community 82 - "C-00 `/contract-manufacturing/`"
+Cohesion: 0.15
+Nodes (13): Approvals (today's text), Build to print: your technical package, delivered complete, C-00 `/contract-manufacturing/`, Cutting, class welding and marine coating, Documented, certified and ready to install, Engineering review before steel is cut, EU manufacture (today's text, link added), Figures strip (+5 more)
+
+### Community 83 - "Task Y: remove the Shipyards section (decisions and plan, 2026-12-05)"
+Cohesion: 0.50
+Nodes (3): Decisions, Plan, Task Y: remove the Shipyards section (decisions and plan, 2026-12-05)
 
 ### Community 86 - "z-01.mdx"
 Cohesion: 0.22
@@ -262,17 +406,17 @@ Nodes (8): Changes to these terms, Copyright in drawings and technical publicati
 Cohesion: 0.50
 Nodes (3): Known issues, Telling us about a problem, The standard we target
 
-### Community 90 - "ImageSlot.astro"
-Cohesion: 0.28
-Nodes (4): photo, tiles, mediaFor(), MotionHint
+### Community 90 - "Page text"
+Cohesion: 0.17
+Nodes (11): Page text, Photo descriptions (hidden alt text), S-00 Sectors overview, S-01 Oceanographic research vessel, S-02 Ocean and seabed survey, S-03 Seismic, S-04 Cable lay, S-05 Decommissioning (+3 more)
 
 ### Community 92 - "lib/equipment.ts"
-Cohesion: 0.15
-Nodes (22): extra, tags, designs, figs, EQUIPMENT, EquipmentApp, EquipmentDrive, EquipmentItem (+14 more)
+Cohesion: 0.17
+Nodes (17): figs, request, title, EQUIPMENT, EquipmentApp, EquipmentDrive, EquipmentItem, EquipmentType (+9 more)
 
 ### Community 96 - "Base.astro"
-Cohesion: 0.08
-Nodes (19): ref_fontsource_jetbrains_mono_400_css, ref_fontsource_jetbrains_mono_500_css, ref_fontsource_variable_archivo_files_archivo_latin_wght_normal_woff2_url, ref_fontsource_variable_archivo_wght_css, ref_fontsource_variable_inter_files_inter_latin_wght_normal_woff2_url, ref_fontsource_variable_inter_wght_css, canonical, ogImage (+11 more)
+Cohesion: 0.05
+Nodes (31): ref_fontsource_jetbrains_mono_400_css, ref_fontsource_jetbrains_mono_500_css, ref_fontsource_variable_archivo_files_archivo_latin_wght_normal_woff2_url, ref_fontsource_variable_archivo_wght_css, ref_fontsource_variable_inter_files_inter_latin_wght_normal_woff2_url, ref_fontsource_variable_inter_wght_css, string, year (+23 more)
 
 ### Community 97 - "Appendix B - Canonical Sources (read these before reinventing)"
 Cohesion: 0.09
@@ -292,7 +436,7 @@ Nodes (10): 10. REFERENCE VOCABULARY (Pattern Names the Agent Should Know), Anim
 
 ### Community 101 - "tasteskill: Anti-Slop Frontend Skill"
 Cohesion: 0.20
-Nodes (10): 13. OUT OF SCOPE, 14. FINAL PRE-FLIGHT CHECK, 2.A When to reach for a real design system (use official packages), 2.B When the brief is an aesthetic, not a system, 2. BRIEF → DESIGN SYSTEM MAP, 7. DIAL DEFINITIONS (Technical Reference), DESIGN_VARIANCE (Level 1-10), MOTION_INTENSITY (Level 1-10) (+2 more)
+Nodes (10): 13. OUT OF SCOPE, 14. FINAL PRE-FLIGHT CHECK, 1.A Dial Inference (design read → dial values), 1.B Use-Case Presets, 1.C How the Dials Drive Output, 1. THE THREE DIALS (Core Configuration), 2.A When to reach for a real design system (use official packages), 2.B When the brief is an aesthetic, not a system (+2 more)
 
 ### Community 102 - "Homepage (H-01, `/`) audit, 2026-10-29"
 Cohesion: 0.22
@@ -334,9 +478,9 @@ Nodes (5): 5.A Sticky-Stack - Canonical Skeleton, 5.B Horizontal-Pan - Canonical
 Cohesion: 0.40
 Nodes (5): 8.A Token Strategy (pick one, stick to it), 8.B Do Not Prescribe Specific Colors Here, 8.C Default Mode, 8.D Test in Both Modes Before Finishing, 8. DARK MODE PROTOCOL
 
-### Community 112 - "Design System: Romica Tie Group"
-Cohesion: 0.08
-Nodes (24): Buttons, Cards / Containers, Colors, Components, Design System: Romica Tie Group, Do:, Do's and Don'ts, Don't: (+16 more)
+### Community 112 - "Components"
+Cohesion: 0.07
+Nodes (27): Band Photo (homepage), Buttons, Cards / Containers, Case-study Grid (homepage), Colors, Components, Design System: Romica Tie Group, Do: (+19 more)
 
 ### Community 113 - "2026-10-13T10-00-11Z__src-pages-index-astro.md"
 Cohesion: 0.29
@@ -366,13 +510,9 @@ Nodes (6): Audit brief (shared by every review agent), Check, Context: what chan
 Cohesion: 0.29
 Nodes (6): A. Needs RTG / owner decision (content, rights, figures), B. Broken or below standard: fixable in code now, Critical, High, Medium, RTG site audit: combined findings (2026-10-29)
 
-### Community 128 - "ProofBar.astro"
-Cohesion: 0.43
-Nodes (6): statDigits(), statDigits(), isNumericStat(), statDigits(), statLead(), statSuffix()
-
 ### Community 129 - "site.js"
-Cohesion: 0.15
-Nodes (7): year, CONSENT, FOOTER_NAV, LEGAL_NAV, NAV, PROOF, PROOF_DISPLAY
+Cohesion: 0.11
+Nodes (17): pagesDir, pagesTs, unfinished, ref_astro_config, @astrojs/mdx, @astrojs/sitemap, about, media (+9 more)
 
 ### Community 131 - "Audit: equipment / winches (E-02 to E-06, Product template)"
 Cohesion: 0.29
@@ -386,45 +526,85 @@ Nodes (5): c_users_lucas_appdata_local_npm_cache_npx_e41f203b7505f1fb_node_modul
 Cohesion: 0.40
 Nodes (5): 0.A Read these signals first, 0.B Output a one-line "Design Read" before generating, 0. BRIEF INFERENCE (Read the Room Before Anything Else), 0.C If the brief is ambiguous, ask one question, do not guess, 0.D Anti-Default Discipline
 
-### Community 134 - "page.ts"
-Cohesion: 0.31
-Nodes (6): OFF_MAP_IDS, OFF_MAP_PAGES, BY_ID, ResolvedPage, resolvePage(), { p }
+### Community 134 - "pages-extra.ts"
+Cohesion: 0.46
+Nodes (7): Commit 1: design data, machine pages, finder links, designSlug(), designPage(), designHref(), designNumber(), designPageId(), formatLoad()
 
-### Community 135 - "astro.config.mjs"
+### Community 138 - "Handoff: site restructure from the new Canva deck, state at 2026-11-30"
+Cohesion: 0.17
+Nodes (11): Handoff: site restructure from the new Canva deck, state at 2026-11-30, How the user wants to work, Reading Canva and the photos, Repo and tooling, Section A: built 2026-12-05, Section C: built 2026-12-05, Section E: built 2026-11-30, Section L: built 2026-12-03 (+3 more)
+
+### Community 139 - "Task S: sector pages restructure (decisions, 2026-11-30)"
 Cohesion: 0.25
-Nodes (7): pagesDir, pagesTs, unfinished, ref_astro_config, @astrojs/mdx, @astrojs/sitemap, SITE
+Nodes (7): Elsewhere, Layout, Pages and addresses, Photos, Search, Task S: sector pages restructure (decisions, 2026-11-30), Text
 
-### Community 136 - "seo.ts"
-Cohesion: 0.57
-Nodes (6): ancestorsOf(), absolute(), breadcrumbNode(), buildJsonLd(), ogImageFor(), organizationNode()
-
-### Community 137 - "forms.ts"
-Cohesion: 0.48
-Nodes (5): errLine(), initForms(), message(), PREFILL, showError()
-
-### Community 138 - "1. THE THREE DIALS (Core Configuration)"
+### Community 140 - "7. DIAL DEFINITIONS (Technical Reference)"
 Cohesion: 0.50
-Nodes (4): 1.A Dial Inference (design read → dial values), 1.B Use-Case Presets, 1.C How the Dials Drive Output, 1. THE THREE DIALS (Core Configuration)
+Nodes (4): 7. DIAL DEFINITIONS (Technical Reference), DESIGN_VARIANCE (Level 1-10), MOTION_INTENSITY (Level 1-10), VISUAL_DENSITY (Level 1-10)
+
+### Community 141 - "Sectors follow the new Canva deck"
+Cohesion: 0.50
+Nodes (3): Consequences, Considered Options, Sectors follow the new Canva deck
+
+### Community 160 - "Task C: Manufacturing pages restructure (decisions, 2026-12-03)"
+Cohesion: 0.18
+Nodes (10): C-00, the main page, C-06, Design and IP protection, C-09, Send us your documentation, For the planner, Homepage, Makes of workshop equipment (exception to `CLAUDE.md` §6), Order, wording and drafts, Pages and addresses (+2 more)
+
+### Community 191 - "Task L: Lifecycle pages restructure, implementation plan (2026-12-03)"
+Cohesion: 0.22
+Nodes (9): 2. Mechanisms (opt-in, so other sections do not change), 4. Photos, 5. Retouches, 6. Draft texts for approval, 7. Build steps, 8. Verification, 9. Decided by the user on 2026-12-03, Task L: Lifecycle pages restructure, implementation plan (2026-12-03) (+1 more)
+
+### Community 192 - "site_data.py"
+Cohesion: 0.22
+Nodes (3): hero(), img(), Page definitions and content for the RTG site. CONTENT RULES ENFORCED HERE (see…
+
+### Community 193 - "Handoff: audit fixes and homepage redesign, state at 2026-11-04"
+Cohesion: 0.22
+Nodes (8): Do not touch without RTG / the owner (A items), Done on 2026-11-04: 3D removed, homepage redesigned, Handoff: audit fixes and homepage redesign, state at 2026-11-04, How the fixes were checked, Open points for the user, Start here in the next chat: DESIGN.md findings, Still to do in code (B items, medium), Where things are
+
+### Community 194 - "Audit: sectors-a (S-00 /sectors/, S-01 /sectors/ocean-survey-hydrography/, S-02 /sectors/marine-geotechnical/)"
+Cohesion: 0.25
+Nodes (7): Audit: sectors-a (S-00 /sectors/, S-01 /sectors/ocean-survey-hydrography/, S-02 /sectors/marine-geotechnical/), Critical, High, Integrity summary, Low, Medium, Pages carrying gap markers or drafts
+
+### Community 195 - "Task L: Lifecycle pages restructure (decisions, 2026-11-30)"
+Cohesion: 0.25
+Nodes (7): Elsewhere, Layout, Pages and addresses, Photos, Search engines, Task L: Lifecycle pages restructure (decisions, 2026-11-30), Text
+
+### Community 196 - "3. Pages (deck wording; only clear typos fixed)"
+Cohesion: 0.29
+Nodes (7): 3. Pages (deck wording; only clear typos fixed), L-00 `/lifecycle/`, L-01 `/lifecycle/refurbishment-upgrade/`, L-02 `/lifecycle/refurbish-upgrade-or-replace/`, L-03 `/lifecycle/recertification-class-renewal/`, L-04 `/lifecycle/spares-support/`, L-05 `/lifecycle/condition-assessment/`
+
+### Community 198 - "Audit: Proof and Resources (15 pages)"
+Cohesion: 0.33
+Nodes (5): Audit: Proof and Resources (15 pages), Low, Medium, Pages with intentional Gap / TO SUPPLY / draft markers (not counted as bugs), Summary
+
+### Community 199 - "Audit: sectors-c (S-06, S-07 in depth, plus S-01 to S-07 consistency)"
+Cohesion: 0.33
+Nodes (5): Audit: sectors-c (S-06, S-07 in depth, plus S-01 to S-07 consistency), Critical, High, Low, Medium
+
+### Community 200 - "ref_node_fs"
+Cohesion: 0.19
+Nodes (11): ref_node_assert_strict, ref_node_fs, mdx, media, read(), boxes, [c00, c06, c09], media (+3 more)
 
 ## Knowledge Gaps
-- **495 isolated node(s):** `pagesDir`, `pagesTs`, `unfinished`, `{ chromium }`, `assert` (+490 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 697 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **74 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **687 isolated node(s):** `pagesDir`, `pagesTs`, `unfinished`, `{ chromium }`, `assert` (+682 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 998 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **97 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `cardFrom()` connect `blocks.ts` to `site_data.py`, `lib/equipment.ts`?**
-  _High betweenness centrality (0.073) - this node is a cross-community bridge._
-- **Why does `Critical` connect `site_data.py` to `blocks.ts`?**
-  _High betweenness centrality (0.073) - this node is a cross-community bridge._
+- **Why does `TemplateName` connect `TemplateName` to `blocks.ts`?**
+  _High betweenness centrality (0.053) - this node is a cross-community bridge._
+- **Why does `Steps (2 to 4 must land together or the build breaks)` connect `Task E: implementation plan (2026-11-30, approved by the user 2026-11-30)` to `cta`, `build.py`, `Task S: implementation plan (2026-11-30, approved 2026-11-30)`?**
+  _High betweenness centrality (0.045) - this node is a cross-community bridge._
+- **Why does `render()` connect `build.py` to `Task E: implementation plan (2026-11-30, approved by the user 2026-11-30)`?**
+  _High betweenness centrality (0.028) - this node is a cross-community bridge._
 - **What connects `pagesDir`, `pagesTs`, `unfinished` to the rest of the system?**
-  _495 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _687 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `blocks.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.08905380333951762 - nodes in this community are weakly interconnected._
-- **Should `site_data.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.04609929078014184 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06680512287988924 - nodes in this community are weakly interconnected._
 - **Should `media.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.041666666666666664 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.017391304347826087 - nodes in this community are weakly interconnected._
 - **Should `build.py` be split into smaller, more focused modules?**
   _Cohesion score 0.08505747126436781 - nodes in this community are weakly interconnected._

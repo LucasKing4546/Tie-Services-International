@@ -379,8 +379,8 @@ concept file (`romica-website-concept.html`), without its hi-vis yellow.
 | `--navy` | `#031d5b` | Logo navy: header type, the footer ground, the seabed edge. |
 | `--red` | `#AB3241` | Fills and marks only: primary buttons, rules, bullets. Never type under water. |
 | `--sky` | `#DCE7EA` | Mist above the waterline: homepage hero and inner-page sky band. Type on it is `#0D2B3B` (`.above`). |
-| `--sea-0` / `--sea-1` / `--sea-2` | `#1F5467` / `#0D2B3B` / `#061520` | Teal surface, deep mid-water, abyss. `--sea-0` is the lightest ground white type sits on (about 8.6:1). |
-| `--ink`, `--ink-2` | white, `#BFD2D8` | Text. Always use these, never `--navy` or `--muted`, for type. |
+| `--sea-0` / `--sea-1` / `--sea-2` | `#286579` / `#14465A` / `#0A2A3B` | Teal surface, deep mid-water, abyss. `--sea-0` is the lightest ground white type sits on (white about 6.5:1). |
+| `--ink`, `--ink-2` | white, `#D2E1E5` | Text. Always use these, never `--navy` or `--muted`, for type. |
 | `--rule`, `--panel`, `--panel-2` | white alphas / dark alpha | Hairlines and faint panels. |
 | `--accent` | white under water, red above | Accented type. |
 

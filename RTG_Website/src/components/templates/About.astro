@@ -26,7 +26,14 @@ interface Props {
 
 const { page } = Astro.props;
 
-const clients = CLIENTS.groups.flatMap(({ sector, names }) => names.split(', ').map((name) => ({ name, sector })));
+// A file in src/assets/about/clients/ named after the client (ocean-infinity.svg) replaces its placeholder.
+const logos = import.meta.glob<ImageMetadata>('/src/assets/about/clients/*.{svg,png,webp}', { eager: true, import: 'default' });
+const slug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const clients = CLIENTS.groups.flatMap(({ sector, names }) =>
+  names.split(', ').map((name) => ({
+    name, sector,
+    logo: Object.entries(logos).find(([path]) => path.split('/').pop()!.replace(/\.\w+$/, '') === slug(name))?.[1],
+  })));
 ---
 
 <Base pageId={page.id}>
@@ -40,23 +47,21 @@ const clients = CLIENTS.groups.flatMap(({ sector, names }) => names.split(', ').
             <li>
               <span class="tl-year">{p.year}</span>
               <p class="tl-text"><b>{p.title}.</b> {p.text}</p>
-              {p.photos.length > 0 && (
-                <div class="a-photos">
-                  {p.photos.map(({ ref, alt }) => {
-                    const photo = mediaFor(ref);
-                    if (!photo) throw new Error(`About: ${ref} is not in media.ts`);
-                    return (
-                      <figure class="band-photo">
-                        <Image src={photo} alt={alt} widths={[320, 640, 1200].filter((w) => w < photo.width).concat(photo.width)}
-                          sizes="(max-width:900px) 100vw, 460px" loading="lazy" />
-                      </figure>
-                    );
-                  })}
-                </div>
-              )}
             </li>
           ))}
         </ol>
+        <div class="a-photos">
+          {STORY.photos.map(({ ref, alt }) => {
+            const photo = mediaFor(ref);
+            if (!photo) throw new Error(`About: ${ref} is not in media.ts`);
+            return (
+              <figure class="band-photo">
+                <Image src={photo} alt={alt} widths={[320, 640, 1200].filter((w) => w < photo.width).concat(photo.width)}
+                  sizes="(max-width:900px) 100vw, 640px" loading="lazy" />
+              </figure>
+            );
+          })}
+        </div>
         <div class="a-after">
           <p class="a-delivered fu"><b>{STORY.delivered.figure}</b> {STORY.delivered.label}</p>
           <div class="stmt-side">
@@ -115,7 +120,14 @@ const clients = CLIENTS.groups.flatMap(({ sector, names }) => names.split(', ').
       <div class="wrap">
         <h2 class="d2"><span class="rl"><span>{CLIENTS.heading}</span></span></h2>
         <Carousel label={CLIENTS.heading}>
-          {clients.map((c) => <div class="a-client"><b>{c.name}</b><span>{c.sector}</span></div>)}
+          {clients.map((c) => (
+            <div class="a-client">
+              <div class:list={['a-logo', c.logo && 'has-logo']}>
+                {c.logo ? <Image src={c.logo} alt={c.name} height={96} loading="lazy" /> : <b>{c.name}</b>}
+              </div>
+              <span>{c.sector}</span>
+            </div>
+          ))}
         </Carousel>
       </div>
     </section>

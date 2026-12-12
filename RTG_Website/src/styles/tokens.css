@@ -19,18 +19,18 @@
   /* The water: an ambient, desaturated teal-grey ramp (the concept file),
      not the brand navy. North Sea mist above the waterline, teal at the
      surface, down to near-black at the seabed. --sea-0 is the lightest
-     ground white type ever sits on (about 8.6:1), so contrast holds at
+     ground white type ever sits on (about 6.5:1; --ink-2 4.8:1), so contrast holds at
      every depth. */
   --sky:#DCE7EA;
-  --sea-0:#1F5467;
-  --sea-1:#0D2B3B;
-  --sea-2:#061520;
+  --sea-0:#286579;
+  --sea-1:#14465A;
+  --sea-2:#0A2A3B;
 
   /* Semantic colours. The defaults are the SUBMERGED values, because almost
      everything is under water. .above (below) restores the light ones for the
      few things at the surface: the homepage hero and the header bar. */
   --ink:#fff;
-  --ink-2:#BFD2D8;
+  --ink-2:#D2E1E5;
   --rule:rgba(220,231,234,.18);
   --panel:rgba(255,255,255,.055);
   --panel-2:rgba(6,21,32,.35);
@@ -160,6 +160,9 @@ html.js .stag.in > *{opacity:1;transform:none}
 .stag.in > *:nth-child(4){transition-delay:.25s}
 .stag.in > *:nth-child(5){transition-delay:.32s}
 .stag.in > *:nth-child(6){transition-delay:.39s}
+.stag.in > *:nth-child(7){transition-delay:.46s}
+.stag.in > *:nth-child(8){transition-delay:.53s}
+.stag.in > *:nth-child(n+9){transition-delay:.6s}
 
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}

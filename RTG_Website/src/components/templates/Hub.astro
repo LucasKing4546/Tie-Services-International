@@ -21,7 +21,7 @@
 import { render } from 'astro:content';
 import { childrenOf, type PageMeta } from '@data/pages';
 import type { PageEntry } from '@lib/blocks';
-import { cardFrom, hasBody, isIntro } from '@lib/content';
+import { cardFrom, hasBody, isIntro, spread } from '@lib/content';
 import { absolute } from '@lib/seo';
 import Base from '@layouts/Base.astro';
 import PageHero from '@components/blocks/PageHero.astro';
@@ -36,6 +36,7 @@ import PhotoRows from '@components/blocks/PhotoRows.astro';
 import Skeleton from '@components/blocks/Skeleton.astro';
 import PageEnding from '@components/blocks/PageEnding.astro';
 import { mdxComponents } from '@lib/mdx';
+import '../../styles/lifecycle.css';
 
 interface Props {
   page: PageMeta;
@@ -121,9 +122,13 @@ const jsonLdPage =
   {!sideList && <MediaBand items={data.media.slice(1)} captions={false} tone="default" />}
 
   {sideList && (
-    <FeatureRow heading={data.listHeading} gallery={data.media}>
-      <PhotoRows items={sideRows} label={`Pages under ${page.h1}`} />
-    </FeatureRow>
+    <div class="lc-rows">
+      {spread(sideRows, data.media.length).map((rows, i) => (
+        <FeatureRow heading={i === 0 ? data.listHeading : undefined} media={data.media[i]} reverse={i % 2 === 1}>
+          <PhotoRows items={rows} label={`Pages under ${page.h1}`} />
+        </FeatureRow>
+      ))}
+    </div>
   )}
 
   {!sideList && gridItems.length > 0 && (

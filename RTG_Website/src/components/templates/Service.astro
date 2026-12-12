@@ -16,7 +16,7 @@
 import { render } from 'astro:content';
 import type { PageMeta } from '@data/pages';
 import type { PageEntry, CardItem } from '@lib/blocks';
-import { cardFrom, hasBody } from '@lib/content';
+import { cardFrom, hasBody, numbered, spread } from '@lib/content';
 import Base from '@layouts/Base.astro';
 import PageHero from '@components/blocks/PageHero.astro';
 import Section from '@components/blocks/Section.astro';
@@ -30,6 +30,7 @@ import Card from '@components/blocks/Card.astro';
 import Skeleton from '@components/blocks/Skeleton.astro';
 import PageEnding from '@components/blocks/PageEnding.astro';
 import { mdxComponents } from '@lib/mdx';
+import '../../styles/lifecycle.css';
 
 interface Props {
   page: PageMeta;
@@ -54,9 +55,13 @@ const related: CardItem[] = data.related.map((id) => cardFrom({ pageId: id }));
   />
 
   {data.steps.length > 0 && (data.media.length > 0 ? (
-    <FeatureRow gallery={data.media}>
-      <StepList steps={data.steps} />
-    </FeatureRow>
+    <div class="lc-rows">
+      {spread(numbered(data.steps), data.media.length).map((steps, i) => (
+        <FeatureRow media={data.media[i]} reverse={i % 2 === 1}>
+          <StepList steps={steps} />
+        </FeatureRow>
+      ))}
+    </div>
   ) : (
     <Section>
       <StepList steps={data.steps} />
@@ -74,7 +79,7 @@ const related: CardItem[] = data.related.map((id) => cardFrom({ pageId: id }));
   )}
 
   {hasBody(entry) && (
-    <Section tone="off">
+    <Section tone="off" class="lc-body">
       <Prose>
         <Content components={mdxComponents} />
       </Prose>

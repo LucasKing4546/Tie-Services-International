@@ -8,24 +8,23 @@ import { PROOF, SITE } from './site.js';
 const machines = PROOF.machines.toLocaleString('en-GB');
 
 export const STORY = {
-  /** The timeline, left to right. Each photo sits under the period it shows;
-   *  there is none from 1978. */
+  /** The timeline, left to right. There is no photo from 1978, so the photos
+   *  are one band under all three periods (below), not one per column. */
   points: [
     { year: `${PROOF.since}`, title: 'Where it began',
-      text: 'Qualified electrical engineer Robert Turner began his career in the deck machinery industry.',
-      photos: [] },
+      text: 'Qualified electrical engineer Robert Turner began his career in the deck machinery industry.', },
     { year: SITE.founded, title: 'The next generation',
       text: 'Under Robert’s son, Mike Turner, the family business continued as Romica Tie Group, bringing together British design and Romanian manufacturing.',
-      photos: [
-        { ref: 'IMG-A01-A', alt: 'The factory building in Satu Mare, seen from outside.' },
-      ] },
+ },
     { year: 'Today', title: 'Supporting customers worldwide',
-      text: `Our team of around ${PROOF.staff} engineers, welders, fabricators and technicians designs, builds, tests and supports RTG equipment for customers around the world.`,
-      photos: [
-        { ref: 'IMG-A01-B', alt: 'A blue winch package on its frame in the workshop.' },
-        { ref: 'IMG-A01-C', alt: 'A yellow framed machine in the workshop.' },
-        { ref: 'IMG-A01-D', alt: 'Machine tools at work in the factory.' },
-      ] },
+      text: `Our team of around ${PROOF.staff} engineers, welders, fabricators and technicians designs, builds, tests and supports RTG equipment for customers around the world.`, },
+  ],
+  /** First is the wide shot, the rest the workshop. */
+  photos: [
+    { ref: 'IMG-A01-A', alt: 'The factory building in Satu Mare, seen from outside.' },
+    { ref: 'IMG-A01-B', alt: 'A blue winch package on its frame in the workshop.' },
+    { ref: 'IMG-A01-C', alt: 'A yellow framed machine in the workshop.' },
+    { ref: 'IMG-A01-D', alt: 'Machine tools at work in the factory.' },
   ],
   delivered: { figure: machines, label: 'machines delivered' },
   trustedHeading: 'Trusted by industry leaders',

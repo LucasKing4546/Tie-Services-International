@@ -21,7 +21,8 @@ const q00 = read('content/pages/q-00.mdx');
 
 assert.equal([...c00.matchAll(/^ {4}- label: /gm)].length, 1, 'C-00: one heading button');
 // J and K went with the verification block to Total Quality Management (Q-00).
-for (const letter of 'ABCDEFGHIJKLM') {
+// F and G gave way to N.
+for (const letter of 'ABCDEHIJKLMN') {
   const [id, page] = 'JK'.includes(letter) ? ['Q-00', q00] : ['C-00', c00];
   const ref = `IMG-C00-${letter}`;
   assert.equal(page.split(ref).length - 1, 1, `${id}: ${ref} must appear once`);

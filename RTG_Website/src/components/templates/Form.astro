@@ -19,8 +19,10 @@ import PageHero from '@components/blocks/PageHero.astro';
 import Section from '@components/blocks/Section.astro';
 import Prose from '@components/blocks/Prose.astro';
 import EnquiryForm from '@components/blocks/EnquiryForm.astro';
+import ImageSlot from '@components/blocks/ImageSlot.astro';
 import PageEnding from '@components/blocks/PageEnding.astro';
 import { mdxComponents } from '@lib/mdx';
+import '../../styles/lifecycle.css';
 
 interface Props {
   page: PageMeta;
@@ -56,6 +58,9 @@ const { Content } = await render(entry);
             </ol>
             <p>Your details are used only as set out in the <a href="/privacy/">privacy notice</a>.</p>
           </aside>
+        )}
+        {data.media[0] && (
+          <div class="lc-fill"><ImageSlot class="fu" ref={data.media[0].ref} brief={data.media[0].brief} ratio={data.media[0].ratio} /></div>
         )}
       </div>
       {data.form && (

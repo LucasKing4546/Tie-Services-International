@@ -82,8 +82,9 @@ sections for S; do not assume the same elsewhere.
 - Waiting on RTG: the vendor qualification pack PDF (C-00 stays noindexed until
   it is in), the eight test photos (then set `captions` on Q-00's photo band to
   true) and client logos.
-- The About timeline's photo placement (factory under 2003, the three workshop
-  shots under Today) was Claude's choice.
+- The About timeline's photo placement was Claude's choice: one band under all
+  three periods (factory left, workshop trio right), since 1978 has no photo
+  and photos per column looked lopsided (2026-12-12).
 
 ## Reading Canva and the photos
 - `read-design` with `page_indices` gives a page's text. The text is flattened:

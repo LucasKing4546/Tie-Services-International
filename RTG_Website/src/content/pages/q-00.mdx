@@ -1,5 +1,6 @@
 ---
 pageId: Q-00
+lede: Customised equipment with standardised quality.
 draft: false
 proofBar: false
 hero:
@@ -11,9 +12,7 @@ hero:
 import { PROOF } from '@data/site.js';
 
 <Section>
-<Prose>
-
-## Customised equipment with standardised quality
+<Prose class="wide">
 
 "Build to print" sounds simple. In practice it takes a full multi-disciplinary team: fabrication, machining, painting, mechanical assembly, electrical and hydraulic installation, and load testing, all working to your drawings under one roof.
 
@@ -21,7 +20,7 @@ import { PROOF } from '@data/site.js';
 </Section>
 
 <Section id="certifications">
-<Prose>
+<Prose class="split">
 
 ## Audited management systems and marine class
 
@@ -44,7 +43,9 @@ Every build-to-print contract runs inside one audited quality system. This page 
 </Prose>
 </Section>
 
-<Section>
+<FeatureRow gallery={[
+  { ref: 'IMG-C00-L', brief: 'Inspector measuring a rolled steel ring with a calliper while a colleague records the result on a clipboard.' },
+]}>
 <Prose>
 
 ## Independent quality control and organisation
@@ -57,6 +58,14 @@ Managing Director / Executive Board, Romica Tie Group: direct reporting structur
 - **Build, production and CNC:** Tie Services heavy fabrication shop; floor-type CNC boring and large turning; ISO 9606-1 certified marine welders; in-house blasting and C5 marine coating.
 - **Customer, UK sales, support and consultancy:** Romica Engineering Limited (UK); customer support; sales and consultancy; office: 19 Albion Street, Hull.
 
+</Prose>
+</FeatureRow>
+
+<FeatureRow reverse gallery={[
+  { ref: 'IMG-C00-M', brief: 'Three fitters checking machined steel parts on a pallet beside a yellow bearing housing, a vertical lathe behind.' },
+]}>
+<Prose>
+
 ## Five mandatory hold and witness points
 
 - **Gate 1, Engineering and ITP:** spec and contract review; class drawing approval; ITP sign-off with class.
@@ -66,10 +75,10 @@ Managing Director / Executive Board, Romica Tie Group: direct reporting structur
 - **Gate 5, Coating and MRB:** DFT and adhesion check; marine sea-fastening; final MRB and CoC release.
 
 </Prose>
-</Section>
+</FeatureRow>
 
 <Section id="testing">
-<Prose>
+<Prose class="split">
 
 ## Functional, dynamic and static proof testing
 
@@ -105,7 +114,7 @@ The seventh discipline. Every unit is run and loaded on our test stands before i
   { ref: 'IMG-Q00-H', brief: `Class witness: surveyor witnessing and signing off the FAT.` },
 ]} />
 
-<FeatureRow reverse gallery={[
+<FeatureRow gallery={[
   { ref: 'IMG-C00-J', brief: 'White spoked drum winch with wire rope shackled to an anchor point on a workshop test bed.' },
   { ref: 'IMG-C00-K', brief: 'White A-frame lifting stacked test weights over a red steel test bed outside the factory.' },
 ]}>

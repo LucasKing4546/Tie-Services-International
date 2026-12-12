@@ -179,6 +179,20 @@ const robots = offMap || unfinished ? 'noindex, follow' : 'index, follow, max-im
           e.preventDefault();
           w.OneTrust.ToggleInfoDisplay();
         });
+        // OneTrust only fades out the dimmed backdrop when its own cookie
+        // could be written, and that cookie is bound to romicatiegroup.com,
+        // so on a test address the panel closes but the backdrop stays and
+        // blocks the page. Once the panel has gone, remove it ourselves.
+        // OneTrust clears this inline style when the panel is next opened.
+        d.addEventListener('click', function (e) {
+          if (!e.target.closest || !e.target.closest('#onetrust-pc-sdk button')) return;
+          setTimeout(function () {
+            var pc = d.getElementById('onetrust-pc-sdk');
+            var dim = d.querySelector('.onetrust-pc-dark-filter');
+            var s = pc && getComputedStyle(pc);
+            if (dim && s && (s.display === 'none' || s.visibility === 'hidden')) dim.style.display = 'none';
+          }, 600);
+        });
       })(document, window);
     </script>
     <script is:inline src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-domain-script={CONSENT.oneTrust}></script>

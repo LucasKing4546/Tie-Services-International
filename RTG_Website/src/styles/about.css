@@ -7,11 +7,10 @@
 .about-main > .voices-sec{background:#081B28}
 .about-main .band-photo{position:relative;margin:0;overflow:hidden;border-radius:20px;background:var(--sea-1)}
 .about-main .band-photo img{width:100%;height:100%;object-fit:cover}
-.about-main .stmt-side{border-top:1px solid var(--rule);padding-top:22px}
 .about-main > .a-story{background:var(--sea-0)}
-.about-main > .a-exp{background:#164253}
+.about-main > .a-exp{background:#1F576B}
 .about-main > .a-process{background:var(--sea-1)}
-.about-main > .a-clients{background:#0A2231}
+.about-main > .a-clients{background:#103B4D}
 .about-main > .a-supply{background:var(--sea-2)}
 .about-main > .a-clients{scroll-margin-top:72px}
 .about-main h3{margin:0 0 14px;font-size:clamp(19px,1.6vw,23px);letter-spacing:-.02em;line-height:1.2}
@@ -26,18 +25,26 @@
 .about-main .a-time .tl-text{margin:8px 0 0}
 .about-main .tl-text b{color:var(--ink)}
 
-.a-after{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);align-items:start}
-.a-delivered{margin:0;padding-right:24px;color:var(--ink-2)}
+/* under the timeline, on the same three columns: the figure, the heading, the text */
+.a-after{display:grid;grid-template-columns:minmax(0,.8fr) repeat(2,minmax(0,1.1fr));align-items:start;
+  padding-top:26px;border-top:1.5px solid var(--rule)}
+.a-after > *{padding-right:clamp(20px,2.4vw,36px)}
+.a-after > :last-child{padding-right:0}
+.a-delivered{margin:0;color:var(--ink-2)}
 .a-delivered b{display:block;font-family:var(--f-d);font-weight:800;font-size:clamp(34px,3.6vw,52px);
   letter-spacing:-.04em;line-height:1.1;color:var(--ink)}
-.about-main .stmt-side h2{margin:0;font-size:clamp(20px,1.8vw,26px);letter-spacing:-.02em;line-height:1.2}
-.about-main .stmt-side p{margin:12px 0 0;color:var(--ink-2);max-width:62ch}
+.about-main .stmt-side{display:contents}
+.about-main .stmt-side h2{margin:0;padding-right:clamp(20px,2.4vw,36px);font-size:clamp(20px,1.8vw,26px);letter-spacing:-.02em;line-height:1.2}
+.about-main .stmt-side p{margin:0;color:var(--ink-2)}
 
-/* one wide shot; or the two machines as a pair over the machining strip */
-.a-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
-.a-photos figure:only-child,.a-photos figure:last-child{grid-column:1 / -1}
-.a-photos img{display:block;height:auto}
-.a-photos figure:not(:only-child):not(:last-child) img{height:100%;aspect-ratio:4/3}
+/* the photos as one band under the timeline: the wide shot of the building on
+   the left, the workshop pair over the machining strip on the right */
+.a-photos{display:grid;grid-template-columns:minmax(0,7fr) repeat(2,minmax(0,2.5fr));gap:14px;margin:0 0 clamp(32px,4vw,52px)}
+.a-photos figure:nth-child(1){grid-row:1 / 3}
+.a-photos figure:nth-child(4){grid-column:2 / 4}
+.a-photos img{display:block;width:100%;height:auto}
+.a-photos figure:nth-child(1) img{position:absolute;inset:0;height:100%}
+.a-photos figure:nth-child(2) img,.a-photos figure:nth-child(3) img{aspect-ratio:4/3;height:100%}
 
 .about-main h2.d2:has(+ .a-lede){margin-bottom:14px}
 .a-lede{margin:0 0 clamp(24px,2.6vw,36px);max-width:62ch;color:var(--ink-2)}
@@ -57,12 +64,19 @@
 .about-main .a-table table:not(.spec) tbody th{font:600 15px/1.5 var(--f-b);letter-spacing:0;text-transform:none;background:none;color:var(--ink)}
 .about-main .a-ranges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(24px,3vw,48px)}
 
-/* the client names, one card each in the swipe row; logos take their place */
+/* the clients, one tile each in the swipe row */
 .about-main .a-clients .car-track > *{flex-basis:calc((100% - 20px*4)/5)}
-.a-client{display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:132px;padding:22px;
-  border:1px solid var(--rule);border-radius:20px}
-.a-client b{font-family:var(--f-d);font-size:clamp(19px,1.6vw,23px);letter-spacing:-.02em;line-height:1.2;color:var(--ink)}
+.a-client{display:flex;flex-direction:column;gap:12px}
 .a-client span{font-size:13px;line-height:1.4;color:var(--ink-2)}
+/* the logo tile: the drawing-sheet plate with the client's name until the logo arrives */
+.a-logo{position:relative;display:flex;align-items:center;justify-content:center;height:108px;padding:18px;
+  border:1px solid var(--rule);border-radius:20px;overflow:hidden;text-align:center}
+.a-logo:not(.has-logo)::before{content:"";position:absolute;inset:0;opacity:.5;
+  background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);
+  background-size:14px 14px;background-position:center}
+.a-logo b{position:relative;font:500 13px/1.3 var(--f-m);color:var(--ink-2)}
+.a-logo.has-logo{background:#fff;border-color:transparent}
+.a-logo img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 
 /* supply chain */
 .a-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px clamp(24px,3vw,48px);margin-bottom:clamp(28px,3vw,44px)}
@@ -82,6 +96,10 @@
   .a-time li:last-child{padding-bottom:0}
   .a-time li::before{left:-6px;top:10px}
   .a-after{gap:24px}
+  .a-after > *,.about-main .stmt-side h2{padding-right:0}
+  .a-photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .a-photos figure:nth-child(1){grid-row:auto;grid-column:1 / -1;aspect-ratio:2/1}
+  .a-photos figure:nth-child(4){grid-column:1 / -1}
   .a-cols{grid-template-columns:minmax(0,1fr)}
   .a-steps,.about-main .a-ranges{grid-template-columns:repeat(2,minmax(0,1fr))}
   .about-main .voices{grid-template-columns:minmax(0,1fr)}

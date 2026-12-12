@@ -1,8 +1,7 @@
 ---
-// Contract manufacturing: the seven in-house disciplines as a compact grid
-// beside one photograph, with one link to C-00.
+// Contract manufacturing: one photograph beside the heading, the lede and the
+// seven disciplines in the order the work hands over, closed by the link to C-00.
 import Icon from '@components/site/Icon.astro';
-import SectionHead from '@components/blocks/SectionHead.astro';
 import { Image } from 'astro:assets';
 import { mediaFor } from '@data/media';
 import { DISCIPLINES, MANUFACTURING } from '@data/home';
@@ -11,18 +10,19 @@ import { DISCIPLINES, MANUFACTURING } from '@data/home';
 const photo = mediaFor('IMG-DS96-A');
 ---
 <section class="sec mfg-sec" id="manufacturing">
-  <div class="wrap">
-    <SectionHead heading={MANUFACTURING.heading} lede={MANUFACTURING.body} />
-    <div class="mfg-in">
+  <div class="wrap mfg-in">
+    <div class="mfg-copy">
+      <h2 class="d2"><span class="rl"><span>{MANUFACTURING.heading}</span></span></h2>
+      <p class="lede">{MANUFACTURING.body}</p>
+      <ol class="mfg-list stag">
+        {DISCIPLINES.map((d) => <li>{d}</li>)}
+      </ol>
+      <p class="mfg-more"><a class="arw" href={MANUFACTURING.link.href}>{MANUFACTURING.link.label} <Icon name="arrow" /></a></p>
+    </div>
     {photo && (
       <figure class="band-photo mfg-photo fu">
-        <Image src={photo} alt="" widths={[700, 1200]} sizes="(max-width:900px) 100vw, 560px" loading="lazy" />
+        <Image src={photo} alt="" widths={[700, 1200, 1600]} sizes="(max-width:900px) 100vw, 640px" loading="lazy" />
       </figure>
     )}
-    <ul class="mfg-list stag">
-      {DISCIPLINES.map((d) => <li>{d}</li>)}
-    </ul>
-    </div>
-    <p class="mfg-more"><a class="arw" href={MANUFACTURING.link.href}>{MANUFACTURING.link.label} <Icon name="arrow" /></a></p>
   </div>
 </section>
