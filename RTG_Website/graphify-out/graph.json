@@ -768,7 +768,7 @@
       "file_type": "code",
       "norm_label": "initcompare()",
       "source_file": "src/lib/motion.ts",
-      "source_location": "L221"
+      "source_location": "L230"
     },
     {
       "id": "src_lib_motion_initcounters",
@@ -12661,6 +12661,28 @@
       "source_location": "L1"
     },
     {
+      "id": "src_components_home_thumbcarousel",
+      "label": "ThumbCarousel.astro",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "About.astro",
+      "file_type": "code",
+      "norm_label": "thumbcarousel.astro",
+      "source_file": "src/components/home/ThumbCarousel.astro",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_home_thumbcarousel_slides",
+      "label": "slides",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "About.astro",
+      "file_type": "code",
+      "norm_label": "slides",
+      "source_file": "src/components/home/ThumbCarousel.astro",
+      "source_location": "L16"
+    },
+    {
       "id": "src_components_home_voices",
       "label": "Voices.astro",
       "_origin": "ast",
@@ -18303,6 +18325,18 @@
       "weight": 1.0
     },
     {
+      "source": "src_components_home_thumbcarousel_slides",
+      "target": "src_data_media_mediafor",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/home/ThumbCarousel.astro",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
       "source": "src_components_templates_about_clients",
       "target": "src_components_templates_about_slug",
       "relation": "calls",
@@ -19896,6 +19930,18 @@
       "context": "import",
       "source_file": "src/components/home/Statement.astro",
       "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_home_thumbcarousel",
+      "target": "src_data_media_mediafor",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/home/ThumbCarousel.astro",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -23004,6 +23050,30 @@
       "context": "import",
       "source_file": "src/components/home/Statement.astro",
       "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_home_thumbcarousel",
+      "target": "src_components_site_icon",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/home/ThumbCarousel.astro",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_home_thumbcarousel",
+      "target": "src_data_media",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/home/ThumbCarousel.astro",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -27287,7 +27357,7 @@
     },
     {
       "source": "src_pages_index",
-      "target": "src_components_blocks_photolist",
+      "target": "src_components_home_thumbcarousel",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -35229,6 +35299,17 @@
       "weight": 1.0
     },
     {
+      "source": "src_components_home_thumbcarousel",
+      "target": "src_components_home_thumbcarousel_slides",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/home/ThumbCarousel.astro",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
       "source": "src_components_site_footer",
       "target": "src_components_site_footer_year",
       "relation": "contains",
@@ -37711,7 +37792,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/motion.ts",
-      "source_location": "L221",
+      "source_location": "L230",
       "weight": 1.0
     },
     {
@@ -38462,6 +38543,15 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/home/Statement.astro"
+    },
+    {
+      "source": "src_components_home_thumbcarousel",
+      "target": "astro_assets",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/home/ThumbCarousel.astro"
     },
     {
       "source": "src_components_home_voices",
@@ -39464,5 +39554,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "0f9ca1a0bc34c035596e933a2512061c592b6926"
+  "built_at_commit": "b7ec483ead295050d2b1cb7269c19f5bfc03948b"
 }

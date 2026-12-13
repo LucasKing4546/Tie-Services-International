@@ -1,0 +1,56 @@
+---
+// The homepage's Sectors and Equipment: one large slide at a time with a row
+// of thumbnails under it (the Embla "Thumbnails" layout). Native scroll-snap;
+// initCarousels() (lib/motion.ts) drives the arrows and thumbnails. Without
+// script the slides still scroll and the controls stay hidden.
+import { Image } from 'astro:assets';
+import Icon from '@components/site/Icon.astro';
+import { mediaFor } from '@data/media';
+
+interface Props {
+  heading: string;
+  items: { title: string; blurb: string; meta?: string; href: string; ref: string }[];
+  class?: string;
+}
+const { heading, items, class: cls } = Astro.props;
+const slides = items.map((s) => ({ ...s, photo: mediaFor(s.ref) }));
+---
+<section class:list={['sec', 'plist', cls]}>
+  <div class="wrap tcar" data-carousel>
+    <div class="tcar-head">
+      <h2 class="d2"><span class="rl"><span>{heading}</span></span></h2>
+      <div class="car-nav">
+        <button type="button" class="car-btn car-prev" aria-label={`Previous: ${heading}`}><Icon name="prev" /></button>
+        <button type="button" class="car-btn car-next" aria-label={`Next: ${heading}`}><Icon name="next" /></button>
+      </div>
+    </div>
+    <div class="car-track" role="region" aria-roledescription="carousel" aria-label={heading} tabindex="0">
+      {slides.map((s, i) => (
+        <div role="group" aria-roledescription="slide" aria-label={`${i + 1} of ${slides.length}`}>
+          <a class="tslide" href={s.href}>
+            <span class="tslide-img">
+              {s.photo && <Image src={s.photo} alt="" widths={[640, 1024, 1600]} sizes="(max-width:900px) 100vw, 760px" loading="lazy" decoding="async" />}
+            </span>
+            <span class="tslide-body">
+              <h3>{s.title}</h3>
+              {s.meta && <span class="mono mkt-meta">{s.meta}</span>}
+              <span class="tslide-blurb">{s.blurb}</span>
+              <span class="mkt-go" aria-hidden="true"><Icon name="arrow" /></span>
+            </span>
+          </a>
+        </div>
+      ))}
+    </div>
+    <div class="tcar-thumbs">
+      {slides.map((s, i) => (
+        <button type="button" class="car-thumb" aria-current={i === 0 ? 'true' : 'false'}>
+          <span class="car-thumb-img">
+            {s.photo && <Image src={s.photo} alt="" widths={[240, 480]} sizes="200px" loading="lazy" decoding="async" />}
+          </span>
+          <span>{s.title}</span>
+        </button>
+      ))}
+    </div>
+    <slot />
+  </div>
+</section>

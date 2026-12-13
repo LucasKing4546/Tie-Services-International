@@ -17,7 +17,7 @@ import Hero from '@components/home/Hero.astro';
 import Statement from '@components/home/Statement.astro';
 import Voices from '@components/home/Voices.astro';
 import Conditions from '@components/home/Conditions.astro';
-import PhotoList from '@components/blocks/PhotoList.astro';
+import ThumbCarousel from '@components/home/ThumbCarousel.astro';
 import CaseStudies from '@components/home/CaseStudies.astro';
 import Manufacturing from '@components/home/Manufacturing.astro';
 import LifecycleSteps from '@components/home/LifecycleSteps.astro';
@@ -30,11 +30,11 @@ const sectors = SECTORS.map((s) => ({ title: s.name, blurb: s.blurb, href: s.hre
 <Base pageId="H-01">
   <Hero />
   <div class="home-main">
-    <PhotoList class="mkts" heading="Sectors" items={sectors} />
+    <ThumbCarousel class="mkts" heading="Sectors" items={sectors} />
     <CaseStudies />
-    <PhotoList class="equip" heading="Equipment" items={EQUIPMENT}>
+    <ThumbCarousel class="equip" heading="Equipment" items={EQUIPMENT}>
       <FinderEntry />
-    </PhotoList>
+    </ThumbCarousel>
     <Conditions />
     <Manufacturing />
     <LifecycleSteps />

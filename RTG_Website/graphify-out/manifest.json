@@ -426,9 +426,9 @@
     "semantic_hash": ""
   },
   "src/lib/motion.ts": {
-    "mtime": 1793701270.1911838,
-    "seen": 1793701947.637566,
-    "ast_hash": "7a229fbc27034ddf594ae0a7999f4648",
+    "mtime": 1797163977.5348167,
+    "seen": 1797164083.420461,
+    "ast_hash": "afc1e5d6a6e31cf4bd8d75357b569e1d",
     "semantic_hash": ""
   },
   "src/lib/page.ts": {
@@ -456,9 +456,9 @@
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
-    "mtime": 1796474107.0712595,
-    "seen": 1796474550.2804158,
-    "ast_hash": "f75009da2f124d4bdb3ffb6240542bbc",
+    "mtime": 1797163977.5361457,
+    "seen": 1797164083.420461,
+    "ast_hash": "46bb6909240aebd14ce418d0643effd7",
     "semantic_hash": ""
   },
   "tsconfig.json": {
@@ -1422,9 +1422,9 @@
     "semantic_hash": ""
   },
   "src/components/blocks/PhotoList.astro": {
-    "mtime": 1796318073.7968647,
-    "seen": 1796318411.79472,
-    "ast_hash": "bdd74c35eb53234a8255da5f0ce0c809",
+    "mtime": 1797163977.5361457,
+    "seen": 1797164083.420461,
+    "ast_hash": "c0658a55ca269a5a91a3a6da4bd4645f",
     "semantic_hash": ""
   },
   "src/components/home/CaseStudies.astro": {
@@ -3207,6 +3207,12 @@
     "mtime": 1797081235.483,
     "seen": 1797081248.0255651,
     "ast_hash": "7ecd7ead2b6eb79d59bcd36b7a9fcec4",
+    "semantic_hash": ""
+  },
+  "src/components/home/ThumbCarousel.astro": {
+    "mtime": 1797163976.714564,
+    "seen": 1797164083.420461,
+    "ast_hash": "ee6784d88e54e16a1d9766682278a564",
     "semantic_hash": ""
   }
 }

@@ -191,11 +191,20 @@ function initCarousels(rm: boolean): void {
     const gap = () => parseFloat(getComputedStyle(track).columnGap || '20') || 20;
     const go = (dir: number) => track.scrollBy({ left: dir * (cardWidth() + gap()), behavior: rm ? 'auto' : 'smooth' });
 
+    // ThumbCarousel.astro: one slide per view, a thumbnail button per slide.
+    const thumbs = car.querySelectorAll<HTMLButtonElement>('.car-thumb');
+
     const update = () => {
       const max = track.scrollWidth - track.clientWidth;
       prev.disabled = track.scrollLeft <= 2;
       next.disabled = track.scrollLeft >= max - 2;
+      const at = Math.round(track.scrollLeft / (cardWidth() + gap()));
+      thumbs.forEach((t, i) => t.setAttribute('aria-current', String(i === at)));
     };
+
+    thumbs.forEach((t, i) =>
+      t.addEventListener('click', () => track.scrollTo({ left: i * (cardWidth() + gap()), behavior: rm ? 'auto' : 'smooth' })),
+    );
 
     prev.addEventListener('click', () => go(-1));
     next.addEventListener('click', () => go(1));

@@ -1,17 +1,17 @@
-# Graph Report - RTG_Website  (2026-12-12)
+# Graph Report - RTG_Website  (2026-12-13)
 
 ## Corpus Check
-- 196 files · ~6,743,241 words
+- 197 files · ~6,743,516 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 14 file(s) not represented in the graph (top: .css 11, (none) 1, .xml 1)
 
 ## Summary
-- 1393 nodes · 1881 edges · 190 communities (93 shown, 97 thin omitted)
+- 1395 nodes · 1887 edges · 190 communities (93 shown, 97 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 56 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `0f9ca1a0`
+- Built from commit: `b7ec483e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -190,10 +190,10 @@
 2. `PageMeta` - 23 edges
 3. `PageEntry` - 17 edges
 4. `tasteskill: Anti-Slop Frontend Skill` - 16 edges
-5. `Appendix B - Canonical Sources (read these before reinventing)` - 15 edges
-6. `Template inventory` - 15 edges
-7. `mdxComponents` - 14 edges
-8. `mediaFor()` - 13 edges
+5. `mediaFor()` - 15 edges
+6. `Appendix B - Canonical Sources (read these before reinventing)` - 15 edges
+7. `Template inventory` - 15 edges
+8. `mdxComponents` - 14 edges
 9. `Task E: implementation plan (2026-11-30, approved by the user 2026-11-30)` - 13 edges
 10. `C-00 `/contract-manufacturing/`` - 13 edges
 
@@ -244,7 +244,7 @@ Nodes (12): description, name, private, type, version, astro, @astrojs/check, @f
 
 ### Community 7 - "About.astro"
 Cohesion: 0.07
-Nodes (33): ref_astro_assets, src_assets_equipment_e00_deck_spread, rows, photo, photo, PATHS, clients, slug() (+25 more)
+Nodes (34): ref_astro_assets, src_assets_equipment_e00_deck_spread, rows, photo, photo, slides, PATHS, clients (+26 more)
 
 ### Community 8 - "RTG design language"
 Cohesion: 0.10
@@ -597,9 +597,9 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `TemplateName` connect `TemplateName` to `blocks.ts`?**
   _High betweenness centrality (0.053) - this node is a cross-community bridge._
 - **Why does `Steps (2 to 4 must land together or the build breaks)` connect `Task E: implementation plan (2026-11-30, approved by the user 2026-11-30)` to `cta`, `build.py`, `Task S: implementation plan (2026-11-30, approved 2026-11-30)`?**
-  _High betweenness centrality (0.045) - this node is a cross-community bridge._
-- **Why does `render()` connect `build.py` to `Task E: implementation plan (2026-11-30, approved by the user 2026-11-30)`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+- **Why does `Build order, each step checked` connect `TemplateName` to `Task C: Manufacturing, implementation plan and texts (2026-12-03)`?**
+  _High betweenness centrality (0.023) - this node is a cross-community bridge._
 - **What connects `pagesDir`, `pagesTs`, `unfinished` to the rest of the system?**
   _687 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `blocks.ts` be split into smaller, more focused modules?**
