@@ -115,13 +115,14 @@
 .tcar-head .car-nav{margin:0}
 .tcar .car-track{scroll-snap-type:x mandatory}
 .tcar .car-track > *{flex:0 0 100%;display:flex}
-.tslide{flex:1;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);border:1px solid var(--rule);
+.tslide{flex:1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border:1px solid var(--rule);
   border-radius:20px;overflow:hidden;background:var(--panel);color:var(--ink)}
 /* the track clips anything outside it, so the ring sits inside */
 .tslide:focus-visible{outline-offset:-3px}
-.tslide-img{position:relative;aspect-ratio:2/1;overflow:hidden}
+/* contain: the photos run from 0.66 portraits to 16:9, so none is cropped */
+.tslide-img{position:relative;aspect-ratio:3/2;overflow:hidden;background:var(--panel-2)}
 .tslide-img img,.car-thumb-img img{width:100%;height:100%;object-fit:cover}
-.tslide-img img{position:absolute;inset:0;transition:transform .5s var(--e)}
+.tslide-img img{position:absolute;inset:0;object-fit:contain;transition:transform .5s var(--e)}
 .tslide:hover img{transform:scale(1.04)}
 .tslide-body{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;
   padding:clamp(20px,3vw,40px)}
@@ -136,7 +137,6 @@ html.js .tcar-thumbs{display:grid}
 .car-thumb[aria-current="true"] .car-thumb-img{opacity:1}
 .car-thumb[aria-current="true"]{color:var(--ink);border-bottom-color:var(--red)}
 @media (max-width:900px){.tslide{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
-  .tslide-img{aspect-ratio:16/10}
   .tslide-body{justify-content:flex-start}
   .tcar-thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 

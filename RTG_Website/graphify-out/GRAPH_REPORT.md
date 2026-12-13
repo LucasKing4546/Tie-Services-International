@@ -1,7 +1,7 @@
 # Graph Report - RTG_Website  (2026-12-13)
 
 ## Corpus Check
-- 197 files · ~6,743,516 words
+- 197 files · ~6,743,535 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 14 file(s) not represented in the graph (top: .css 11, (none) 1, .xml 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `b7ec483e`
+- Built from commit: `c4b13430`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

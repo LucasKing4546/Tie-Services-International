@@ -10478,7 +10478,7 @@
       "node_kind": "heading",
       "norm_label": "8. tone of voice",
       "source_file": "CLAUDE.md",
-      "source_location": "L421"
+      "source_location": "L422"
     },
     {
       "id": "claude_9_1_how_the_site_actually_takes_real_content",
@@ -10490,7 +10490,7 @@
       "node_kind": "heading",
       "norm_label": "9.1 how the site actually takes real content",
       "source_file": "CLAUDE.md",
-      "source_location": "L445"
+      "source_location": "L446"
     },
     {
       "id": "claude_9_2_steps_per_page",
@@ -10502,7 +10502,7 @@
       "node_kind": "heading",
       "norm_label": "9.2 steps, per page",
       "source_file": "CLAUDE.md",
-      "source_location": "L488"
+      "source_location": "L489"
     },
     {
       "id": "claude_9_3_current_intake",
@@ -10514,7 +10514,7 @@
       "node_kind": "heading",
       "norm_label": "9.3 current intake",
       "source_file": "CLAUDE.md",
-      "source_location": "L508"
+      "source_location": "L509"
     },
     {
       "id": "claude_9_bringing_in_a_content_drop_photography_copy_specs",
@@ -10526,7 +10526,7 @@
       "node_kind": "heading",
       "norm_label": "9. bringing in a content drop (photography, copy, specs)",
       "source_file": "CLAUDE.md",
-      "source_location": "L438"
+      "source_location": "L439"
     },
     {
       "id": "claude_commands",
@@ -10574,7 +10574,7 @@
       "node_kind": "heading",
       "norm_label": "graphify",
       "source_file": "CLAUDE.md",
-      "source_location": "L517"
+      "source_location": "L518"
     },
     {
       "id": "claude_rtg_website_project_guide_for_claude_code",
@@ -28937,7 +28937,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L445",
+      "source_location": "L446",
       "weight": 1.0
     },
     {
@@ -28948,7 +28948,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L488",
+      "source_location": "L489",
       "weight": 1.0
     },
     {
@@ -28959,7 +28959,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L508",
+      "source_location": "L509",
       "weight": 1.0
     },
     {
@@ -29025,7 +29025,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L421",
+      "source_location": "L422",
       "weight": 1.0
     },
     {
@@ -29036,7 +29036,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L438",
+      "source_location": "L439",
       "weight": 1.0
     },
     {
@@ -29047,7 +29047,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L517",
+      "source_location": "L518",
       "weight": 1.0
     },
     {
@@ -39417,7 +39417,7 @@
       "confidence_score": 0.95,
       "context": "pagesByTemplate()",
       "source_file": "CLAUDE.md",
-      "source_location": "L491",
+      "source_location": "L492",
       "weight": 1.0
     },
     {
@@ -39554,5 +39554,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "b7ec483ead295050d2b1cb7269c19f5bfc03948b"
+  "built_at_commit": "c4b13430017c961a533165c9629e69961b4881a8"
 }
