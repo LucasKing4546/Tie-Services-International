@@ -364,8 +364,9 @@ every section sits transparent on it. Do not give a section its own opaque
 background. **Exception, the homepage (2026-11-05):** it follows
 `romica-website-concept.html` — every section below the waterline is a solid band, one
 step deeper than the last, from the teal surface to the abyss (never a light
-band under water), with ruled lists and the seven manufacturing disciplines
-as a two-column list. Corners stay the site's own. Scoped in `home.css` under
+band under water), with Sectors and Equipment as thumbnail carousels
+(`ThumbCarousel.astro`, 2026-12-13), ruled lists elsewhere and the seven
+manufacturing disciplines as a two-column list. Corners stay the site's own. Scoped in `home.css` under
 `.home-main`; inner pages are unchanged, except About, which uses the same
 bands (`about.css`, 2026-12-05). `Section`'s `tone="off"` / `tone="navy"` are faint translucent panels.
 

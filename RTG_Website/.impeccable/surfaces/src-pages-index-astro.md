@@ -19,7 +19,7 @@ OWN-WORLD: The ocean world (DESIGN.md) with the concept's solid bands: each sect
 
 STORY: A buyer sees what RTG builds, for which markets, proved on which projects, finds a design, sees the engineering and the factory, then service and the family behind it.
 
-FIRST VIEWPORT: Unchanged sky hero, vessel on the waterline, proof strip under the surface; the sector rows with photo thumbnails start just below.
+FIRST VIEWPORT: Unchanged sky hero, vessel on the waterline, proof strip under the surface; the sector carousel (one large slide over a row of thumbnails, ThumbCarousel.astro; Equipment uses the same) starts just below.
 
 FORM: Brief-pinned structure (the concept's section split); no concept roll, seed key: none (user-pinned).
 
