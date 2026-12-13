@@ -12856,7 +12856,7 @@
       "file_type": "code",
       "norm_label": "case_figs",
       "source_file": "src/data/home.ts",
-      "source_location": "L100"
+      "source_location": "L101"
     },
     {
       "id": "src_data_home_case_intro",
@@ -12867,7 +12867,7 @@
       "file_type": "code",
       "norm_label": "case_intro",
       "source_file": "src/data/home.ts",
-      "source_location": "L95"
+      "source_location": "L96"
     },
     {
       "id": "src_data_home_conditions",
@@ -12889,7 +12889,7 @@
       "file_type": "code",
       "norm_label": "disciplines",
       "source_file": "src/data/home.ts",
-      "source_location": "L81"
+      "source_location": "L82"
     },
     {
       "id": "src_data_home_equipment",
@@ -12900,7 +12900,7 @@
       "file_type": "code",
       "norm_label": "equipment",
       "source_file": "src/data/home.ts",
-      "source_location": "L59"
+      "source_location": "L60"
     },
     {
       "id": "src_data_home_hero",
@@ -12933,7 +12933,7 @@
       "file_type": "code",
       "norm_label": "manufacturing",
       "source_file": "src/data/home.ts",
-      "source_location": "L74"
+      "source_location": "L75"
     },
     {
       "id": "src_data_home_sectors",
@@ -12955,7 +12955,7 @@
       "file_type": "code",
       "norm_label": "service",
       "source_file": "src/data/home.ts",
-      "source_location": "L86"
+      "source_location": "L87"
     },
     {
       "id": "src_data_home_story",
@@ -12977,7 +12977,7 @@
       "file_type": "code",
       "norm_label": "timeline",
       "source_file": "src/data/home.ts",
-      "source_location": "L123"
+      "source_location": "L124"
     },
     {
       "id": "src_data_home_voices",
@@ -12988,7 +12988,7 @@
       "file_type": "code",
       "norm_label": "voices",
       "source_file": "src/data/home.ts",
-      "source_location": "L112"
+      "source_location": "L113"
     },
     {
       "id": "src_data_site_proof",
@@ -36670,7 +36670,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/home.ts",
-      "source_location": "L100",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -36681,7 +36681,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/home.ts",
-      "source_location": "L112",
+      "source_location": "L113",
       "weight": 1.0
     },
     {
@@ -36703,7 +36703,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/home.ts",
-      "source_location": "L123",
+      "source_location": "L124",
       "weight": 1.0
     },
     {
@@ -36758,7 +36758,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/home.ts",
-      "source_location": "L59",
+      "source_location": "L60",
       "weight": 1.0
     },
     {
@@ -36769,7 +36769,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/home.ts",
-      "source_location": "L74",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -36780,7 +36780,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/home.ts",
-      "source_location": "L81",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -36791,7 +36791,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/home.ts",
-      "source_location": "L86",
+      "source_location": "L87",
       "weight": 1.0
     },
     {
@@ -36802,7 +36802,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/home.ts",
-      "source_location": "L95",
+      "source_location": "L96",
       "weight": 1.0
     },
     {
@@ -39554,5 +39554,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "c4b13430017c961a533165c9629e69961b4881a8"
+  "built_at_commit": "02d7bc10af5741a5014afed0b4f7290be23ad516"
 }

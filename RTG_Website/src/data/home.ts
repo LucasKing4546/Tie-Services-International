@@ -54,18 +54,19 @@ export const SECTORS = [
     blurb: 'Traction, towing and mooring winches.' },
 ];
 
-/** The six equipment ranges (E-01 to E-06): the same figure, line and photo as
- *  the cards on the Equipment overview. */
+/** The six equipment ranges (E-01 to E-06): the same figure and line as the
+ *  cards on the Equipment overview. Cranes and power units use a different,
+ *  landscape photo: the cards' portraits do not fit the carousel frame. */
 export const EQUIPMENT = [
   { title: 'Winches', ref: 'IMG-E00-A', href: '/equipment/winches/',
     meta: '240 kg to 48 t WLL', blurb: 'Geotechnical, survey, seismic, ROV and umbilical, mooring and utility.' },
   { title: 'Launch and recovery systems', ref: 'IMG-E00-B', href: '/equipment/launch-recovery-systems/',
     meta: '5 to 40 Te WLL', blurb: 'A-frames and LARS for ROVs, corers and instruments.' },
-  { title: 'Cranes and lifting', ref: 'IMG-E00-C', href: '/equipment/cranes-lifting/',
+  { title: 'Cranes and lifting', ref: 'IMG-E03-D', href: '/equipment/cranes-lifting/',
     meta: 'To specification', blurb: 'Knuckle boom, telescopic and utility cranes, and davits.' },
   { title: 'Cable tensioners', ref: 'IMG-E04-A', href: '/equipment/cable-pipe-tensioners/',
     meta: '5 to 20 Te', blurb: 'Cable and pipe tensioners.' },
-  { title: 'Hydraulic power units', ref: 'IMG-E00-D', href: '/equipment/power-units/',
+  { title: 'Hydraulic power units', ref: 'IMG-E05-A', href: '/equipment/power-units/',
     meta: 'Flushed to NAS 1638', blurb: 'Hydraulic power units built and flushed to a defined cleanliness class.' },
   { title: 'Portable and containerised spreads', ref: 'IMG-E06-B', href: '/equipment/portable-containerised/',
     meta: 'Mobilise in days', blurb: 'Self-contained spreads for chartered vessels.' },
