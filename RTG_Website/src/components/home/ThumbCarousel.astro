@@ -1,11 +1,12 @@
 ---
-// The homepage's Sectors and Equipment: one large slide at a time with a row
+// The homepage's Sectors and Equipment, and the Sectors and Equipment overviews: one large slide at a time with a row
 // of thumbnails under it (the Embla "Thumbnails" layout). Native scroll-snap;
 // initCarousels() (lib/motion.ts) drives the arrows and thumbnails. Without
 // script the slides still scroll and the controls stay hidden.
 import { Image } from 'astro:assets';
 import Icon from '@components/site/Icon.astro';
 import { mediaFor } from '@data/media';
+import '../../styles/thumb-carousel.css';
 
 interface Props {
   heading: string;
