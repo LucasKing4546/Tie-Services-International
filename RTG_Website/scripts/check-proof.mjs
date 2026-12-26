@@ -33,7 +33,7 @@ for (const [id, slug] of Object.entries(ids)) {
   assert.ok(new RegExp(`id: "${id}",[^\\n]*\\n\\s*slug: "${slug}"`).test(pages), `${id} must live at ${slug}`);
 }
 
-// Total Quality Management: deck page 8, no buttons, eight photo slots.
+// Total Quality Management: deck page 8, no buttons, photos beside their text.
 const q00 = read('content/pages/q-00.mdx');
 // The deck's first heading is the line under the page title.
 assert.ok(/^lede: Customised equipment with standardised quality/m.test(q00), 'Q-00: no line under the title');
@@ -41,15 +41,15 @@ for (const heading of [
   'Audited management systems and marine class',
   'Independent quality control and organisation',
   'Five mandatory hold and witness points',
-  'Functional, dynamic and static proof testing',
-  'NDT, full-load FAT and an audit-ready record book',
+  'Functional, dynamic and static proof load testing',
+  'NDT, full-load FAT and an audit-ready quality record book',
 ]) assert.ok(q00.includes(`## ${heading}`), `Q-00: missing "${heading}"`);
 for (const anchor of ['certifications', 'testing']) assert.ok(q00.includes(`id="${anchor}"`), `Q-00: no #${anchor}`);
 const certificates = ['ISO 9001:2015', 'ISO 14001:2015', 'DNV approval', 'Bureau Veritas', 'EN ISO 3834-2'];
 for (const name of certificates) assert.ok(q00.includes(`| ${name} |`), `Q-00: no table row for ${name}`);
-for (const letter of 'ABCDEFGH') assert.equal(q00.split(`IMG-Q00-${letter}`).length - 1, 1, `Q-00: one slot IMG-Q00-${letter}`);
+for (const ref of ['Q00-A', 'Q00-B', 'Q00-C', 'Q00-E', 'Q00-G', 'C00-T', 'C00-U']) assert.equal(q00.split(`IMG-${ref}`).length - 1, 1, `Q-00: one IMG-${ref}`);
 assert.ok(!/\bctas\b|class="btn|cta:/.test(q00), 'Q-00 has no buttons');
-assert.ok(!/150 Te|400 bar/.test(q00), 'Q-00: take the figures from PROOF');
+assert.ok(!/\b50 Te\b|500 bar/.test(q00), 'Q-00: take the figures from PROOF');
 assert.ok(/^proofBar: false$/m.test(q00), 'Q-00: no figures strip');
 
 // Manufacturing keeps a short link, the certification names and the pack line.
@@ -80,6 +80,6 @@ const groups = [...about.matchAll(/sector: '[^']+', names: '([^']+)'/g)].map((m)
 assert.equal(groups.length, 3, 'About: three client groups');
 assert.equal(groups.flat().length, 32, 'About: 32 client names');
 assert.ok(about.includes('sales@romica.co.uk'), 'About: the sales desk');
-assert.ok(about.includes('440278') && about.includes('19 Albion Street') && !about.includes('18/19'), 'About: the site addresses');
+assert.ok(about.includes('440278') && about.includes('18/19 Albion Street'), 'About: the site addresses');
 
 console.log('proof: ok');

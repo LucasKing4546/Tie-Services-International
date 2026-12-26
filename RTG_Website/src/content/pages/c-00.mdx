@@ -10,24 +10,25 @@ hero:
       href: /contract-manufacturing/send-documentation/
 ---
 
+import '../../styles/manufacturing.css';
+
 <Section>
 <Prose class="split">
 
 ## Build to print: your technical package, delivered complete
 
-"Build to print" sounds simple. In practice it takes a full multi-disciplinary team: fabrication, machining, painting, mechanical assembly, electrical and hydraulic installation, and load testing, all working to your drawings under one roof.
+"Build to print" sounds simple. In practice it takes a full multidisciplinary team: fabrication, machining, painting, mechanical assembly, electrical and hydraulic installation, and load testing, all working to your drawings under one roof.
 
 </Prose>
 </Section>
 
-<FeatureRow gallery={[
-  { ref: 'IMG-C00-B', brief: 'Machinist in an RTG jacket at the control panel of a blue CNC boring machine.' },
-  { ref: 'IMG-C00-D', brief: "Hands testing a control cabinet's circuit breakers with multimeter probes." },
-  { ref: 'IMG-C00-C', brief: 'Yellow hydraulic cylinders, hoses and a valve block on a machine arm, against the sky.' },
+<FeatureRow id="c-fabrication" gallery={[
+  { ref: 'IMG-C00-O', brief: 'Fabricated rings and winch frames during assembly.' },
+  { ref: 'IMG-C00-E', brief: 'Floor-type CNC boring machines at work.' },
 ]}>
 <Prose>
 
-## In-house turn-key project capability and multi-disciplined team
+## In-house turn-key project capability and multidisciplinary team
 
 Each discipline hands over to the next inside the same factory and the same quality system. That is where most build-to-print risk is removed.
 
@@ -49,6 +50,16 @@ Each discipline hands over to the next inside the same factory and the same qual
 - Shot blasting to Sa 2.5, parts up to 12 m and 12.5 t.
 - Climate-controlled paint booth. Epoxy/PU systems up to ISO 12944 C5/CX.
 - Dew point, DFT and adhesion recorded.
+
+</Prose>
+</FeatureRow>
+
+<FeatureRow id="c-fitting" reverse gallery={[
+  { ref: 'IMG-C00-Q', brief: 'Blue winch with yellow drum flanges and hydraulic pipework.' },
+  { ref: 'IMG-C00-D', brief: "Hands testing a control cabinet's circuit breakers with multimeter probes." },
+  { ref: 'IMG-C00-M', brief: 'Online contamination monitor reading NAS 3.' },
+]}>
+<Prose>
 
 ### Stage 4: Mechanical assembly
 
@@ -73,8 +84,11 @@ Each discipline hands over to the next inside the same factory and the same qual
 </Prose>
 </FeatureRow>
 
-<Section>
-<Prose class="split">
+<FeatureRow id="c-review" gallery={[
+  { ref: 'IMG-C00-S', brief: 'Winch drive assembly drawing with parts list.' },
+  { ref: 'IMG-C00-R', brief: 'Rolled engineering drawings.' },
+]}>
+<Prose>
 
 ## Engineering review before steel is cut
 
@@ -88,11 +102,10 @@ Build to print still needs engineers. Our team checks your package for manufactu
 [How we protect your design and IP](/contract-manufacturing/your-ip-protected/)
 
 </Prose>
-</Section>
+</FeatureRow>
 
-<FeatureRow reverse gallery={[
-  { ref: 'IMG-C00-E', brief: 'Red and white floor-type CNC boring and milling machine with a rotary table.' },
-  { ref: 'IMG-C00-N', brief: 'Painted winch base frames with machined seats on the shop floor, drums behind.' },
+<FeatureRow id="c-fleet" reverse gallery={[
+  { ref: 'IMG-C00-B', brief: 'Machinist in an RTG jacket at the control panel of a blue CNC boring machine.' },
 ]}>
 <Prose>
 
@@ -111,9 +124,10 @@ Build to print still needs engineers. Our team checks your package for manufactu
 </Prose>
 </FeatureRow>
 
-<FeatureRow gallery={[
-  { ref: 'IMG-C00-H', brief: 'Sparks flying as a worker in a yellow hard hat and face shield works on a large curved steel section.' },
+<FeatureRow id="c-welding" gallery={[
   { ref: 'IMG-C00-I', brief: 'Welder working inside a large circular steel plate structure, welding sets behind.' },
+  { ref: 'IMG-C00-C', brief: 'Red winch drums on a trolley in the paint booth.' },
+  { ref: 'IMG-C00-X', brief: 'Coating thickness being measured with a handheld gauge.' },
 ]}>
 <Prose>
 
@@ -143,34 +157,33 @@ Build to print still needs engineers. Our team checks your package for manufactu
 </Prose>
 </FeatureRow>
 
-<Section>
-<Prose class="split">
+<FeatureRow id="c-testing" reverse gallery={[
+  { ref: 'IMG-C00-L', brief: 'Ultrasonic weld testing with a handheld flaw detector.' },
+]}>
+<Prose>
 
-## Functional, dynamic and static proof testing
+## Functional, dynamic and static proof load testing
 
-The seventh discipline. Every unit is run and loaded on our test stands before it leaves, witnessed by class and the client where required.
+The seventh discipline. Every unit is load tested before dispatch, witnessed by class and client where required.
 
 [Tests, NDT and the record book](/total-quality-management/#testing)
 
 </Prose>
-</Section>
+</FeatureRow>
 
-<Section>
-<Prose class="split">
+<FeatureRow id="c-delivery" gallery={[
+  { ref: 'IMG-C00-W', brief: 'Winch loaded on a low-loader for transport.' },
+]}>
+<Prose>
 
 ## Documented, certified and ready to install
 
-- **Records, manufacturing record book:** material certificates, WPS/WPQR and NDT logs; dimensional, coating and test reports; signed ITP hold points.
+- **Records, quality record book:** material certificates, WPS/WPQR and NDT logs; dimensional, coating and test reports; signed ITP hold points.
 - **Certification, class and conformity:** DNV or BV certificates; Certificate of Conformity; red-line as-built drawings.
 - **Delivery, shipment and support:** sea-fastening and export logistics; installation supervision on request; spares and support for the service life.
 
 </Prose>
-</Section>
-
-<MediaBand tone="default" captions={false} items={[
-  { ref: 'IMG-C00-L', brief: 'Inspector measuring a rolled steel ring with a calliper while a colleague records the result on a clipboard.' },
-  { ref: 'IMG-C00-M', brief: 'Three fitters checking machined steel parts on a pallet beside a yellow bearing housing, a vertical lathe behind.' },
-]} />
+</FeatureRow>
 
 <Section>
 <Prose class="lists">
@@ -179,7 +192,7 @@ The seventh discipline. Every unit is run and loaded on our test stands before i
 
 Certified: [ISO 9001:2015](/total-quality-management/#certifications), [ISO 14001:2015](/total-quality-management/#certifications), [DNV approval](/total-quality-management/#certifications), [Bureau Veritas](/total-quality-management/#certifications), [EN ISO 3834-2](/total-quality-management/#certifications).
 
-Welding procedures approved with TÜV, DNV and Lloyd's Register. Welders qualified to ISO 9606-1, DNV and LR. Workshop recognised under the Bureau Veritas Mode II scheme.
+Welding procedures approved with TÜV, DNV and Lloyd's Register. Welders qualified to ISO 9606-1 and DNV. Workshop recognised under the Bureau Veritas Mode II scheme.
 
 Vendor qualification pack (PDF) <Gap>to supply</Gap>
 

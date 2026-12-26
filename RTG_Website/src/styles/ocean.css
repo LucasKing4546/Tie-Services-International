@@ -60,3 +60,31 @@ table.spec caption{background:none;padding-inline:4px;border-bottom:1px solid va
 table.spec th,table.spec td{padding-inline:4px}
 .wrap > .prose p,.wrap > .prose ul,.wrap > .prose ol{max-width:72ch}
 .field select option{background:var(--sea-2);color:#fff}
+
+/* ---------- TEMP footer colour variants (?ftr=a|b|c|d) — keep one, delete the rest ---------- */
+/* a: abyss — the water carries on, one step darker than the page bottom */
+html[data-ftr=a] .ftr{background:#061923}
+html[data-ftr=a] .seabed path{fill:#061923}
+/* b: slate — neutral blue-grey, no saturated blue */
+html[data-ftr=b] .ftr{background:#1B2833}
+html[data-ftr=b] .seabed path{fill:#1B2833}
+/* c: mist — the homepage sky colour, navy type */
+html[data-ftr=c] .ftr{background:var(--sky)}
+html[data-ftr=c] .seabed path{fill:var(--sky)}
+/* d: white */
+html[data-ftr=d] .ftr{background:#fff}
+html[data-ftr=d] .seabed path{fill:#fff}
+/* light footers (c, d): flip the type to ink */
+html[data-ftr=c] .ftr,html[data-ftr=d] .ftr{color:#0D2B3B}
+html[data-ftr=c] .seabed path,html[data-ftr=d] .seabed path{stroke:rgba(13,43,59,.25)}
+html:is([data-ftr=c],[data-ftr=d]) .ftr-g > div:first-child{background:rgba(13,43,59,.04);border-color:rgba(13,43,59,.14)}
+html:is([data-ftr=c],[data-ftr=d]) .ftr-g > div:first-child .brand{padding:0;background:none}
+html:is([data-ftr=c],[data-ftr=d]) .ftr-blurb{color:rgba(13,43,59,.82)}
+html:is([data-ftr=c],[data-ftr=d]) .ftr h3{color:rgba(13,43,59,.75);border-bottom-color:rgba(13,43,59,.2)}
+html:is([data-ftr=c],[data-ftr=d]) .ftr li a,html:is([data-ftr=c],[data-ftr=d]) .ftr-social a{color:#0D2B3B}
+html:is([data-ftr=c],[data-ftr=d]) .ftr li a:hover{color:var(--red)}
+html:is([data-ftr=c],[data-ftr=d]) .ftr-social a:hover{color:#fff}
+html:is([data-ftr=c],[data-ftr=d]) .ftr li a:focus-visible{outline-color:#0D2B3B}
+html:is([data-ftr=c],[data-ftr=d]) .ftr-b{border-top-color:rgba(13,43,59,.2);color:rgba(13,43,59,.78)}
+html:is([data-ftr=c],[data-ftr=d]) .ftr-b a{color:#0D2B3B;text-decoration-color:rgba(13,43,59,.35)}
+html:is([data-ftr=c],[data-ftr=d]) .ftr-b a:hover{color:var(--red)}

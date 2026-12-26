@@ -28,9 +28,9 @@ for (const letter of 'ABCD') {
 }
 assert.equal([...about.matchAll(/\bquote:/g)].length, 4, 'four client quotes');
 assert.ok(about.includes('Blair McGonnigle'), 'the Fugro name is McGonnigle');
-assert.ok(about.includes('240 kg to 150 t WLL'), 'About follows the deck on the winch range');
-assert.ok(read('data/home.ts').includes('240 kg to 48 t WLL'), 'the rest of the site keeps 48 t');
-assert.ok(!/150 Te/.test(about), 'the load-test figure comes from PROOF');
+assert.ok(about.includes('240 kg to 50 Te WLL'), 'About: the winch range');
+assert.ok(read('data/home.ts').includes('240 kg to 50 Te WLL'), 'the same range on the homepage');
+assert.ok(!/\b50 Te\b(?! WLL)/.test(about), 'the load-test figure comes from PROOF');
 
 assert.deepEqual(NAV.map((n) => n.label),
   ['About us', 'Sectors', 'Equipment', 'Manufacturing', 'Lifecycle', 'Quality', 'Case studies'], 'menu order');

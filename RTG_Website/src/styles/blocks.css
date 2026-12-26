@@ -75,6 +75,8 @@
    chip keeps it at 4.5:1 whatever the picture does underneath. */
 .phero:has(.phero-media-shot) .crumbs ol{width:fit-content;padding:0 12px;border-radius:100px;background:rgba(6,21,32,.62)}
 .phero .crumbs li[aria-current] span{color:#fff}
+/* A long trail wraps on a phone, where a full pill radius looks broken. */
+@media (max-width:520px){.phero:has(.phero-media-shot) .crumbs ol{border-radius:16px}}
 .phero h1{color:#fff;max-width:17ch}
 .phero .lede{color:rgba(255,255,255,.76);max-width:54ch;margin-top:26px}
 .phero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}
@@ -905,13 +907,15 @@ table.spec .spec-opt{display:block}
 .mfg .prose h3{margin:28px 0 10px}
 /* A photo band that closes a text section: one gap, not both paddings. */
 .mfg > .sec + .mband{padding-block:0}
-/* Photo columns are exactly as tall as the text beside them: size containment
-   takes the photos out of the row height, then they share it and crop. */
+/* Photos keep their own shape, never cropped to the height of the text: a
+   column holds only as many as roughly match it, the rest go in a MediaBand. */
 @media (min-width:901px){
-  .mfg .frow-grid{align-items:stretch;gap:clamp(32px,4vw,64px);
+  .mfg .mband-item{min-width:0}
+  .mfg .frow-grid{gap:clamp(32px,4vw,64px);
     grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
-  .mfg .frow-media{position:static;align-self:stretch;contain:size;margin:0;flex-direction:column;align-items:stretch}
-  .mfg .frow-media .frow-plate{flex:1;min-height:0;width:100%;max-height:none;aspect-ratio:auto}
+  .mfg .frow-media{position:static;margin:0}
+  /* A small source is stretched slightly rather than sitting short of its column. */
+  .mfg .frow-media .frow-plate{max-width:100%}
   /* Text-only sections: heading left, copy right, lists as columns across. */
   .mfg .prose.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);
     column-gap:clamp(36px,5vw,84px);align-items:start}
@@ -931,13 +935,16 @@ table.spec .spec-opt{display:block}
   .mfg .prose.split > .tscroll{margin-top:28px}
 }
 
-/* Total Quality Management (Q-00): eight test photo slots, two rows of four, two
-   a row on phones; #certifications and #testing clear the sticky header. */
+/* #certifications and #testing clear the sticky header. */
 .mfg > .sec[id]{scroll-margin-top:72px}
 /* Test photos RTG has not supplied yet take no room; each appears once registered. */
 .mfg .mband-item:has(.imgslot:not(.imgslot-shot)),.mfg > .mband:not(:has(.imgslot-shot)){display:none}
-.mfg .mband-grid[data-count="8"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.mfg .mband-grid[data-count="8"] .mband-item{min-width:0}
-@media (max-width:900px){.mfg .mband-grid[data-count="8"]{grid-template-columns:repeat(2,minmax(0,1fr))}}
-/* a two-up phone tile is too small at 4:3 for a placeholder's ref and caption */
-@media (max-width:520px){.mfg .mband-grid[data-count="8"] .imgslot:not(.imgslot-shot){aspect-ratio:auto;min-height:240px;padding:14px}}
+/* Bands that follow one another: one gap between them. */
+.mfg > .mband + .mband{padding-top:22px}
+.tqm-tests > .mband.mband + .mband.mband{padding-top:22px}
+.tqm-tests > .mband:first-child{padding-bottom:0}
+/* Q-00 test photos on phones: uprights side by side, wide shots full width. */
+@media (max-width:900px){
+  .tqm-tests .mband-item{min-width:0}
+  .tqm-tests .mband-item:has([data-orient="landscape"]){min-width:100%}
+}

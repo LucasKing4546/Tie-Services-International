@@ -80,7 +80,7 @@ const shape = stacked ? 'stack' : quad ? 'quad' : 'row';
         style={quad ? `grid-template-columns:${quadCols}` : undefined}>
         {shown.map(({ media: m, ratio }) => (
           <figure class="mband-item" style={`flex-grow:${ratio.toFixed(4)}`}>
-            <ImageSlot ref={m.ref} brief={m.brief} ratio={m.ratio} class="mband-plate" sizes={sizesFor(ratio)} />
+            <ImageSlot ref={m.ref} brief={m.brief} ratio={m.ratio} class="mband-plate" position={m.position} sizes={sizesFor(ratio)} />
             {captions && <figcaption>{m.brief}</figcaption>}
           </figure>
         ))}

@@ -78,12 +78,43 @@
  */
 import type { ImageMetadata } from 'astro';
 
+import e06c from '../assets/equipment/e06-c.jpg';
+import l04b from '../assets/lifecycle/l04-b.jpg';
+import l04c from '../assets/lifecycle/l04-c.jpg';
+import l04d from '../assets/lifecycle/l04-d.jpg';
+import l04e from '../assets/lifecycle/l04-e.jpg';
+import l04f from '../assets/lifecycle/l04-f.jpg';
+import l04g from '../assets/lifecycle/l04-g.jpg';
+import l04h from '../assets/lifecycle/l04-h.jpg';
+import c00o from '../assets/manufacturing/c00-o.jpg';
+import c00p from '../assets/manufacturing/c00-p.jpg';
+import c00q from '../assets/manufacturing/c00-q.jpg';
+import c00r from '../assets/manufacturing/c00-r.jpg';
+import c00s from '../assets/manufacturing/c00-s.jpg';
+import c00t from '../assets/manufacturing/c00-t.jpg';
+import c00u from '../assets/manufacturing/c00-u.jpg';
+import c00v from '../assets/manufacturing/c00-v.jpg';
+import c00w from '../assets/manufacturing/c00-w.jpg';
+import q00a from '../assets/quality/q00-a.jpg';
+import q00b from '../assets/quality/q00-b.jpg';
+import q00c from '../assets/quality/q00-c.jpg';
+import q00d from '../assets/quality/q00-d.jpg';
+import q00e from '../assets/quality/q00-e.jpg';
+import q00g from '../assets/quality/q00-g.jpg';
+import e03d from '../assets/equipment/e03-d.jpg';
+import l04i from '../assets/lifecycle/l04-i.jpg';
+import c00x from '../assets/manufacturing/c00-x.jpg';
+import c00y from '../assets/manufacturing/c00-y.jpg';
+import q00h from '../assets/quality/q00-h.jpg';
+import q00hero from '../assets/quality/q00-hero.jpg';
+import s00g from '../assets/sectors/s00-g.jpg';
 import s00a from '../assets/sectors/s00-a.jpg';
 import s00d from '../assets/sectors/s00-d.jpg';
 import s00e from '../assets/sectors/s00-e.jpg';
 import s00f from '../assets/sectors/s00-f.png';
+import s00h from '../assets/sectors/s00-h.jpg';
+import s00i from '../assets/sectors/s00-i.png';
 import s01a from '../assets/sectors/s01-a.jpg';
-import s01b from '../assets/sectors/s01-b.jpg';
 import s01c from '../assets/sectors/s01-c.jpg';
 import s01d from '../assets/sectors/s01-d.jpg';
 import s02a from '../assets/sectors/s02-a.jpg';
@@ -115,12 +146,12 @@ import c00j from '../assets/manufacturing/c00-j.jpg';
 import c00k from '../assets/manufacturing/c00-k.jpg';
 import c00l from '../assets/manufacturing/c00-l.jpg';
 import c00m from '../assets/manufacturing/c00-m.jpg';
-import c00n from '../assets/manufacturing/c00-n.jpg';
 import homeA from '../assets/home/home-fleet-vessel.jpg';
 import e00carda from '../assets/equipment/e00-card-a.jpg';
 import e00cardb from '../assets/equipment/e00-card-b.jpg';
 import e00cardc from '../assets/equipment/e00-card-c.jpg';
 import e00cardd from '../assets/equipment/e00-card-d.jpg';
+import e00hero from '../assets/equipment/e00-deck-spread.jpg';
 import e01a from '../assets/equipment/e01-a.jpg';
 import e01b from '../assets/equipment/e01-b.jpg';
 import e01c from '../assets/equipment/e01-c.jpg';
@@ -134,8 +165,6 @@ import e02d from '../assets/equipment/e02-d.jpg';
 import e03a from '../assets/equipment/e03-a.jpg';
 import e03b from '../assets/equipment/e03-b.jpg';
 import e03c from '../assets/equipment/e03-c.jpg';
-import e03d from '../assets/equipment/e03-d.jpg';
-import e03e from '../assets/equipment/e03-e.jpg';
 import e04a from '../assets/equipment/e04-a.jpg';
 import e04b from '../assets/equipment/e04-b.jpg';
 import e04c from '../assets/equipment/e04-c.jpg';
@@ -198,6 +227,7 @@ export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-E00-B': e00cardb,
   'IMG-E00-C': e00cardc,
   'IMG-E00-D': e00cardd,
+  'IMG-E00-H': e00hero,
   'IMG-E01-A': e01a,
   'IMG-E01-B': e01b,
   'IMG-E01-C': e01c,
@@ -211,8 +241,6 @@ export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-E03-A': e03a,
   'IMG-E03-B': e03b,
   'IMG-E03-C': e03c,
-  'IMG-E03-D': e03d,
-  'IMG-E03-E': e03e,
   'IMG-E04-A': e04a,
   'IMG-E04-B': e04b,
   'IMG-E04-C': e04c,
@@ -229,10 +257,41 @@ export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-S00-D': s00d,
   'IMG-S00-E': s00e,
   'IMG-S00-F': s00f,
+  'IMG-S00-H': s00h,
+  'IMG-S00-I': s00i,
   'IMG-S01-A': s01a,
-  'IMG-S01-B': s01b,
   'IMG-S01-C': s01c,
   'IMG-S01-D': s01d,
+  'IMG-E06-C': e06c,
+  'IMG-L04-B': l04b,
+  'IMG-L04-C': l04c,
+  'IMG-L04-D': l04d,
+  'IMG-L04-E': l04e,
+  'IMG-L04-F': l04f,
+  'IMG-L04-G': l04g,
+  'IMG-L04-H': l04h,
+  'IMG-C00-O': c00o,
+  'IMG-C00-P': c00p,
+  'IMG-C00-Q': c00q,
+  'IMG-C00-R': c00r,
+  'IMG-C00-S': c00s,
+  'IMG-C00-T': c00t,
+  'IMG-C00-U': c00u,
+  'IMG-C00-V': c00v,
+  'IMG-C00-W': c00w,
+  'IMG-Q00-A': q00a,
+  'IMG-Q00-B': q00b,
+  'IMG-Q00-C': q00c,
+  'IMG-Q00-D': q00d,
+  'IMG-Q00-E': q00e,
+  'IMG-Q00-G': q00g,
+  'IMG-E03-D': e03d,
+  'IMG-L04-I': l04i,
+  'IMG-C00-X': c00x,
+  'IMG-C00-Y': c00y,
+  'IMG-Q00-H': q00h,
+  'IMG-Q00-TOP': q00hero,
+  'IMG-S00-G': s00g,
   'IMG-S02-A': s02a,
   'IMG-S02-B': s02b,
   'IMG-S02-C': s02c,
@@ -286,7 +345,6 @@ export const MEDIA: Record<string, ImageMetadata> = {
   'IMG-C00-K': c00k,
   'IMG-C00-L': c00l,
   'IMG-C00-M': c00m,
-  'IMG-C00-N': c00n,
   'IMG-L00-A': l00a,
   'IMG-L00-B': l00b,
   'IMG-L00-C': l00c,

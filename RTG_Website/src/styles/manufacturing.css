@@ -1,0 +1,71 @@
+/* Contract manufacturing (C-00) only: every rule hangs off a row id from
+   c-00.mdx, because .mfg is shared with Total Quality Management.
+   Photos are never cropped: each keeps its own shape, and each row's column
+   split is set so they come out about as tall as the text beside them. */
+#c-fitting h3:first-child{margin-top:0}
+:is(#c-fabrication,#c-fitting,#c-review,#c-fleet,#c-welding,#c-testing,#c-delivery) .frow-media .frow-plate{
+  width:100%;height:auto;max-height:none;aspect-ratio:var(--imgslot-ratio)}
+:is(#c-fabrication,#c-fitting,#c-review,#c-fleet,#c-welding,#c-testing,#c-delivery) .prose > :last-child,
+:is(#c-fabrication,#c-fitting,#c-review,#c-fleet,#c-welding,#c-testing,#c-delivery) .prose > :last-child > :last-child{margin-bottom:0}
+
+/* Winch over a pair: the pair's columns follow the two shapes, so their
+   heights match. */
+#c-fitting .frow-media{display:grid;grid-template-columns:minmax(0,766fr) minmax(0,563fr);gap:20px}
+#c-welding .frow-media{display:grid;grid-template-columns:minmax(0,481fr) minmax(0,691fr);gap:20px}
+:is(#c-fitting,#c-welding) .frow-plate:first-child{grid-column:1 / -1}
+
+@media (min-width:901px){
+  :is(#c-fabrication,#c-fitting,#c-review,#c-fleet,#c-welding,#c-testing,#c-delivery) .frow-media{align-self:center}
+}
+/* One text size for every row; only the column split differs, found by
+   measuring, so the text fills its column and ends level with its photos. */
+@media (min-width:1200px){
+  :is(#c-fabrication,#c-fitting,#c-review,#c-fleet,#c-welding,#c-testing,#c-delivery) .frow-copy :is(h2,p,ul){max-width:none}
+  :is(#c-fabrication,#c-fitting,#c-review,#c-fleet,#c-welding,#c-testing,#c-delivery) .prose :is(p,li),
+  #c-delivery + .sec .prose.lists :is(p,ul,li){font-size:18px}
+  /* The table runs longer than its photo: tighter rows close the difference. */
+  #c-fleet .prose .tscroll table :is(th,td){padding-block:6px}
+}
+@media (min-width:1200px) and (max-width:1359px){
+  #c-fabrication .frow-grid{grid-template-columns:minmax(0,41fr) minmax(0,59fr)}
+  #c-fitting .frow-grid{grid-template-columns:minmax(0,65fr) minmax(0,35fr)}
+  #c-review .frow-grid{grid-template-columns:minmax(0,64fr) minmax(0,36fr)}
+  #c-fleet .frow-grid{grid-template-columns:minmax(0,55fr) minmax(0,45fr)}
+  #c-welding .frow-grid{grid-template-columns:minmax(0,60fr) minmax(0,40fr)}
+  #c-testing .frow-grid{grid-template-columns:minmax(0,71fr) minmax(0,29fr)}
+  #c-delivery .frow-grid{grid-template-columns:minmax(0,41fr) minmax(0,59fr)}
+}
+@media (min-width:1360px) and (max-width:1499px){
+  #c-fabrication .frow-grid{grid-template-columns:minmax(0,45fr) minmax(0,55fr)}
+  #c-fitting .frow-grid{grid-template-columns:minmax(0,66fr) minmax(0,34fr)}
+  #c-review .frow-grid{grid-template-columns:minmax(0,66fr) minmax(0,34fr)}
+  #c-fleet .frow-grid{grid-template-columns:minmax(0,52fr) minmax(0,48fr)}
+  #c-welding .frow-grid{grid-template-columns:minmax(0,63fr) minmax(0,37fr)}
+  #c-testing .frow-grid{grid-template-columns:minmax(0,71fr) minmax(0,29fr)}
+  #c-delivery .frow-grid{grid-template-columns:minmax(0,52fr) minmax(0,48fr)}
+}
+@media (min-width:1500px){
+  #c-fabrication .frow-grid{grid-template-columns:minmax(0,45fr) minmax(0,55fr)}
+  #c-fitting .frow-grid{grid-template-columns:minmax(0,67fr) minmax(0,33fr)}
+  #c-review .frow-grid{grid-template-columns:minmax(0,66fr) minmax(0,34fr)}
+  #c-fleet .frow-grid{grid-template-columns:minmax(0,52fr) minmax(0,48fr)}
+  #c-welding .frow-grid{grid-template-columns:minmax(0,63fr) minmax(0,37fr)}
+  #c-testing .frow-grid{grid-template-columns:minmax(0,71fr) minmax(0,29fr)}
+  #c-delivery .frow-grid{grid-template-columns:minmax(0,41fr) minmax(0,59fr)}
+}
+/* Narrower: no split balances, so text first, then its photos in one row of
+   equal height (width follows each photo's shape). */
+@media (max-width:1199px){
+  :is(#c-fabrication,#c-fitting,#c-review,#c-fleet,#c-welding,#c-testing,#c-delivery) .frow-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (min-width:601px) and (max-width:1199px){
+  :is(#c-fabrication,#c-fitting,#c-review,#c-fleet,#c-welding,#c-testing,#c-delivery) .frow-media{display:flex;flex-direction:row;align-items:flex-start;align-self:stretch}
+  :is(#c-fabrication,#c-fitting,#c-review,#c-fleet,#c-welding,#c-testing,#c-delivery) .frow-media .frow-plate{flex:calc(var(--imgslot-ratio)) 1 0;min-width:0;width:auto}
+  :is(#c-fabrication,#c-fitting,#c-review,#c-fleet,#c-welding,#c-testing,#c-delivery) .frow-media .frow-plate:only-child{flex:0 1 560px}
+  #c-fleet .frow-media .frow-plate:only-child{flex-basis:440px}
+}
+/* The collage is unreadable squeezed beside the wide strip: stack these two. */
+@media (min-width:601px) and (max-width:1199px){
+  #c-fabrication .frow-media{flex-direction:column;align-items:center}
+  #c-fabrication .frow-media .frow-plate{flex:none;width:min(100%,560px)}
+}

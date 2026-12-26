@@ -41,6 +41,7 @@ import Skeleton from '@components/blocks/Skeleton.astro';
 import PageEnding from '@components/blocks/PageEnding.astro';
 import { mdxComponents } from '@lib/mdx';
 import '../../styles/lifecycle.css';
+import '../../styles/sectors.css';
 
 interface Props {
   page: PageMeta;
@@ -120,14 +121,18 @@ const jsonLdPage =
     </Section>
   )}
   {hasBody(entry) && !isIntro(entry) && (
-    <FeatureRow media={tallSlot}>
+    <FeatureRow id={page.id === 'S-00' ? 'sectors-intro' : undefined} media={tallSlot}>
       <Prose>
         <Content components={mdxComponents} />
       </Prose>
     </FeatureRow>
   )}
 
-  {!sideList && <MediaBand items={data.media.slice(1)} captions={false} tone="default" />}
+  {!sideList && (
+    <div class="lc-photos">
+      <MediaBand items={data.media.slice(1)} captions={false} tone="default" />
+    </div>
+  )}
 
   {sideList && (
     <div class="lc-rows">

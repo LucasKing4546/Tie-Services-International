@@ -20,16 +20,18 @@ const media = read('data/media.ts');
 const q00 = read('content/pages/q-00.mdx');
 
 assert.equal([...c00.matchAll(/^ {4}- label: /gm)].length, 1, 'C-00: one heading button');
-// J and K went with the verification block to Total Quality Management (Q-00).
-// F and G gave way to N.
-for (const letter of 'ABCDEHIJKLMN') {
+// J and K went with the verification block to Total Quality Management (Q-00),
+// T and U (certificates) too. H, P, V and Y are left out of the layout
+// (docs/layout-fix-plan.md); F, G and N are no longer in the deck.
+for (const letter of 'ABCDEIJKLMOQRSWX') {
   const [id, page] = 'JK'.includes(letter) ? ['Q-00', q00] : ['C-00', c00];
   const ref = `IMG-C00-${letter}`;
   assert.equal(page.split(ref).length - 1, 1, `${id}: ${ref} must appear once`);
   assert.ok(media.includes(`'${ref}':`), `${ref} is not in media.ts`);
 }
+assert.ok(!/IMG-C00-[TU]\b/.test(c00), 'C-00: certificates are on Total Quality Management');
 for (const [id, text] of [['C-00', c00], ['C-06', c06], ['C-09', c09]]) {
-  assert.ok(!/150 Te|400 bar/.test(text), `${id}: use <Fig>, not the figure`);
+  assert.ok(!/\b50 Te\b|500 bar/.test(text), `${id}: use <Fig>, not the figure`);
 }
 assert.ok(c06.includes('returned or archived'), 'C-06: documents are returned or archived');
 // Remove this line in the same edit that closes the Gap.

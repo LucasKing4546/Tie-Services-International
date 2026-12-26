@@ -2,8 +2,8 @@
 /**
  * The Sector template — S-01…S-06. The market the buyer identifies with;
  * P1 in the workbook. Composition, from the Canva deck: heading and intro over
- * one photograph -> the body's two headed lists in two columns -> the other
- * photographs, uncaptioned -> the equipment finder, pre-selected to the
+ * one photograph -> the body's two headed lists, each beside one of the other
+ * two photographs, sides alternating (styles/sectors.css) -> the equipment finder, pre-selected to the
  * sector's applications -> the figures strip. No intro buttons and no closing
  * contact section (docs/sectors-restructure.md).
  */
@@ -11,14 +11,16 @@ import { render } from 'astro:content';
 import type { PageMeta } from '@data/pages';
 import type { PageEntry } from '@lib/blocks';
 import { hasBody } from '@lib/content';
+import { mediaFor } from '@data/media';
 import Base from '@layouts/Base.astro';
 import PageHero from '@components/blocks/PageHero.astro';
 import Section from '@components/blocks/Section.astro';
 import Prose from '@components/blocks/Prose.astro';
-import MediaBand from '@components/blocks/MediaBand.astro';
+import ImageSlot from '@components/blocks/ImageSlot.astro';
 import EquipmentFinder from '@components/blocks/EquipmentFinder.astro';
 import PageEnding from '@components/blocks/PageEnding.astro';
 import { mdxComponents } from '@lib/mdx';
+import '../../styles/sectors.css';
 
 interface Props {
   page: PageMeta;
@@ -28,6 +30,11 @@ interface Props {
 const { page, entry } = Astro.props;
 const { data } = entry;
 const { Content } = await render(entry);
+
+// The first photo's shape decides how much of its row it takes (sectors.css).
+const lead = mediaFor(data.media[0]?.ref);
+const ratio = lead ? lead.width / lead.height : 4 / 3;
+const shape = ratio > 2 ? 'wide' : ratio < 1.15 ? 'square' : undefined;
 ---
 
 <Base pageId={page.id}>
@@ -38,15 +45,16 @@ const { Content } = await render(entry);
     updated={data.updated}
   />
 
-  {hasBody(entry) && (
-    <Section>
-      <Prose class="lists">
-        <Content components={mdxComponents} />
-      </Prose>
-    </Section>
-  )}
-
-  <MediaBand items={data.media} captions={false} />
+  <section class="sec" id="sector-rows" data-shape={shape}>
+    <div class="wrap">
+      {hasBody(entry) && (
+        <Prose class="lists">
+          <Content components={mdxComponents} />
+        </Prose>
+      )}
+      {data.media.map((m) => <ImageSlot ref={m.ref} brief={m.brief} class="fu" />)}
+    </div>
+  </section>
 
   <EquipmentFinder apps={data.finderApps} />
 

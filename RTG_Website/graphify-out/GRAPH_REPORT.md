@@ -1,17 +1,17 @@
-# Graph Report - RTG_Website  (2026-12-13)
+# Graph Report - RTG_Website  (2026-12-26)
 
 ## Corpus Check
-- 197 files · ~6,743,553 words
+- 199 files · ~5,937,263 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 14 file(s) not represented in the graph (top: .css 11, (none) 1, .xml 1)
+- Unclassified: 15 file(s) not represented in the graph (top: .css 12, (none) 1, .xml 1)
 
 ## Summary
-- 1395 nodes · 1887 edges · 190 communities (93 shown, 97 thin omitted)
+- 1448 nodes · 1941 edges · 192 communities (92 shown, 100 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 56 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `02d7bc10`
+- Built from commit: `797aae4f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -33,7 +33,7 @@
 - audit-seo.mjs
 - motion.ts
 - check-proof.mjs
-- scripts
+- Agents
 - audit-protection.mjs
 - build-equipment.mjs
 - ref_node_path
@@ -53,9 +53,8 @@
 - s-03.mdx
 - s-05.mdx
 - Task E: equipment pages restructure (decisions, 2026-11-30)
-- dependencies
+- Plan: apply "Website Ver 1" (Canva) to the site
 - Task C: Manufacturing, implementation plan and texts (2026-12-03)
-- devDependencies
 - Task A: About, implementation plan and texts (2026-12-05)
 - Q-00 text (deck page 8)
 - Page text (deck page 2)
@@ -71,7 +70,10 @@
 - Task S: implementation plan (2026-11-30, approved 2026-11-30)
 - Commissioning, warranty and vessel lifecycle support
 - l-05.mdx
+- src_assets_equipment_e03_e
+- src_assets_manufacturing_c00_n
 - TemplateName
+- src_assets_sectors_s01_b
 - s-00.mdx
 - C-00 `/contract-manufacturing/`
 - Task Y: remove the Shipyards section (decisions and plan, 2026-12-05)
@@ -212,19 +214,19 @@
 ## Import Cycles
 - None detected.
 
-## Communities (190 total, 97 thin omitted)
+## Communities (192 total, 100 thin omitted)
 
 ### Community 0 - "blocks.ts"
 Cohesion: 0.07
-Nodes (57): ref_astro_content, trail, common, string, photo, tiles, uprights, wides (+49 more)
+Nodes (57): ref_astro_content, src_assets_logos_dnv_bv, trail, common, string, photo, uprights, wides (+49 more)
 
 ### Community 1 - "cta"
 Cohesion: 0.18
 Nodes (11): Audit: About, Contact, Forms, Legal, 404 (14 pages), Critical, High, Low, Medium, High, Done on 2026-11-03, 1. Findings that shape the plan (+3 more)
 
 ### Community 2 - "media.ts"
-Cohesion: 0.02
-Nodes (113): src_assets_about_a01_a, src_assets_about_a01_b, src_assets_about_a01_c, src_assets_about_a01_d, src_assets_designs_10_te_cable_tensioner_a, src_assets_designs_10_te_cable_tensioner_b, src_assets_designs_ds01_a, src_assets_designs_ds01_b (+105 more)
+Cohesion: 0.01
+Nodes (139): src_assets_about_a01_a, src_assets_about_a01_b, src_assets_about_a01_c, src_assets_about_a01_d, src_assets_designs_10_te_cable_tensioner_a, src_assets_designs_10_te_cable_tensioner_b, src_assets_designs_ds01_a, src_assets_designs_ds01_b (+131 more)
 
 ### Community 3 - "Contract manufacturing audit (C-00 to C-09), review only"
 Cohesion: 0.22
@@ -239,12 +241,12 @@ Cohesion: 0.07
 Nodes (25): 2. The workflow — follow this for every feature and every page, 3. Stack and conventions, 4. The 14 templates, 5. Known gaps — do not paper over these, 6. What must never be published, 7. Design system, 8. Tone of voice, 9.1 How the site actually takes real content (+17 more)
 
 ### Community 6 - "package.json"
-Cohesion: 0.15
-Nodes (12): description, name, private, type, version, astro, @astrojs/check, @fontsource/jetbrains-mono (+4 more)
+Cohesion: 0.06
+Nodes (35): dependencies, astro, @astrojs/mdx, @astrojs/sitemap, @fontsource/jetbrains-mono, @fontsource-variable/archivo, @fontsource-variable/inter, description (+27 more)
 
 ### Community 7 - "About.astro"
 Cohesion: 0.07
-Nodes (34): ref_astro_assets, src_assets_equipment_e00_deck_spread, rows, photo, photo, slides, PATHS, clients (+26 more)
+Nodes (35): ref_astro_assets, src_assets_equipment_e00_deck_spread, tiles, rows, photo, photo, slides, PATHS (+27 more)
 
 ### Community 8 - "RTG design language"
 Cohesion: 0.10
@@ -282,9 +284,9 @@ Nodes (15): Baseline (passes), Critical, Design-system audit: shared tokens, CSS
 Cohesion: 0.13
 Nodes (13): ref_node_child_process, about, c00, certificates, files, footer, groups, home (+5 more)
 
-### Community 18 - "scripts"
-Cohesion: 0.17
-Nodes (12): scripts, audit, audit:protection, audit:seo, build, check, dev, equipment (+4 more)
+### Community 18 - "Agents"
+Cohesion: 0.18
+Nodes (10): A. Visual check, Agents, B. Canva spelling, C. Project notes, Canva Ver 1: remaining work, split between agents, D. Fixes, E. Review, Order (+2 more)
 
 ### Community 19 - "audit-protection.mjs"
 Cohesion: 0.25
@@ -300,7 +302,7 @@ Nodes (9): ref_node_path, ref_node_url, ref_sharp, outDir, root, SKIP, EXIF, roo
 
 ### Community 22 - "c-00.mdx"
 Cohesion: 0.10
-Nodes (19): Approvals, Build to print: your technical package, delivered complete, Cutting, class welding and marine coating, Documented, certified and ready to install, Engineering review before steel is cut, EU manufacture, Functional, dynamic and static proof testing, Getting started (+11 more)
+Nodes (19): Approvals, Build to print: your technical package, delivered complete, Cutting, class welding and marine coating, Documented, certified and ready to install, Engineering review before steel is cut, EU manufacture, Functional, dynamic and static proof load testing, Getting started (+11 more)
 
 ### Community 23 - "Task P: Proof restructure (decisions, 2026-12-05)"
 Cohesion: 0.17
@@ -308,7 +310,7 @@ Nodes (11): About (added after the other chat has built and committed it), For t
 
 ### Community 24 - "q-00.mdx"
 Cohesion: 0.22
-Nodes (8): Audited management systems and marine class, FAT bench and metrology, Five mandatory hold and witness points, Functional, dynamic and static proof testing, Independent quality control and organisation, Manufacturing record book, NDT, full-load FAT and an audit-ready record book, Non-destructive testing
+Nodes (8): Audited management systems and marine class, FAT bench and metrology, Five mandatory hold and witness points, Functional, dynamic and static proof load testing, Independent quality control and organisation, NDT, full-load FAT and an audit-ready quality record book, Non-destructive testing, Quality record book
 
 ### Community 25 - "Task A: About restructure (decisions, 2026-12-05)"
 Cohesion: 0.33
@@ -326,17 +328,13 @@ Nodes (4): Control of IPR: your design remains your intellectual property, What 
 Cohesion: 0.17
 Nodes (11): Build order, Elsewhere, For the planner, Layout, Machine pages, Pages and addresses, Photos, Search (+3 more)
 
-### Community 42 - "dependencies"
-Cohesion: 0.29
-Nodes (7): dependencies, astro, @astrojs/mdx, @astrojs/sitemap, @fontsource/jetbrains-mono, @fontsource-variable/archivo, @fontsource-variable/inter
+### Community 42 - "Plan: apply "Website Ver 1" (Canva) to the site"
+Cohesion: 0.20
+Nodes (9): Decisions (site owner, 2026-12-26), Later decisions (2026-12-26), Layout, Leave alone, Photos not matched to anything on the site, Plan: apply "Website Ver 1" (Canva) to the site, Spelling and consistency (fixed on the site; the user fixes Canva), Steps (+1 more)
 
 ### Community 44 - "Task C: Manufacturing, implementation plan and texts (2026-12-03)"
 Cohesion: 0.22
 Nodes (8): Accepted unless you say otherwise, Answers (2026-12-05), Layout of C-00, Photo alt text [C], Photo trims, Search texts [C], Task C: Manufacturing, implementation plan and texts (2026-12-03), Workbook changes
-
-### Community 45 - "devDependencies"
-Cohesion: 0.50
-Nodes (4): devDependencies, @astrojs/check, typescript, xlsx
 
 ### Community 46 - "Task A: About, implementation plan and texts (2026-12-05)"
 Cohesion: 0.29
@@ -512,7 +510,7 @@ Nodes (6): A. Needs RTG / owner decision (content, rights, figures), B. Broken o
 
 ### Community 129 - "site.js"
 Cohesion: 0.11
-Nodes (17): pagesDir, pagesTs, unfinished, ref_astro_config, @astrojs/mdx, @astrojs/sitemap, about, media (+9 more)
+Nodes (18): pagesDir, pagesTs, unfinished, ref_astro_config, @astrojs/mdx, @astrojs/sitemap, about, media (+10 more)
 
 ### Community 131 - "Audit: equipment / winches (E-02 to E-06, Product template)"
 Cohesion: 0.29
@@ -531,8 +529,8 @@ Cohesion: 0.46
 Nodes (7): Commit 1: design data, machine pages, finder links, designSlug(), designPage(), designHref(), designNumber(), designPageId(), formatLoad()
 
 ### Community 138 - "Handoff: site restructure from the new Canva deck, state at 2026-11-30"
-Cohesion: 0.17
-Nodes (11): Handoff: site restructure from the new Canva deck, state at 2026-11-30, How the user wants to work, Reading Canva and the photos, Repo and tooling, Section A: built 2026-12-05, Section C: built 2026-12-05, Section E: built 2026-11-30, Section L: built 2026-12-03 (+3 more)
+Cohesion: 0.15
+Nodes (12): Canva "Ver 1" pass: applied 2026-12-26, Handoff: site restructure from the new Canva deck, state at 2026-11-30, How the user wants to work, Reading Canva and the photos, Repo and tooling, Section A: built 2026-12-05, Section C: built 2026-12-05, Section E: built 2026-11-30 (+4 more)
 
 ### Community 139 - "Task S: sector pages restructure (decisions, 2026-11-30)"
 Cohesion: 0.25
@@ -587,9 +585,9 @@ Cohesion: 0.19
 Nodes (11): ref_node_assert_strict, ref_node_fs, mdx, media, read(), boxes, [c00, c06, c09], media (+3 more)
 
 ## Knowledge Gaps
-- **687 isolated node(s):** `pagesDir`, `pagesTs`, `unfinished`, `{ chromium }`, `assert` (+682 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 998 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **97 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **704 isolated node(s):** `pagesDir`, `pagesTs`, `unfinished`, `{ chromium }`, `assert` (+699 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1048 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **100 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -597,14 +595,14 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `TemplateName` connect `TemplateName` to `blocks.ts`?**
   _High betweenness centrality (0.053) - this node is a cross-community bridge._
 - **Why does `Steps (2 to 4 must land together or the build breaks)` connect `Task E: implementation plan (2026-11-30, approved by the user 2026-11-30)` to `cta`, `build.py`, `Task S: implementation plan (2026-11-30, approved 2026-11-30)`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+  _High betweenness centrality (0.045) - this node is a cross-community bridge._
 - **Why does `Build order, each step checked` connect `TemplateName` to `Task C: Manufacturing, implementation plan and texts (2026-12-03)`?**
-  _High betweenness centrality (0.023) - this node is a cross-community bridge._
+  _High betweenness centrality (0.029) - this node is a cross-community bridge._
 - **What connects `pagesDir`, `pagesTs`, `unfinished` to the rest of the system?**
-  _687 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _704 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `blocks.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.06680512287988924 - nodes in this community are weakly interconnected._
 - **Should `media.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.017391304347826087 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.014184397163120567 - nodes in this community are weakly interconnected._
 - **Should `build.py` be split into smaller, more focused modules?**
   _Cohesion score 0.08505747126436781 - nodes in this community are weakly interconnected._

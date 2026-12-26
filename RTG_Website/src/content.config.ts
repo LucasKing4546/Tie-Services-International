@@ -45,7 +45,7 @@ const imgBrief = z.object({
   ratio: z.string().optional(),
   /** Background removed; FeatureRow lets it fill the section's height. */
   cutout: z.boolean().optional(),
-  /** Hero only: CSS object-position, e.g. '50% 22%'. */
+  /** Hero and MediaBand: CSS object-position, e.g. '50% 22%'. */
   position: z.string().regex(/^\d{1,3}% \d{1,3}%$/, 'position like "50% 22%"').optional(),
 });
 

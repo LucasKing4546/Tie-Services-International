@@ -972,7 +972,7 @@
       "file_type": "code",
       "norm_label": "orientationof()",
       "source_file": "src/data/media.ts",
-      "source_location": "L326"
+      "source_location": "L378"
     },
     {
       "id": "scripts_build_equipment_driveof",
@@ -1368,7 +1368,7 @@
       "file_type": "code",
       "norm_label": "mediafor()",
       "source_file": "src/data/media.ts",
-      "source_location": "L312"
+      "source_location": "L364"
     },
     {
       "id": "src_lib_equipment_designtags",
@@ -1744,7 +1744,7 @@
       "file_type": "code",
       "norm_label": "photo",
       "source_file": "src/components/blocks/ImageSlot.astro",
-      "source_location": "L39"
+      "source_location": "L41"
     },
     {
       "id": "src_components_blocks_indexrows",
@@ -1767,17 +1767,6 @@
       "norm_label": "mediaband.astro",
       "source_file": "src/components/blocks/MediaBand.astro",
       "source_location": "L1"
-    },
-    {
-      "id": "src_components_blocks_mediaband_tiles",
-      "label": "tiles",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "blocks.ts",
-      "file_type": "code",
-      "norm_label": "tiles",
-      "source_file": "src/components/blocks/MediaBand.astro",
-      "source_location": "L31"
     },
     {
       "id": "src_components_blocks_mediaband_uprights",
@@ -5248,6 +5237,17 @@
       "source_location": "L31"
     },
     {
+      "id": "src_data_site_proof",
+      "label": "PROOF",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "site.js",
+      "file_type": "code",
+      "norm_label": "proof",
+      "source_file": "src/data/site.js",
+      "source_location": "L92"
+    },
+    {
       "id": "src_data_site_proof_display",
       "label": "PROOF_DISPLAY",
       "_origin": "ast",
@@ -5647,6 +5647,18 @@
       "source_location": "L1"
     },
     {
+      "id": "docs_handoff_restructure_canva_ver_1_pass_applied_2026_12_26",
+      "label": "Canva \"Ver 1\" pass: applied 2026-12-26",
+      "_origin": "ast",
+      "community": 138,
+      "community_name": "Handoff: site restructure from the new Canva deck, state at 2026-11-30",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "canva \"ver 1\" pass: applied 2026-12-26",
+      "source_file": "docs/HANDOFF-restructure.md",
+      "source_location": "L90"
+    },
+    {
       "id": "docs_handoff_restructure_handoff_site_restructure_from_the_new_canva_deck_state_at_2026_11_30",
       "label": "Handoff: site restructure from the new Canva deck, state at 2026-11-30",
       "_origin": "ast",
@@ -5680,7 +5692,7 @@
       "node_kind": "heading",
       "norm_label": "reading canva and the photos",
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L89"
+      "source_location": "L107"
     },
     {
       "id": "docs_handoff_restructure_repo_and_tooling",
@@ -5692,7 +5704,7 @@
       "node_kind": "heading",
       "norm_label": "repo and tooling",
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L109"
+      "source_location": "L127"
     },
     {
       "id": "docs_handoff_restructure_section_a_built_2026_12_05",
@@ -5704,7 +5716,7 @@
       "node_kind": "heading",
       "norm_label": "section a: built 2026-12-05",
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L72"
+      "source_location": "L73"
     },
     {
       "id": "docs_handoff_restructure_section_c_built_2026_12_05",
@@ -5716,7 +5728,7 @@
       "node_kind": "heading",
       "norm_label": "section c: built 2026-12-05",
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L65"
+      "source_location": "L66"
     },
     {
       "id": "docs_handoff_restructure_section_e_built_2026_11_30",
@@ -5740,7 +5752,7 @@
       "node_kind": "heading",
       "norm_label": "section l: built 2026-12-03",
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L58"
+      "source_location": "L59"
     },
     {
       "id": "docs_handoff_restructure_section_s_where_it_stands",
@@ -5764,7 +5776,7 @@
       "node_kind": "heading",
       "norm_label": "task p (proof dissolution): built 2026-12-05",
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L78"
+      "source_location": "L79"
     },
     {
       "id": "docs_handoff_restructure_the_job",
@@ -6554,7 +6566,7 @@
       "file_type": "document",
       "frontmatter": {
         "pageId": "L-01",
-        "lede": "Sound components are reused; controls, instrumentation, brakes and hydraulics are upgraded during the rebuild.",
+        "lede": "Serviceable components are reused; controls, instrumentation, brakes and hydraulics are upgraded during the rebuild.",
         "draft": false,
         "hero": {
           "media": {
@@ -6643,136 +6655,136 @@
       "source_location": "L1"
     },
     {
-      "id": "package_scripts",
-      "label": "scripts",
+      "id": "docs_canva_v1_remaining",
+      "label": "canva-v1-remaining.md",
       "_origin": "ast",
       "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "scripts",
-      "source_file": "package.json",
-      "source_location": "L7"
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "canva-v1-remaining.md",
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L1"
     },
     {
-      "id": "package_scripts_audit",
-      "label": "audit",
+      "id": "docs_canva_v1_remaining_a_visual_check",
+      "label": "A. Visual check",
       "_origin": "ast",
       "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "audit",
-      "source_file": "package.json",
-      "source_location": "L18"
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "a. visual check",
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L31"
     },
     {
-      "id": "package_scripts_audit_protection",
-      "label": "audit:protection",
+      "id": "docs_canva_v1_remaining_agents",
+      "label": "Agents",
       "_origin": "ast",
       "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "audit:protection",
-      "source_file": "package.json",
-      "source_location": "L16"
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "agents",
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L21"
     },
     {
-      "id": "package_scripts_audit_seo",
-      "label": "audit:seo",
+      "id": "docs_canva_v1_remaining_b_canva_spelling",
+      "label": "B. Canva spelling",
       "_origin": "ast",
       "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "audit:seo",
-      "source_file": "package.json",
-      "source_location": "L15"
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "b. canva spelling",
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L37"
     },
     {
-      "id": "package_scripts_build",
-      "label": "build",
+      "id": "docs_canva_v1_remaining_c_project_notes",
+      "label": "C. Project notes",
       "_origin": "ast",
       "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "build",
-      "source_file": "package.json",
-      "source_location": "L9"
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "c. project notes",
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L46"
     },
     {
-      "id": "package_scripts_check",
-      "label": "check",
+      "id": "docs_canva_v1_remaining_canva_ver_1_remaining_work_split_between_agents",
+      "label": "Canva Ver 1: remaining work, split between agents",
       "_origin": "ast",
       "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "check",
-      "source_file": "package.json",
-      "source_location": "L11"
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "canva ver 1: remaining work, split between agents",
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L1"
     },
     {
-      "id": "package_scripts_dev",
-      "label": "dev",
+      "id": "docs_canva_v1_remaining_d_fixes",
+      "label": "D. Fixes",
       "_origin": "ast",
       "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "dev",
-      "source_file": "package.json",
-      "source_location": "L8"
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "d. fixes",
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L52"
     },
     {
-      "id": "package_scripts_equipment",
-      "label": "equipment",
+      "id": "docs_canva_v1_remaining_e_review",
+      "label": "E. Review",
       "_origin": "ast",
       "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "equipment",
-      "source_file": "package.json",
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "e. review",
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L56"
+    },
+    {
+      "id": "docs_canva_v1_remaining_order",
+      "label": "Order",
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "order",
+      "source_file": "docs/canva-v1-remaining.md",
       "source_location": "L14"
     },
     {
-      "id": "package_scripts_pagemap",
-      "label": "pagemap",
+      "id": "docs_canva_v1_remaining_rules_for_every_agent",
+      "label": "Rules for every agent",
       "_origin": "ast",
       "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "pagemap",
-      "source_file": "package.json",
-      "source_location": "L13"
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "rules for every agent",
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L6"
     },
     {
-      "id": "package_scripts_preview",
-      "label": "preview",
+      "id": "docs_canva_v1_remaining_tell_the_owner_at_the_end",
+      "label": "Tell the owner at the end",
       "_origin": "ast",
       "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "preview",
-      "source_file": "package.json",
-      "source_location": "L10"
-    },
-    {
-      "id": "package_scripts_strip_exif",
-      "label": "strip-exif",
-      "_origin": "ast",
-      "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "strip-exif",
-      "source_file": "package.json",
-      "source_location": "L17"
-    },
-    {
-      "id": "package_scripts_test",
-      "label": "test",
-      "_origin": "ast",
-      "community": 18,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "test",
-      "source_file": "package.json",
-      "source_location": "L12"
+      "community_name": "Agents",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "tell the owner at the end",
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L60"
     },
     {
       "id": "scripts_audit_protection",
@@ -7540,7 +7552,7 @@
       "file_type": "code",
       "norm_label": "media",
       "source_file": "src/data/media.ts",
-      "source_location": "L196"
+      "source_location": "L222"
     },
     {
       "id": "scripts_build_equipment",
@@ -7877,7 +7889,7 @@
       "node_kind": "heading",
       "norm_label": "approvals",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L178"
+      "source_location": "L197"
     },
     {
       "id": "src_content_pages_c_00_build_to_print_your_technical_package_delivered_complete",
@@ -7901,7 +7913,7 @@
       "node_kind": "heading",
       "norm_label": "cutting, class welding and marine coating",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L120"
+      "source_location": "L131"
     },
     {
       "id": "src_content_pages_c_00_documented_certified_and_ready_to_install",
@@ -7913,7 +7925,7 @@
       "node_kind": "heading",
       "norm_label": "documented, certified and ready to install",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L161"
+      "source_location": "L172"
     },
     {
       "id": "src_content_pages_c_00_engineering_review_before_steel_is_cut",
@@ -7925,7 +7937,7 @@
       "node_kind": "heading",
       "norm_label": "engineering review before steel is cut",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L79"
+      "source_location": "L85"
     },
     {
       "id": "src_content_pages_c_00_eu_manufacture",
@@ -7937,19 +7949,19 @@
       "node_kind": "heading",
       "norm_label": "eu manufacture",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L186"
+      "source_location": "L205"
     },
     {
-      "id": "src_content_pages_c_00_functional_dynamic_and_static_proof_testing",
-      "label": "Functional, dynamic and static proof testing",
+      "id": "src_content_pages_c_00_functional_dynamic_and_static_proof_load_testing",
+      "label": "Functional, dynamic and static proof load testing",
       "_origin": "ast",
       "community": 22,
       "community_name": "c-00.mdx",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "functional, dynamic and static proof testing",
+      "norm_label": "functional, dynamic and static proof load testing",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L149"
+      "source_location": "L160"
     },
     {
       "id": "src_content_pages_c_00_getting_started",
@@ -7961,7 +7973,7 @@
       "node_kind": "heading",
       "norm_label": "getting started",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L190"
+      "source_location": "L209"
     },
     {
       "id": "src_content_pages_c_00_in_house_cnc_boring_milling_and_turning_fleet",
@@ -7973,17 +7985,17 @@
       "node_kind": "heading",
       "norm_label": "in-house cnc boring, milling and turning fleet",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L99"
+      "source_location": "L110"
     },
     {
-      "id": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multi_disciplined_team",
-      "label": "In-house turn-key project capability and multi-disciplined team",
+      "id": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multidisciplinary_team",
+      "label": "In-house turn-key project capability and multidisciplinary team",
       "_origin": "ast",
       "community": 22,
       "community_name": "c-00.mdx",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "in-house turn-key project capability and multi-disciplined team",
+      "norm_label": "in-house turn-key project capability and multidisciplinary team",
       "source_file": "src/content/pages/c-00.mdx",
       "source_location": "L30"
     },
@@ -8069,7 +8081,7 @@
       "node_kind": "heading",
       "norm_label": "step a, plate prep: cutting, rolling and bevelling",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L122"
+      "source_location": "L133"
     },
     {
       "id": "src_content_pages_c_00_step_b_joining_dnv_and_en_iso_3834_2_welding",
@@ -8081,7 +8093,7 @@
       "node_kind": "heading",
       "norm_label": "step b, joining: dnv and en iso 3834-2 welding",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L129"
+      "source_location": "L140"
     },
     {
       "id": "src_content_pages_c_00_step_c_protection_in_house_blasting_and_coating",
@@ -8093,7 +8105,7 @@
       "node_kind": "heading",
       "norm_label": "step c, protection: in-house blasting and coating",
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L136"
+      "source_location": "L147"
     },
     {
       "id": "docs_proof_restructure",
@@ -8253,8 +8265,8 @@
         "proofBar": false,
         "hero": {
           "media": {
-            "ref": "IMG-C00-A",
-            "brief": "Newly painted white winch in the workshop: a sheave on a pivoting arm, a guide frame and a drum, under an overhead crane."
+            "ref": "IMG-Q00-TOP",
+            "brief": "Two caged winch units and a white crane on a snow-dusted deck."
           }
         }
       },
@@ -8285,7 +8297,7 @@
       "node_kind": "heading",
       "norm_label": "fat bench and metrology",
       "source_file": "src/content/pages/q-00.mdx",
-      "source_location": "L134"
+      "source_location": "L138"
     },
     {
       "id": "src_content_pages_q_00_five_mandatory_hold_and_witness_points",
@@ -8300,14 +8312,14 @@
       "source_location": "L69"
     },
     {
-      "id": "src_content_pages_q_00_functional_dynamic_and_static_proof_testing",
-      "label": "Functional, dynamic and static proof testing",
+      "id": "src_content_pages_q_00_functional_dynamic_and_static_proof_load_testing",
+      "label": "Functional, dynamic and static proof load testing",
       "_origin": "ast",
       "community": 24,
       "community_name": "q-00.mdx",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "functional, dynamic and static proof testing",
+      "norm_label": "functional, dynamic and static proof load testing",
       "source_file": "src/content/pages/q-00.mdx",
       "source_location": "L83"
     },
@@ -8324,28 +8336,16 @@
       "source_location": "L51"
     },
     {
-      "id": "src_content_pages_q_00_manufacturing_record_book",
-      "label": "Manufacturing record book",
+      "id": "src_content_pages_q_00_ndt_full_load_fat_and_an_audit_ready_quality_record_book",
+      "label": "NDT, full-load FAT and an audit-ready quality record book",
       "_origin": "ast",
       "community": 24,
       "community_name": "q-00.mdx",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "manufacturing record book",
+      "norm_label": "ndt, full-load fat and an audit-ready quality record book",
       "source_file": "src/content/pages/q-00.mdx",
-      "source_location": "L141"
-    },
-    {
-      "id": "src_content_pages_q_00_ndt_full_load_fat_and_an_audit_ready_record_book",
-      "label": "NDT, full-load FAT and an audit-ready record book",
-      "_origin": "ast",
-      "community": 24,
-      "community_name": "q-00.mdx",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "ndt, full-load fat and an audit-ready record book",
-      "source_file": "src/content/pages/q-00.mdx",
-      "source_location": "L123"
+      "source_location": "L127"
     },
     {
       "id": "src_content_pages_q_00_non_destructive_testing",
@@ -8357,7 +8357,19 @@
       "node_kind": "heading",
       "norm_label": "non-destructive testing",
       "source_file": "src/content/pages/q-00.mdx",
-      "source_location": "L127"
+      "source_location": "L131"
+    },
+    {
+      "id": "src_content_pages_q_00_quality_record_book",
+      "label": "Quality record book",
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "q-00.mdx",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "quality record book",
+      "source_file": "src/content/pages/q-00.mdx",
+      "source_location": "L145"
     },
     {
       "id": "docs_about_restructure",
@@ -8565,17 +8577,17 @@
         "hero": {
           "media": {
             "ref": "IMG-E01-A",
-            "brief": "Large grey drum winch with spooling gear and a control cabinet."
+            "brief": "Large grey winch drum in an open frame with a spooling gear beam and control box."
           }
         },
         "media": [
           {
             "ref": "IMG-E01-B",
-            "brief": "White framed drum winch with spooling gear."
+            "brief": "Grey winch enclosed in a white lifting frame in a workshop."
           },
           {
             "ref": "IMG-E01-C",
-            "brief": "White winch in a mesh-guarded frame with a control cabinet on top."
+            "brief": "Several framed winches lined up on the workshop floor."
           },
           {
             "ref": "IMG-E01-D",
@@ -8583,16 +8595,16 @@
           },
           {
             "ref": "IMG-E01-E",
-            "brief": "Dark blue framed winch with a wire-filled grooved drum and a sheave on top."
+            "brief": "Blue hydraulic power unit and blue winch package on a test bed."
           },
           {
             "ref": "IMG-E01-F",
-            "brief": "Large cream cable reel on a steel support frame in a workshop."
+            "brief": "Rear view of a grey framed winch with its drive fittings."
           }
         ],
         "stats": [
           {
-            "value": "240 kg \u2013 48 t",
+            "value": "240 kg \u2013 50 Te",
             "label": "Working load limit"
           },
           {
@@ -8600,10 +8612,7 @@
             "label": "Drive options"
           },
           {
-            "value": "DNV and BV"
-          },
-          {
-            "value": "150 Te",
+            "value": "50 Te",
             "label": "In-house load testing"
           }
         ],
@@ -8624,7 +8633,7 @@
       "node_kind": "heading",
       "norm_label": "how we build it",
       "source_file": "src/content/pages/e-01.mdx",
-      "source_location": "L39"
+      "source_location": "L38"
     },
     {
       "id": "src_content_pages_e_01_what_we_build",
@@ -8636,7 +8645,7 @@
       "node_kind": "heading",
       "norm_label": "what we build",
       "source_file": "src/content/pages/e-01.mdx",
-      "source_location": "L31"
+      "source_location": "L30"
     },
     {
       "id": "src_content_pages_s_02",
@@ -8647,22 +8656,22 @@
       "file_type": "document",
       "frontmatter": {
         "pageId": "S-02",
-        "lede": "Survey vessels run ROVs, towed sensors and geotechnical tools around the clock. Handling equipment must keep working through long survey windows in open water.",
+        "lede": "Survey vessels operate ROVs, towed sensors and geotechnical tools around the clock. Handling equipment must deliver reliable performance throughout extended offshore survey campaigns.",
         "draft": false,
         "hero": {
           "media": {
             "ref": "IMG-S02-A",
-            "brief": "Two green framed winches side by side in a workshop."
+            "brief": "Two green caged units, a winch and its power unit, in a workshop."
           }
         },
         "media": [
           {
             "ref": "IMG-S02-B",
-            "brief": "Dark blue framed winch with a grooved drum and a sheave mounted on top."
+            "brief": "Blue hydraulic power unit and blue winch package on a test bed."
           },
           {
             "ref": "IMG-S02-C",
-            "brief": "A-frame lowering a yellow lattice frame over the side of a vessel in grey weather."
+            "brief": "A-frame lowering a yellow frame over a vessel stern in grey weather."
           }
         ],
         "finderApps": [
@@ -8860,13 +8869,13 @@
             "pageId": "L-01",
             "title": "Refurbishment and upgrade",
             "meta": "1.1",
-            "blurb": "Sound components reused; controls, instrumentation, brakes and hydraulics upgraded during the rebuild."
+            "blurb": "Serviceable components reused; controls, instrumentation, brakes and hydraulics upgraded during the rebuild."
           },
           {
             "pageId": "L-02",
             "title": "Decision guide",
             "meta": "1.2",
-            "blurb": "Six factors that decide whether deck machinery is worth rebuilding."
+            "blurb": "Six factors that decide whether deck machinery is worth refurbishment."
           },
           {
             "pageId": "L-03",
@@ -8884,7 +8893,7 @@
             "pageId": "L-05",
             "title": "Condition assessment",
             "meta": "1.5",
-            "blurb": "Strip, measure and NDT; a written report with costed options."
+            "blurb": "Disassemble, measure and NDT; a written report with costed options."
           }
         ],
         "proofBar": true
@@ -8914,7 +8923,7 @@
         "media": [
           {
             "ref": "IMG-S06-B",
-            "brief": "Beige skid-mounted winch system with a mesh guard and control cabinet, a person in high-visibility clothing beside it."
+            "brief": "Beige skid-mounted winch system with a mesh guard and control cabinet."
           },
           {
             "ref": "IMG-S06-C",
@@ -9057,7 +9066,7 @@
           },
           {
             "ref": "IMG-E02-D",
-            "brief": "White curved guide on a pedestal beside the rail of a red-hulled vessel."
+            "brief": "White folding boom with hydraulic cylinders on a red base, outdoors."
           }
         ],
         "stats": [
@@ -9069,11 +9078,8 @@
             "label": "Configurations"
           },
           {
-            "value": "400 bar",
-            "label": "Hydraulic pressure testing"
-          },
-          {
-            "value": "DNV and BV"
+            "value": "500 bar",
+            "label": "Hydrostatic pressure testing"
           }
         ],
         "finderRange": "lars"
@@ -9093,7 +9099,7 @@
       "node_kind": "heading",
       "norm_label": "how we build it",
       "source_file": "src/content/pages/e-02.mdx",
-      "source_location": "L34"
+      "source_location": "L33"
     },
     {
       "id": "src_content_pages_e_02_what_we_build",
@@ -9105,7 +9111,7 @@
       "node_kind": "heading",
       "norm_label": "what we build",
       "source_file": "src/content/pages/e-02.mdx",
-      "source_location": "L26"
+      "source_location": "L25"
     },
     {
       "id": "src_content_pages_s_01",
@@ -9121,21 +9127,17 @@
         "hero": {
           "media": {
             "ref": "IMG-S01-A",
-            "brief": "Red framed winch with spooling gear across the front of the drum."
+            "brief": "Red framed winch with spooling gear."
           }
         },
         "media": [
           {
-            "ref": "IMG-S01-B",
-            "brief": "White launch and recovery frame with hydraulic cylinders, mounted on a test base in a yard."
-          },
-          {
             "ref": "IMG-S01-C",
-            "brief": "Close view of winch drums and sheaves inside a cream steel frame."
+            "brief": "Close view of a beige winch with its spooling gear and drive."
           },
           {
             "ref": "IMG-S01-D",
-            "brief": "Row of grey framed winches on a workshop floor."
+            "brief": "Row of white framed winches in a workshop."
           }
         ],
         "finderApps": [
@@ -9158,7 +9160,7 @@
       "node_kind": "heading",
       "norm_label": "key requirements",
       "source_file": "src/content/pages/s-01.mdx",
-      "source_location": "L26"
+      "source_location": "L24"
     },
     {
       "id": "src_content_pages_s_01_what_we_supply",
@@ -9170,7 +9172,7 @@
       "node_kind": "heading",
       "norm_label": "what we supply",
       "source_file": "src/content/pages/s-01.mdx",
-      "source_location": "L19"
+      "source_location": "L17"
     },
     {
       "id": "src_content_pages_s_04",
@@ -9186,17 +9188,17 @@
         "hero": {
           "media": {
             "ref": "IMG-S04-A",
-            "brief": "Dark blue two-track cable tensioner in a workshop."
+            "brief": "Blue two-track tensioner with its upper track raised."
           }
         },
         "media": [
           {
             "ref": "IMG-S04-B",
-            "brief": "Six labelled photographs: winches; hydraulic power units; seismic handling systems; A-frames, cranes and lifting; pipe and cable laying systems; cable storage and cable spoolers."
+            "brief": "Blue two-track tensioner gripping a pipe."
           },
           {
             "ref": "IMG-S04-C",
-            "brief": "Dark blue skid-mounted tensioner unit with guarded frame and control cabinet."
+            "brief": "Blue tensioner frame with hydraulic pipework and a steel tank."
           }
         ],
         "finderApps": [
@@ -9356,13 +9358,13 @@
         "hero": {
           "media": {
             "ref": "IMG-S03-A",
-            "brief": "Large drum winch in a protective steel frame outside a workshop."
+            "brief": "White winch drum in a lifting frame."
           }
         },
         "media": [
           {
             "ref": "IMG-S03-B",
-            "brief": "White framed reel wound with yellow cable in a workshop."
+            "brief": "White twin reel with black and orange cable on a vessel deck."
           },
           {
             "ref": "IMG-S03-C",
@@ -9778,7 +9780,7 @@
       "file_type": "document",
       "frontmatter": {
         "pageId": "X-01",
-        "lede": "We reply to enquiries within one working day.",
+        "lede": "We have the system for your application, call today. We reply to enquiries within one working day.",
         "draft": false,
         "cards": [
           {
@@ -9812,7 +9814,7 @@
             "name": "Romica Engineering Ltd",
             "country": "UK",
             "addressLines": [
-              "19 Albion Street",
+              "18/19 Albion Street",
               "Hull, East Yorkshire",
               "HU1 3TG"
             ]
@@ -9833,81 +9835,124 @@
       "source_location": "L1"
     },
     {
-      "id": "package_dependencies",
-      "label": "dependencies",
+      "id": "docs_canva_v1_plan",
+      "label": "canva-v1-plan.md",
       "_origin": "ast",
       "community": 42,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "dependencies",
-      "source_file": "package.json",
+      "community_name": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "canva-v1-plan.md",
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_canva_v1_plan_decisions_site_owner_2026_12_26",
+      "label": "Decisions (site owner, 2026-12-26)",
+      "_origin": "ast",
+      "community": 42,
+      "community_name": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "decisions (site owner, 2026-12-26)",
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L13"
+    },
+    {
+      "id": "docs_canva_v1_plan_later_decisions_2026_12_26",
+      "label": "Later decisions (2026-12-26)",
+      "_origin": "ast",
+      "community": 42,
+      "community_name": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "later decisions (2026-12-26)",
+      "source_file": "docs/canva-v1-plan.md",
       "source_location": "L20"
     },
     {
-      "id": "package_dependencies_astro",
-      "label": "astro",
+      "id": "docs_canva_v1_plan_layout",
+      "label": "Layout",
       "_origin": "ast",
       "community": 42,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "astro",
-      "source_file": "package.json",
+      "community_name": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "layout",
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L48"
+    },
+    {
+      "id": "docs_canva_v1_plan_leave_alone",
+      "label": "Leave alone",
+      "_origin": "ast",
+      "community": 42,
+      "community_name": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "leave alone",
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L93"
+    },
+    {
+      "id": "docs_canva_v1_plan_photos_not_matched_to_anything_on_the_site",
+      "label": "Photos not matched to anything on the site",
+      "_origin": "ast",
+      "community": 42,
+      "community_name": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "photos not matched to anything on the site",
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L52"
+    },
+    {
+      "id": "docs_canva_v1_plan_plan_apply_website_ver_1_canva_to_the_site",
+      "label": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "_origin": "ast",
+      "community": 42,
+      "community_name": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "plan: apply \"website ver 1\" (canva) to the site",
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_canva_v1_plan_spelling_and_consistency_fixed_on_the_site_the_user_fixes_canva",
+      "label": "Spelling and consistency (fixed on the site; the user fixes Canva)",
+      "_origin": "ast",
+      "community": 42,
+      "community_name": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "spelling and consistency (fixed on the site; the user fixes canva)",
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L70"
+    },
+    {
+      "id": "docs_canva_v1_plan_steps",
+      "label": "Steps",
+      "_origin": "ast",
+      "community": 42,
+      "community_name": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "steps",
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L81"
+    },
+    {
+      "id": "docs_canva_v1_plan_text_changes_by_page_site_deck",
+      "label": "Text changes by page (site \u2192 deck)",
+      "_origin": "ast",
+      "community": 42,
+      "community_name": "Plan: apply \"Website Ver 1\" (Canva) to the site",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "text changes by page (site \u2192 deck)",
+      "source_file": "docs/canva-v1-plan.md",
       "source_location": "L26"
-    },
-    {
-      "id": "package_dependencies_astrojs_mdx",
-      "label": "@astrojs/mdx",
-      "_origin": "ast",
-      "community": 42,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "@astrojs/mdx",
-      "source_file": "package.json",
-      "source_location": "L21"
-    },
-    {
-      "id": "package_dependencies_astrojs_sitemap",
-      "label": "@astrojs/sitemap",
-      "_origin": "ast",
-      "community": 42,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "@astrojs/sitemap",
-      "source_file": "package.json",
-      "source_location": "L22"
-    },
-    {
-      "id": "package_dependencies_fontsource_jetbrains_mono",
-      "label": "@fontsource/jetbrains-mono",
-      "_origin": "ast",
-      "community": 42,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "@fontsource/jetbrains-mono",
-      "source_file": "package.json",
-      "source_location": "L25"
-    },
-    {
-      "id": "package_dependencies_fontsource_variable_archivo",
-      "label": "@fontsource-variable/archivo",
-      "_origin": "ast",
-      "community": 42,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "@fontsource-variable/archivo",
-      "source_file": "package.json",
-      "source_location": "L23"
-    },
-    {
-      "id": "package_dependencies_fontsource_variable_inter",
-      "label": "@fontsource-variable/inter",
-      "_origin": "ast",
-      "community": 42,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "@fontsource-variable/inter",
-      "source_file": "package.json",
-      "source_location": "L24"
     },
     {
       "id": "research_rtg_website_rtg_website_assets_js_rtg",
@@ -10027,50 +10072,6 @@
       "norm_label": "workbook changes",
       "source_file": "docs/manufacturing-plan.md",
       "source_location": "L72"
-    },
-    {
-      "id": "package_devdependencies",
-      "label": "devDependencies",
-      "_origin": "ast",
-      "community": 45,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "devdependencies",
-      "source_file": "package.json",
-      "source_location": "L28"
-    },
-    {
-      "id": "package_devdependencies_astrojs_check",
-      "label": "@astrojs/check",
-      "_origin": "ast",
-      "community": 45,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "@astrojs/check",
-      "source_file": "package.json",
-      "source_location": "L29"
-    },
-    {
-      "id": "package_devdependencies_typescript",
-      "label": "typescript",
-      "_origin": "ast",
-      "community": 45,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "typescript",
-      "source_file": "package.json",
-      "source_location": "L30"
-    },
-    {
-      "id": "package_devdependencies_xlsx",
-      "label": "xlsx",
-      "_origin": "ast",
-      "community": 45,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "xlsx",
-      "source_file": "package.json",
-      "source_location": "L31"
     },
     {
       "id": "docs_about_plan",
@@ -10406,7 +10407,7 @@
       "node_kind": "heading",
       "norm_label": "2. the workflow \u2014 follow this for every feature and every page",
       "source_file": "CLAUDE.md",
-      "source_location": "L90"
+      "source_location": "L97"
     },
     {
       "id": "claude_3_stack_and_conventions",
@@ -10418,7 +10419,7 @@
       "node_kind": "heading",
       "norm_label": "3. stack and conventions",
       "source_file": "CLAUDE.md",
-      "source_location": "L147"
+      "source_location": "L154"
     },
     {
       "id": "claude_4_the_14_templates",
@@ -10430,7 +10431,7 @@
       "node_kind": "heading",
       "norm_label": "4. the 14 templates",
       "source_file": "CLAUDE.md",
-      "source_location": "L239"
+      "source_location": "L246"
     },
     {
       "id": "claude_5_known_gaps_do_not_paper_over_these",
@@ -10442,7 +10443,7 @@
       "node_kind": "heading",
       "norm_label": "5. known gaps \u2014 do not paper over these",
       "source_file": "CLAUDE.md",
-      "source_location": "L268"
+      "source_location": "L275"
     },
     {
       "id": "claude_6_what_must_never_be_published",
@@ -10454,7 +10455,7 @@
       "node_kind": "heading",
       "norm_label": "6. what must never be published",
       "source_file": "CLAUDE.md",
-      "source_location": "L331"
+      "source_location": "L338"
     },
     {
       "id": "claude_7_design_system",
@@ -10466,7 +10467,7 @@
       "node_kind": "heading",
       "norm_label": "7. design system",
       "source_file": "CLAUDE.md",
-      "source_location": "L350"
+      "source_location": "L364"
     },
     {
       "id": "claude_8_tone_of_voice",
@@ -10478,7 +10479,7 @@
       "node_kind": "heading",
       "norm_label": "8. tone of voice",
       "source_file": "CLAUDE.md",
-      "source_location": "L422"
+      "source_location": "L436"
     },
     {
       "id": "claude_9_1_how_the_site_actually_takes_real_content",
@@ -10490,7 +10491,7 @@
       "node_kind": "heading",
       "norm_label": "9.1 how the site actually takes real content",
       "source_file": "CLAUDE.md",
-      "source_location": "L446"
+      "source_location": "L460"
     },
     {
       "id": "claude_9_2_steps_per_page",
@@ -10502,7 +10503,7 @@
       "node_kind": "heading",
       "norm_label": "9.2 steps, per page",
       "source_file": "CLAUDE.md",
-      "source_location": "L489"
+      "source_location": "L503"
     },
     {
       "id": "claude_9_3_current_intake",
@@ -10514,7 +10515,7 @@
       "node_kind": "heading",
       "norm_label": "9.3 current intake",
       "source_file": "CLAUDE.md",
-      "source_location": "L509"
+      "source_location": "L523"
     },
     {
       "id": "claude_9_bringing_in_a_content_drop_photography_copy_specs",
@@ -10526,7 +10527,7 @@
       "node_kind": "heading",
       "norm_label": "9. bringing in a content drop (photography, copy, specs)",
       "source_file": "CLAUDE.md",
-      "source_location": "L439"
+      "source_location": "L453"
     },
     {
       "id": "claude_commands",
@@ -10538,7 +10539,7 @@
       "node_kind": "heading",
       "norm_label": "commands",
       "source_file": "CLAUDE.md",
-      "source_location": "L224"
+      "source_location": "L231"
     },
     {
       "id": "claude_definition_of_done_for_any_page_or_template",
@@ -10550,7 +10551,7 @@
       "node_kind": "heading",
       "norm_label": "definition of done for any page or template",
       "source_file": "CLAUDE.md",
-      "source_location": "L135"
+      "source_location": "L142"
     },
     {
       "id": "claude_directory_map",
@@ -10562,7 +10563,7 @@
       "node_kind": "heading",
       "norm_label": "directory map",
       "source_file": "CLAUDE.md",
-      "source_location": "L157"
+      "source_location": "L164"
     },
     {
       "id": "claude_graphify",
@@ -10574,7 +10575,7 @@
       "node_kind": "heading",
       "norm_label": "graphify",
       "source_file": "CLAUDE.md",
-      "source_location": "L518"
+      "source_location": "L532"
     },
     {
       "id": "claude_rtg_website_project_guide_for_claude_code",
@@ -10598,7 +10599,7 @@
       "node_kind": "heading",
       "norm_label": "rules",
       "source_file": "CLAUDE.md",
-      "source_location": "L214"
+      "source_location": "L221"
     },
     {
       "id": "claude_step_1_research_the_best_approach_first",
@@ -10610,7 +10611,7 @@
       "node_kind": "heading",
       "norm_label": "step 1 \u2014 research the best approach first",
       "source_file": "CLAUDE.md",
-      "source_location": "L94"
+      "source_location": "L101"
     },
     {
       "id": "claude_step_2_implement_and_review_with_feature_dev",
@@ -10622,7 +10623,7 @@
       "node_kind": "heading",
       "norm_label": "step 2 \u2014 implement and review with `/feature-dev`",
       "source_file": "CLAUDE.md",
-      "source_location": "L115"
+      "source_location": "L122"
     },
     {
       "id": "readme",
@@ -10797,13 +10798,13 @@
       "file_type": "document",
       "frontmatter": {
         "pageId": "E-00",
-        "lede": "{designs} standard designs, by application, working load and cable capacity, as the starting point for your machine.",
+        "lede": "Over 90 standard designs with datasheets, by application, working load and cable capacity, as the starting point for selecting the correct equipment for your requirements.",
         "draft": false,
         "cards": [
           {
             "pageId": "E-01",
             "blurb": "Geotechnical, survey, seismic, ROV and umbilical, mooring and utility.",
-            "meta": "240 kg to 48 t WLL",
+            "meta": "240 kg to 50 Te WLL",
             "ref": "IMG-E00-A"
           },
           {
@@ -10815,25 +10816,25 @@
           {
             "pageId": "E-03",
             "blurb": "Knuckle boom, telescopic and utility cranes, and davits.",
-            "meta": "To specification",
+            "meta": "5 to 40 Te WLL, to specification",
             "ref": "IMG-E00-C"
           },
           {
             "pageId": "E-04",
-            "blurb": "Cable and pipe tensioners.",
-            "meta": "5 to 20 Te",
+            "blurb": "Tensioners that hold cable and pipe at steady tension during lay and recovery, protecting the product from damage.",
+            "meta": "5 to 20 Te WLL",
             "ref": "IMG-E04-A"
           },
           {
             "pageId": "E-05",
-            "blurb": "Hydraulic power units built and flushed to a defined cleanliness class.",
+            "blurb": "Hydraulic power units built and flushed to a predefined cleanliness class, with a built-in, in-line contamination monitor.",
             "meta": "Flushed to NAS 1638",
             "ref": "IMG-E00-D"
           },
           {
             "pageId": "E-06",
             "blurb": "Self-contained spreads for chartered vessels.",
-            "meta": "Mobilise in days",
+            "meta": "Rapid mobilisation",
             "ref": "IMG-E06-B"
           }
         ],
@@ -10853,30 +10854,26 @@
       "file_type": "document",
       "frontmatter": {
         "pageId": "E-03",
-        "lede": "Deck cranes and davits for cargo, tool and boat handling, built and tested alongside the rest of the deck spread.",
+        "lede": "Deck cranes and davits for cargo, tool and vessel handling, built and tested alongside the rest of the deck spread.",
         "draft": false,
         "hero": {
           "media": {
             "ref": "IMG-E03-A",
-            "brief": "White deck crane with a winch on a pedestal base in a workshop."
+            "brief": "White A-frame over the stern of a vessel at sea."
           }
         },
         "media": [
           {
             "ref": "IMG-E03-B",
-            "brief": "Close view of a white crane jib end with a sheave and orange cable."
+            "brief": "Underside of a white crane slew ring with hoses, sheave and red hook block."
           },
           {
             "ref": "IMG-E03-C",
-            "brief": "Winches, reels, cranes and an A-frame on a vessel&#x27;s afterdeck at sea."
+            "brief": "White crane boom with a sheave and work light on a vessel at sea."
           },
           {
             "ref": "IMG-E03-D",
-            "brief": "White boom with two hydraulic cylinders, mounted outdoors under a blue sky."
-          },
-          {
-            "ref": "IMG-E03-E",
-            "brief": "Close view of a white winch drum wound with orange cable, with spooling gear."
+            "brief": "White davit crane with an orange cable winch on a pedestal base."
           }
         ],
         "stats": [
@@ -10890,10 +10887,10 @@
           },
           {
             "value": "Davits",
-            "label": "Boat and tool handling"
+            "label": "Vessel and tool handling"
           },
           {
-            "value": "150 Te",
+            "value": "50 Te",
             "label": "In-house load testing"
           }
         ]
@@ -10913,7 +10910,7 @@
       "node_kind": "heading",
       "norm_label": "how we build it",
       "source_file": "src/content/pages/e-03.mdx",
-      "source_location": "L36"
+      "source_location": "L34"
     },
     {
       "id": "src_content_pages_e_03_what_we_build",
@@ -10925,7 +10922,7 @@
       "node_kind": "heading",
       "norm_label": "what we build",
       "source_file": "src/content/pages/e-03.mdx",
-      "source_location": "L29"
+      "source_location": "L27"
     },
     {
       "id": "src_content_pages_e_04",
@@ -10941,17 +10938,17 @@
         "hero": {
           "media": {
             "ref": "IMG-E04-A",
-            "brief": "Dark blue two-track tensioner gripping a pipe in a workshop."
+            "brief": "Blue two-track tensioner gripping a pipe, in a workshop."
           }
         },
         "media": [
           {
             "ref": "IMG-E04-B",
-            "brief": "Long dark blue framed skid with hydraulic equipment in a workshop."
+            "brief": "Blue tensioner frame with hydraulic pipework and a steel tank."
           },
           {
             "ref": "IMG-E04-C",
-            "brief": "Dark blue two-track tensioner with guide rollers in a workshop."
+            "brief": "Blue two-track tensioner with its upper track raised."
           }
         ],
         "stats": [
@@ -10967,7 +10964,7 @@
             "label": "Duties"
           },
           {
-            "value": "150 Te",
+            "value": "50 Te",
             "label": "In-house load testing"
           }
         ],
@@ -11022,15 +11019,15 @@
         "media": [
           {
             "ref": "IMG-E05-B",
-            "brief": "Cream framed power unit with two upright motors and hydraulic hoses."
+            "brief": "Blue hydraulic power unit with a control panel in an open frame."
           },
           {
             "ref": "IMG-E05-C",
-            "brief": "Blue power unit enclosed in a mesh-guarded frame."
+            "brief": "Blue caged hydraulic power unit."
           },
           {
             "ref": "IMG-E05-D",
-            "brief": "Cream power unit with two electric motors, gauges and hydraulic pumps."
+            "brief": "Red two-tier hydraulic power unit with mesh guards."
           },
           {
             "ref": "IMG-E05-E",
@@ -11046,7 +11043,7 @@
             "value": "NAS 1638"
           },
           {
-            "value": "400 bar"
+            "value": "500 bar"
           },
           {
             "value": "In-house"
@@ -11108,6 +11105,14 @@
           {
             "ref": "IMG-E06-B",
             "brief": "Large reels of dark cable inside an open container, lit at night."
+          },
+          {
+            "ref": "IMG-E06-C",
+            "brief": "Two large reels and guide sheaves installed inside a container."
+          },
+          {
+            "ref": "IMG-E02-B",
+            "brief": "Blue skid-mounted launch and recovery system with a folding frame and winch."
           }
         ],
         "stats": [
@@ -11116,14 +11121,12 @@
             "label": "Winch, LARS, HPU and control"
           },
           {
-            "value": "Days"
+            "value": "Quick to deploy",
+            "label": "Designed for rapid mobilisation"
           },
           {
             "value": "Tested",
             "label": "As a complete spread"
-          },
-          {
-            "value": "DNV and BV"
           }
         ]
       },
@@ -11142,7 +11145,7 @@
       "node_kind": "heading",
       "norm_label": "how we build it",
       "source_file": "src/content/pages/e-06.mdx",
-      "source_location": "L28"
+      "source_location": "L32"
     },
     {
       "id": "src_content_pages_e_06_what_we_build",
@@ -11154,7 +11157,7 @@
       "node_kind": "heading",
       "norm_label": "what we build",
       "source_file": "src/content/pages/e-06.mdx",
-      "source_location": "L21"
+      "source_location": "L25"
     },
     {
       "id": "scripts_check_finder",
@@ -11299,7 +11302,7 @@
       "node_kind": "heading",
       "norm_label": "the three buyer routes (avatars)",
       "source_file": "CLAUDE.md",
-      "source_location": "L77"
+      "source_location": "L84"
     },
     {
       "id": "docs_equipment_plan_findings_that_shape_the_plan",
@@ -11671,6 +11674,83 @@
       "source_location": "L1"
     },
     {
+      "id": "package_dependencies",
+      "label": "dependencies",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "dependencies",
+      "source_file": "package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "package_dependencies_astro",
+      "label": "astro",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "astro",
+      "source_file": "package.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "package_dependencies_astrojs_mdx",
+      "label": "@astrojs/mdx",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "@astrojs/mdx",
+      "source_file": "package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "package_dependencies_astrojs_sitemap",
+      "label": "@astrojs/sitemap",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "@astrojs/sitemap",
+      "source_file": "package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "package_dependencies_fontsource_jetbrains_mono",
+      "label": "@fontsource/jetbrains-mono",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "@fontsource/jetbrains-mono",
+      "source_file": "package.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "package_dependencies_fontsource_variable_archivo",
+      "label": "@fontsource-variable/archivo",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "@fontsource-variable/archivo",
+      "source_file": "package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "package_dependencies_fontsource_variable_inter",
+      "label": "@fontsource-variable/inter",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "@fontsource-variable/inter",
+      "source_file": "package.json",
+      "source_location": "L24"
+    },
+    {
       "id": "package_description",
       "label": "description",
       "_origin": "ast",
@@ -11680,6 +11760,50 @@
       "norm_label": "description",
       "source_file": "package.json",
       "source_location": "L6"
+    },
+    {
+      "id": "package_devdependencies",
+      "label": "devDependencies",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "devdependencies",
+      "source_file": "package.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "package_devdependencies_astrojs_check",
+      "label": "@astrojs/check",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "@astrojs/check",
+      "source_file": "package.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "package_devdependencies_typescript",
+      "label": "typescript",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "typescript",
+      "source_file": "package.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "package_devdependencies_xlsx",
+      "label": "xlsx",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "xlsx",
+      "source_file": "package.json",
+      "source_location": "L31"
     },
     {
       "id": "package_name",
@@ -11702,6 +11826,138 @@
       "norm_label": "private",
       "source_file": "package.json",
       "source_location": "L4"
+    },
+    {
+      "id": "package_scripts",
+      "label": "scripts",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "scripts",
+      "source_file": "package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "package_scripts_audit",
+      "label": "audit",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "audit",
+      "source_file": "package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "package_scripts_audit_protection",
+      "label": "audit:protection",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "audit:protection",
+      "source_file": "package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "package_scripts_audit_seo",
+      "label": "audit:seo",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "audit:seo",
+      "source_file": "package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "package_scripts_build",
+      "label": "build",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "build",
+      "source_file": "package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "package_scripts_check",
+      "label": "check",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "check",
+      "source_file": "package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "package_scripts_dev",
+      "label": "dev",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "dev",
+      "source_file": "package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "package_scripts_equipment",
+      "label": "equipment",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "equipment",
+      "source_file": "package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "package_scripts_pagemap",
+      "label": "pagemap",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "pagemap",
+      "source_file": "package.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "package_scripts_preview",
+      "label": "preview",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "preview",
+      "source_file": "package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "package_scripts_strip_exif",
+      "label": "strip-exif",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "strip-exif",
+      "source_file": "package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "package_scripts_test",
+      "label": "test",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "package.json",
+      "file_type": "code",
+      "norm_label": "test",
+      "source_file": "package.json",
+      "source_location": "L12"
     },
     {
       "id": "package_type",
@@ -11977,7 +12233,7 @@
       "node_kind": "heading",
       "norm_label": "routing",
       "source_file": "CLAUDE.md",
-      "source_location": "L201"
+      "source_location": "L208"
     },
     {
       "id": "docs_sectors_plan",
@@ -12114,7 +12370,7 @@
           },
           {
             "title": "Witness",
-            "body": "Class witness and endorsement."
+            "body": "Class-witnessed testing and endorsement."
           },
           {
             "title": "Reissue",
@@ -12146,8 +12402,8 @@
             "items": [
               {
                 "ref": "IMG-L03-E",
-                "brief": "Freshly painted cream winch with a large spoked drum in a workshop.",
-                "ratio": "2/3"
+                "brief": "Cream winch drum wound with black cable on an A-shaped frame.",
+                "ratio": "4/3"
               },
               {
                 "ref": "IMG-L03-G",
@@ -12211,6 +12467,55 @@
             }
           ]
         },
+        "galleries": [
+          {
+            "heading": "Spares and support",
+            "items": [
+              {
+                "ref": "IMG-L04-B",
+                "brief": "Brass bush resting on its machining drawing."
+              },
+              {
+                "ref": "IMG-L04-C",
+                "brief": "Containerised winch unit in a white frame."
+              },
+              {
+                "ref": "IMG-L04-I",
+                "brief": "White containerised winch unit on a workshop floor."
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "ref": "IMG-L04-D",
+                "brief": "Blue winch on a bench test with laptop and instruments."
+              },
+              {
+                "ref": "IMG-L04-E",
+                "brief": "Engineer working at a computer in the office."
+              }
+            ]
+          },
+          {
+            "heading": "Commissioning, warranty and spare parts",
+            "items": [
+              {
+                "ref": "IMG-L04-F",
+                "brief": "Water-bag load test on a davit, with the load read-out in front."
+              },
+              {
+                "ref": "IMG-L04-G",
+                "brief": "Technician in high-visibility clothing beside a winch on a quayside.",
+                "position": "0% 50%"
+              },
+              {
+                "ref": "IMG-L04-H",
+                "brief": "Spare valves, documents and parts laid out on a packing crate."
+              }
+            ]
+          }
+        ],
         "notes": [
           {
             "heading": "Spares for RTG machines",
@@ -12222,7 +12527,7 @@
           },
           {
             "heading": "Field service",
-            "body": "Engineers available to attend the vessel."
+            "body": "Engineers available on-site and on board your vessel."
           },
           {
             "heading": "Worldwide reach",
@@ -12245,7 +12550,7 @@
       "node_kind": "heading",
       "norm_label": "commissioning and sea trials",
       "source_file": "src/content/pages/l-04.mdx",
-      "source_location": "L33"
+      "source_location": "L56"
     },
     {
       "id": "src_content_pages_l_04_commissioning_warranty_and_vessel_lifecycle_support",
@@ -12257,7 +12562,7 @@
       "node_kind": "heading",
       "norm_label": "commissioning, warranty and vessel lifecycle support",
       "source_file": "src/content/pages/l-04.mdx",
-      "source_location": "L28"
+      "source_location": "L51"
     },
     {
       "id": "src_content_pages_l_04_spare_parts_for_20_years",
@@ -12269,7 +12574,7 @@
       "node_kind": "heading",
       "norm_label": "spare parts for 20+ years",
       "source_file": "src/content/pages/l-04.mdx",
-      "source_location": "L53"
+      "source_location": "L76"
     },
     {
       "id": "src_content_pages_l_04_warranty_and_rapid_response",
@@ -12281,7 +12586,7 @@
       "node_kind": "heading",
       "norm_label": "warranty and rapid response",
       "source_file": "src/content/pages/l-04.mdx",
-      "source_location": "L43"
+      "source_location": "L66"
     },
     {
       "id": "src_content_pages_l_05",
@@ -12518,6 +12823,17 @@
       "source_location": "L1"
     },
     {
+      "id": "src_components_blocks_mediaband_tiles",
+      "label": "tiles",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "About.astro",
+      "file_type": "code",
+      "norm_label": "tiles",
+      "source_file": "src/components/blocks/MediaBand.astro",
+      "source_location": "L31"
+    },
+    {
       "id": "src_components_blocks_photolist",
       "label": "PhotoList.astro",
       "_origin": "ast",
@@ -12680,7 +12996,7 @@
       "file_type": "code",
       "norm_label": "slides",
       "source_file": "src/components/home/ThumbCarousel.astro",
-      "source_location": "L16"
+      "source_location": "L17"
     },
     {
       "id": "src_components_home_voices",
@@ -12768,7 +13084,7 @@
       "file_type": "code",
       "norm_label": "clients",
       "source_file": "src/data/about.ts",
-      "source_location": "L107"
+      "source_location": "L106"
     },
     {
       "id": "src_data_about_experience",
@@ -12812,7 +13128,7 @@
       "file_type": "code",
       "norm_label": "quotes",
       "source_file": "src/data/about.ts",
-      "source_location": "L94"
+      "source_location": "L93"
     },
     {
       "id": "src_data_about_story",
@@ -12834,7 +13150,7 @@
       "file_type": "code",
       "norm_label": "supply",
       "source_file": "src/data/about.ts",
-      "source_location": "L117"
+      "source_location": "L116"
     },
     {
       "id": "src_data_home",
@@ -12977,7 +13293,7 @@
       "file_type": "code",
       "norm_label": "timeline",
       "source_file": "src/data/home.ts",
-      "source_location": "L124"
+      "source_location": "L120"
     },
     {
       "id": "src_data_home_voices",
@@ -12988,18 +13304,7 @@
       "file_type": "code",
       "norm_label": "voices",
       "source_file": "src/data/home.ts",
-      "source_location": "L113"
-    },
-    {
-      "id": "src_data_site_proof",
-      "label": "PROOF",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "About.astro",
-      "file_type": "code",
-      "norm_label": "proof",
-      "source_file": "src/data/site.js",
-      "source_location": "L92"
+      "source_location": "L111"
     },
     {
       "id": "src_pages_index",
@@ -13189,7 +13494,7 @@
       "file_type": "document",
       "frontmatter": {
         "pageId": "S-00",
-        "lede": "Customised winches, tensioners and handling systems, designed for harsh environments and supported for the full service life.",
+        "lede": "Customised winches, tensioners and handling systems, designed for harsh environments and supported throughout their service life.",
         "draft": false,
         "proofBar": true,
         "hero": {
@@ -13212,6 +13517,10 @@
           {
             "ref": "IMG-S00-A",
             "brief": "Diagram of a marine seismic survey: a vessel at sea with sound paths reflecting from layers beneath the seabed."
+          },
+          {
+            "ref": "IMG-S00-G",
+            "brief": "Survey ship, seabed mapping, an underwater vehicle and subsea equipment."
           }
         ],
         "cards": [
@@ -13256,7 +13565,7 @@
       "node_kind": "heading",
       "norm_label": "six market sectors, one engineering and manufacturing base",
       "source_file": "src/content/pages/s-00.mdx",
-      "source_location": "L34"
+      "source_location": "L36"
     },
     {
       "id": "src_content_pages_h_02",
@@ -15527,6 +15836,18 @@
       "type": "external"
     },
     {
+      "id": "src_assets_logos_dnv_bv",
+      "label": "src_assets_logos_dnv_bv",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "blocks.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_logos_dnv_bv",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "src_styles_lifecycle",
       "label": "src_styles_lifecycle",
       "_origin": "semantic",
@@ -16811,18 +17132,6 @@
       "type": "external"
     },
     {
-      "id": "src_assets_equipment_e03_e",
-      "label": "src_assets_equipment_e03_e",
-      "_origin": "semantic",
-      "community": 2,
-      "community_name": "media.ts",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_assets_equipment_e03_e",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "src_assets_equipment_e04_a",
       "label": "src_assets_equipment_e04_a",
       "_origin": "semantic",
@@ -16951,6 +17260,18 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "src_assets_equipment_e06_b",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_equipment_e06_c",
+      "label": "src_assets_equipment_e06_c",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_equipment_e06_c",
       "source_file": "",
       "type": "external"
     },
@@ -17147,6 +17468,90 @@
       "type": "external"
     },
     {
+      "id": "src_assets_lifecycle_l04_b",
+      "label": "src_assets_lifecycle_l04_b",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_lifecycle_l04_b",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_lifecycle_l04_c",
+      "label": "src_assets_lifecycle_l04_c",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_lifecycle_l04_c",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_lifecycle_l04_d",
+      "label": "src_assets_lifecycle_l04_d",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_lifecycle_l04_d",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_lifecycle_l04_e",
+      "label": "src_assets_lifecycle_l04_e",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_lifecycle_l04_e",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_lifecycle_l04_f",
+      "label": "src_assets_lifecycle_l04_f",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_lifecycle_l04_f",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_lifecycle_l04_g",
+      "label": "src_assets_lifecycle_l04_g",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_lifecycle_l04_g",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_lifecycle_l04_h",
+      "label": "src_assets_lifecycle_l04_h",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_lifecycle_l04_h",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "src_assets_manufacturing_c00_a",
       "label": "src_assets_manufacturing_c00_a",
       "_origin": "semantic",
@@ -17303,14 +17708,182 @@
       "type": "external"
     },
     {
-      "id": "src_assets_manufacturing_c00_n",
-      "label": "src_assets_manufacturing_c00_n",
+      "id": "src_assets_manufacturing_c00_o",
+      "label": "src_assets_manufacturing_c00_o",
       "_origin": "semantic",
       "community": 2,
       "community_name": "media.ts",
       "external": true,
       "file_type": "concept",
-      "norm_label": "src_assets_manufacturing_c00_n",
+      "norm_label": "src_assets_manufacturing_c00_o",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_p",
+      "label": "src_assets_manufacturing_c00_p",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_p",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_q",
+      "label": "src_assets_manufacturing_c00_q",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_q",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_r",
+      "label": "src_assets_manufacturing_c00_r",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_r",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_s",
+      "label": "src_assets_manufacturing_c00_s",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_s",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_t",
+      "label": "src_assets_manufacturing_c00_t",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_t",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_u",
+      "label": "src_assets_manufacturing_c00_u",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_u",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_v",
+      "label": "src_assets_manufacturing_c00_v",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_v",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_w",
+      "label": "src_assets_manufacturing_c00_w",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_w",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_quality_q00_a",
+      "label": "src_assets_quality_q00_a",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_quality_q00_a",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_quality_q00_b",
+      "label": "src_assets_quality_q00_b",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_quality_q00_b",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_quality_q00_c",
+      "label": "src_assets_quality_q00_c",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_quality_q00_c",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_quality_q00_d",
+      "label": "src_assets_quality_q00_d",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_quality_q00_d",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_quality_q00_e",
+      "label": "src_assets_quality_q00_e",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_quality_q00_e",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_quality_q00_g",
+      "label": "src_assets_quality_q00_g",
+      "_origin": "semantic",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_quality_q00_g",
       "source_file": "",
       "type": "external"
     },
@@ -17371,18 +17944,6 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "src_assets_sectors_s01_a",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "src_assets_sectors_s01_b",
-      "label": "src_assets_sectors_s01_b",
-      "_origin": "semantic",
-      "community": 2,
-      "community_name": "media.ts",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_assets_sectors_s01_b",
       "source_file": "",
       "type": "external"
     },
@@ -17831,6 +18392,54 @@
       "type": "external"
     },
     {
+      "id": "src_styles_thumb_carousel",
+      "label": "src_styles_thumb_carousel",
+      "_origin": "semantic",
+      "community": 7,
+      "community_name": "About.astro",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_styles_thumb_carousel",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_equipment_e03_e",
+      "label": "src_assets_equipment_e03_e",
+      "_origin": "semantic",
+      "community": 72,
+      "community_name": "src_assets_equipment_e03_e",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_equipment_e03_e",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_n",
+      "label": "src_assets_manufacturing_c00_n",
+      "_origin": "semantic",
+      "community": 73,
+      "community_name": "src_assets_manufacturing_c00_n",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_n",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_sectors_s01_b",
+      "label": "src_assets_sectors_s01_b",
+      "_origin": "semantic",
+      "community": 77,
+      "community_name": "src_assets_sectors_s01_b",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_sectors_s01_b",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "src_assets_equipment_e04_reel_winch",
       "label": "src_assets_equipment_e04_reel_winch",
       "_origin": "semantic",
@@ -18067,6 +18676,72 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "src_styles_tokens",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_lifecycle_l04_i",
+      "label": "src_assets_lifecycle_l04_i",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_lifecycle_l04_i",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_x",
+      "label": "src_assets_manufacturing_c00_x",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_x",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_manufacturing_c00_y",
+      "label": "src_assets_manufacturing_c00_y",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_manufacturing_c00_y",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_quality_q00_h",
+      "label": "src_assets_quality_q00_h",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_quality_q00_h",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_quality_q00_hero",
+      "label": "src_assets_quality_q00_hero",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_quality_q00_hero",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_assets_sectors_s00_g",
+      "label": "src_assets_sectors_s00_g",
+      "community": 2,
+      "community_name": "media.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_assets_sectors_s00_g",
       "source_file": "",
       "type": "external"
     }
@@ -18333,7 +19008,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/home/ThumbCarousel.astro",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -20469,7 +21144,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L22",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -20481,7 +21156,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L22",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -20493,7 +21168,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L23",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -20505,7 +21180,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L24",
+      "source_location": "L26",
       "weight": 1.0
     },
     {
@@ -20517,7 +21192,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L24",
+      "source_location": "L26",
       "weight": 1.0
     },
     {
@@ -20529,7 +21204,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L24",
+      "source_location": "L26",
       "weight": 1.0
     },
     {
@@ -20541,7 +21216,31 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L25",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_hub",
+      "target": "src_data_home_equipment",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/templates/Hub.astro",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_hub",
+      "target": "src_data_home_sectors",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/templates/Hub.astro",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -20553,7 +21252,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L32",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -20565,7 +21264,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L38",
+      "source_location": "L42",
       "weight": 1.0
     },
     {
@@ -20733,7 +21432,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Product.astro",
-      "source_location": "L12",
+      "source_location": "L14",
       "weight": 1.0
     },
     {
@@ -20745,7 +21444,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Product.astro",
-      "source_location": "L13",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -20757,7 +21456,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Product.astro",
-      "source_location": "L14",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -20769,7 +21468,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Product.astro",
-      "source_location": "L23",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -23077,6 +23776,18 @@
       "weight": 1.0
     },
     {
+      "source": "src_components_home_thumbcarousel",
+      "target": "src_styles_thumb_carousel",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/home/ThumbCarousel.astro",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
       "source": "src_components_templates_about",
       "target": "src_data_pages",
       "relation": "imports_from",
@@ -24081,7 +24792,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L22",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -24093,7 +24804,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L23",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -24105,7 +24816,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L24",
+      "source_location": "L26",
       "weight": 1.0
     },
     {
@@ -24117,7 +24828,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L25",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
@@ -24129,7 +24840,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L26",
+      "source_location": "L28",
       "weight": 1.0
     },
     {
@@ -24141,7 +24852,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L27",
+      "source_location": "L29",
       "weight": 1.0
     },
     {
@@ -24153,7 +24864,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L28",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -24165,7 +24876,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L29",
+      "source_location": "L31",
       "weight": 1.0
     },
     {
@@ -24177,36 +24888,12 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L30",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_templates_hub",
-      "target": "src_components_blocks_equipmentfinder",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L31",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_templates_hub",
-      "target": "src_lib_equipment",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "src/components/templates/Hub.astro",
       "source_location": "L32",
       "weight": 1.0
     },
     {
       "source": "src_components_templates_hub",
-      "target": "src_components_blocks_featurerow",
+      "target": "src_components_home_thumbcarousel",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24218,7 +24905,7 @@
     },
     {
       "source": "src_components_templates_hub",
-      "target": "src_components_blocks_mediaband",
+      "target": "src_data_home",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24230,7 +24917,7 @@
     },
     {
       "source": "src_components_templates_hub",
-      "target": "src_components_blocks_photorows",
+      "target": "src_components_blocks_equipmentfinder",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24242,7 +24929,7 @@
     },
     {
       "source": "src_components_templates_hub",
-      "target": "src_components_blocks_skeleton",
+      "target": "src_lib_equipment",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24254,7 +24941,7 @@
     },
     {
       "source": "src_components_templates_hub",
-      "target": "src_components_blocks_pageending",
+      "target": "src_components_blocks_featurerow",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24266,7 +24953,7 @@
     },
     {
       "source": "src_components_templates_hub",
-      "target": "src_lib_mdx",
+      "target": "src_components_blocks_mediaband",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24278,7 +24965,7 @@
     },
     {
       "source": "src_components_templates_hub",
-      "target": "src_styles_lifecycle",
+      "target": "src_components_blocks_photorows",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24286,6 +24973,54 @@
       "context": "import",
       "source_file": "src/components/templates/Hub.astro",
       "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_hub",
+      "target": "src_components_blocks_skeleton",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/templates/Hub.astro",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_hub",
+      "target": "src_components_blocks_pageending",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/templates/Hub.astro",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_hub",
+      "target": "src_lib_mdx",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/templates/Hub.astro",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_hub",
+      "target": "src_styles_lifecycle",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/templates/Hub.astro",
+      "source_location": "L43",
       "weight": 1.0
     },
     {
@@ -24686,7 +25421,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_data_pages",
+      "target": "ref_astro_assets",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24698,7 +25433,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_lib_blocks",
+      "target": "src_assets_logos_dnv_bv",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24710,7 +25445,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_lib_content",
+      "target": "src_data_pages",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24722,7 +25457,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_layouts_base",
+      "target": "src_lib_blocks",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24734,7 +25469,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_components_blocks_pagehero",
+      "target": "src_lib_content",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24746,7 +25481,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_components_blocks_section",
+      "target": "src_layouts_base",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24758,7 +25493,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_components_blocks_prose",
+      "target": "src_components_blocks_pagehero",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24770,7 +25505,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_components_blocks_statsstrip",
+      "target": "src_components_blocks_section",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24782,7 +25517,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_components_blocks_mediaband",
+      "target": "src_components_blocks_prose",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24794,7 +25529,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_components_blocks_equipmentfinder",
+      "target": "src_components_blocks_statsstrip",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24806,7 +25541,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_components_blocks_pageending",
+      "target": "src_components_blocks_mediaband",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24818,7 +25553,7 @@
     },
     {
       "source": "src_components_templates_product",
-      "target": "src_lib_mdx",
+      "target": "src_components_blocks_equipmentfinder",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24826,6 +25561,30 @@
       "context": "import",
       "source_file": "src/components/templates/Product.astro",
       "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_product",
+      "target": "src_components_blocks_pageending",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/templates/Product.astro",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_product",
+      "target": "src_lib_mdx",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/templates/Product.astro",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -25226,7 +25985,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s05_c",
+      "target": "src_assets_quality_q00_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25238,7 +25997,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s06_a",
+      "target": "src_assets_quality_q00_d",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25250,7 +26009,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s06_b",
+      "target": "src_assets_quality_q00_e",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25262,7 +26021,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s06_c",
+      "target": "src_assets_quality_q00_g",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25274,7 +26033,19 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_a",
+      "target": "src_assets_equipment_e03_d",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l04_i",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25286,7 +26057,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_b",
+      "target": "src_assets_manufacturing_c00_x",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25298,7 +26069,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_c",
+      "target": "src_assets_manufacturing_c00_y",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25310,7 +26081,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_d",
+      "target": "src_assets_quality_q00_h",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25322,7 +26093,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_e",
+      "target": "src_assets_quality_q00_hero",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25334,7 +26105,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_f",
+      "target": "src_assets_sectors_s00_g",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25346,7 +26117,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_g",
+      "target": "src_assets_sectors_s00_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25358,7 +26129,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_h",
+      "target": "src_assets_sectors_s00_d",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25370,7 +26141,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_i",
+      "target": "src_assets_sectors_s00_e",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25382,7 +26153,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_j",
+      "target": "src_assets_sectors_s00_f",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25394,7 +26165,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_k",
+      "target": "src_assets_sectors_s01_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25406,7 +26177,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_l",
+      "target": "src_assets_sectors_s01_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25418,7 +26189,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_m",
+      "target": "src_assets_sectors_s01_d",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25430,7 +26201,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_manufacturing_c00_n",
+      "target": "src_assets_sectors_s02_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25442,7 +26213,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_home_home_fleet_vessel",
+      "target": "src_assets_sectors_s02_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25454,7 +26225,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e00_card_a",
+      "target": "src_assets_sectors_s02_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25466,7 +26237,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e00_card_b",
+      "target": "src_assets_sectors_s03_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25478,7 +26249,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e00_card_c",
+      "target": "src_assets_sectors_s03_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25490,7 +26261,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e00_card_d",
+      "target": "src_assets_sectors_s03_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25502,7 +26273,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e01_a",
+      "target": "src_assets_sectors_s04_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25514,7 +26285,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e01_b",
+      "target": "src_assets_sectors_s04_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25526,7 +26297,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e01_c",
+      "target": "src_assets_sectors_s04_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25538,7 +26309,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e01_d",
+      "target": "src_assets_sectors_s05_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25550,7 +26321,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e01_e",
+      "target": "src_assets_sectors_s05_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25562,7 +26333,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e01_f",
+      "target": "src_assets_sectors_s05_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25574,7 +26345,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e02_a",
+      "target": "src_assets_sectors_s06_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25586,7 +26357,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e02_b",
+      "target": "src_assets_sectors_s06_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25598,7 +26369,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e02_c",
+      "target": "src_assets_sectors_s06_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25610,19 +26381,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e02_d",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "src/data/media.ts",
-      "source_location": "L133",
-      "weight": 1.0
-    },
-    {
-      "source": "src_data_media",
-      "target": "src_assets_equipment_e03_a",
+      "target": "src_assets_manufacturing_c00_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25634,7 +26393,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e03_b",
+      "target": "src_assets_manufacturing_c00_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25646,7 +26405,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e03_c",
+      "target": "src_assets_manufacturing_c00_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25658,7 +26417,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e03_d",
+      "target": "src_assets_manufacturing_c00_d",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25670,7 +26429,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e03_e",
+      "target": "src_assets_manufacturing_c00_e",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25682,7 +26441,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e04_a",
+      "target": "src_assets_manufacturing_c00_f",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25694,7 +26453,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e04_b",
+      "target": "src_assets_manufacturing_c00_g",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25706,7 +26465,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e04_c",
+      "target": "src_assets_manufacturing_c00_h",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25718,7 +26477,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e05_a",
+      "target": "src_assets_manufacturing_c00_i",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25730,7 +26489,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e05_b",
+      "target": "src_assets_manufacturing_c00_j",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25742,7 +26501,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e05_c",
+      "target": "src_assets_manufacturing_c00_k",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25754,7 +26513,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e05_d",
+      "target": "src_assets_manufacturing_c00_l",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25766,7 +26525,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e05_e",
+      "target": "src_assets_manufacturing_c00_m",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25778,7 +26537,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e05_f",
+      "target": "src_assets_home_home_fleet_vessel",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25790,7 +26549,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e06_a",
+      "target": "src_assets_equipment_e00_card_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25802,7 +26561,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_equipment_e06_b",
+      "target": "src_assets_equipment_e00_card_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25814,7 +26573,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds01_b",
+      "target": "src_assets_equipment_e00_card_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25826,7 +26585,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds61_a",
+      "target": "src_assets_equipment_e00_card_d",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25838,7 +26597,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds38_b",
+      "target": "src_assets_equipment_e01_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25850,7 +26609,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds01_a",
+      "target": "src_assets_equipment_e01_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25862,7 +26621,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds01_c",
+      "target": "src_assets_equipment_e01_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25874,7 +26633,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds38_c",
+      "target": "src_assets_equipment_e01_d",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25886,7 +26645,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds38_a",
+      "target": "src_assets_equipment_e01_e",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25898,7 +26657,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds83_c",
+      "target": "src_assets_equipment_e01_f",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25910,7 +26669,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds83_a",
+      "target": "src_assets_equipment_e02_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25922,7 +26681,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds83_b",
+      "target": "src_assets_equipment_e02_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25934,7 +26693,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds11_a",
+      "target": "src_assets_equipment_e02_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25946,7 +26705,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds11_b",
+      "target": "src_assets_equipment_e02_d",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25958,7 +26717,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds11_c",
+      "target": "src_assets_equipment_e03_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25970,7 +26729,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds63_a",
+      "target": "src_assets_equipment_e03_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25982,7 +26741,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds63_b",
+      "target": "src_assets_equipment_e03_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25994,7 +26753,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds80_a",
+      "target": "src_assets_equipment_e04_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26006,7 +26765,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds74_a",
+      "target": "src_assets_equipment_e04_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26018,7 +26777,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds74_b",
+      "target": "src_assets_equipment_e04_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26030,7 +26789,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds74_c",
+      "target": "src_assets_equipment_e05_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26042,7 +26801,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds33_a",
+      "target": "src_assets_equipment_e05_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26054,7 +26813,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds96_a",
+      "target": "src_assets_equipment_e05_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26066,7 +26825,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds96_b",
+      "target": "src_assets_equipment_e05_d",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26078,7 +26837,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_ds96_c",
+      "target": "src_assets_equipment_e05_e",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26090,7 +26849,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_10_te_cable_tensioner_a",
+      "target": "src_assets_equipment_e05_f",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26102,7 +26861,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_designs_10_te_cable_tensioner_b",
+      "target": "src_assets_equipment_e06_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26114,7 +26873,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l00_a",
+      "target": "src_assets_equipment_e06_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26126,7 +26885,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l00_b",
+      "target": "src_assets_designs_ds01_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26138,7 +26897,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l00_c",
+      "target": "src_assets_designs_ds61_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26150,7 +26909,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l01_a",
+      "target": "src_assets_designs_ds38_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26162,7 +26921,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l01_b",
+      "target": "src_assets_designs_ds01_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26174,7 +26933,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l01_c",
+      "target": "src_assets_designs_ds01_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26186,7 +26945,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l03_a",
+      "target": "src_assets_designs_ds38_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26198,7 +26957,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l03_b",
+      "target": "src_assets_designs_ds38_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26210,7 +26969,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l03_c",
+      "target": "src_assets_designs_ds83_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26222,7 +26981,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l03_d",
+      "target": "src_assets_designs_ds83_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26234,7 +26993,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l03_e",
+      "target": "src_assets_designs_ds83_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26246,7 +27005,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l03_f",
+      "target": "src_assets_designs_ds11_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26258,7 +27017,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l03_g",
+      "target": "src_assets_designs_ds11_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26270,7 +27029,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l03_h",
+      "target": "src_assets_designs_ds11_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26282,7 +27041,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_lifecycle_l04_a",
+      "target": "src_assets_designs_ds63_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26294,7 +27053,19 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_about_a01_a",
+      "target": "src_assets_designs_ds63_b",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L190",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_designs_ds80_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26306,7 +27077,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_about_a01_b",
+      "target": "src_assets_designs_ds74_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26318,7 +27089,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_about_a01_c",
+      "target": "src_assets_designs_ds74_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26330,7 +27101,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_about_a01_d",
+      "target": "src_assets_designs_ds74_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26338,6 +27109,306 @@
       "context": "import",
       "source_file": "src/data/media.ts",
       "source_location": "L194",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_designs_ds33_a",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_designs_ds96_a",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_designs_ds96_b",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L197",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_designs_ds96_c",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_designs_10_te_cable_tensioner_a",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L199",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_designs_10_te_cable_tensioner_b",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L200",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l00_a",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L201",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l00_b",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L202",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l00_c",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L203",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l01_a",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L204",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l01_b",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L205",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l01_c",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L206",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l03_a",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L207",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l03_b",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L208",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l03_c",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L209",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l03_d",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L210",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l03_e",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L211",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l03_f",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L212",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l03_g",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L213",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l03_h",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_lifecycle_l04_a",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L215",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_about_a01_a",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L217",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_about_a01_b",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L218",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_about_a01_c",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L219",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_media",
+      "target": "src_assets_about_a01_d",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/data/media.ts",
+      "source_location": "L220",
       "weight": 1.0
     },
     {
@@ -26355,7 +27426,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s00_a",
+      "target": "src_assets_equipment_e06_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26367,7 +27438,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s00_d",
+      "target": "src_assets_lifecycle_l04_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26379,7 +27450,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s00_e",
+      "target": "src_assets_lifecycle_l04_c",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26391,7 +27462,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s00_f",
+      "target": "src_assets_lifecycle_l04_d",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26403,7 +27474,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s01_a",
+      "target": "src_assets_lifecycle_l04_e",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26415,7 +27486,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s01_b",
+      "target": "src_assets_lifecycle_l04_f",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26427,7 +27498,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s01_c",
+      "target": "src_assets_lifecycle_l04_g",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26439,7 +27510,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s01_d",
+      "target": "src_assets_lifecycle_l04_h",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26451,7 +27522,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s02_a",
+      "target": "src_assets_manufacturing_c00_o",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26463,7 +27534,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s02_b",
+      "target": "src_assets_manufacturing_c00_p",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26475,7 +27546,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s02_c",
+      "target": "src_assets_manufacturing_c00_q",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26487,7 +27558,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s03_a",
+      "target": "src_assets_manufacturing_c00_r",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26499,7 +27570,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s03_b",
+      "target": "src_assets_manufacturing_c00_s",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26511,7 +27582,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s03_c",
+      "target": "src_assets_manufacturing_c00_t",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26523,7 +27594,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s04_a",
+      "target": "src_assets_manufacturing_c00_u",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26535,7 +27606,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s04_b",
+      "target": "src_assets_manufacturing_c00_v",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26547,7 +27618,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s04_c",
+      "target": "src_assets_manufacturing_c00_w",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26559,7 +27630,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s05_a",
+      "target": "src_assets_quality_q00_a",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -26571,7 +27642,7 @@
     },
     {
       "source": "src_data_media",
-      "target": "src_assets_sectors_s05_b",
+      "target": "src_assets_quality_q00_b",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -28849,29 +29920,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L77",
-      "weight": 1.0
-    },
-    {
-      "source": "claude_2_the_workflow_follow_this_for_every_feature_and_every_page",
-      "target": "claude_step_2_implement_and_review_with_feature_dev",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "CLAUDE.md",
-      "source_location": "L115",
-      "weight": 1.0
-    },
-    {
-      "source": "claude_2_the_workflow_follow_this_for_every_feature_and_every_page",
-      "target": "claude_definition_of_done_for_any_page_or_template",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "CLAUDE.md",
-      "source_location": "L135",
+      "source_location": "L84",
       "weight": 1.0
     },
     {
@@ -28882,7 +29931,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L94",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_2_the_workflow_follow_this_for_every_feature_and_every_page",
+      "target": "claude_step_2_implement_and_review_with_feature_dev",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_2_the_workflow_follow_this_for_every_feature_and_every_page",
+      "target": "claude_definition_of_done_for_any_page_or_template",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "L142",
       "weight": 1.0
     },
     {
@@ -28893,7 +29964,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L157",
+      "source_location": "L164",
       "weight": 1.0
     },
     {
@@ -28904,7 +29975,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L201",
+      "source_location": "L208",
       "weight": 1.0
     },
     {
@@ -28915,7 +29986,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L214",
+      "source_location": "L221",
       "weight": 1.0
     },
     {
@@ -28926,7 +29997,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L224",
+      "source_location": "L231",
       "weight": 1.0
     },
     {
@@ -28937,7 +30008,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L446",
+      "source_location": "L460",
       "weight": 1.0
     },
     {
@@ -28948,7 +30019,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L489",
+      "source_location": "L503",
       "weight": 1.0
     },
     {
@@ -28959,7 +30030,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L509",
+      "source_location": "L523",
       "weight": 1.0
     },
     {
@@ -28970,7 +30041,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L147",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -28981,7 +30052,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L239",
+      "source_location": "L246",
       "weight": 1.0
     },
     {
@@ -28992,7 +30063,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L268",
+      "source_location": "L275",
       "weight": 1.0
     },
     {
@@ -29003,7 +30074,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L331",
+      "source_location": "L338",
       "weight": 1.0
     },
     {
@@ -29014,7 +30085,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L350",
+      "source_location": "L364",
       "weight": 1.0
     },
     {
@@ -29025,7 +30096,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L422",
+      "source_location": "L436",
       "weight": 1.0
     },
     {
@@ -29036,7 +30107,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L439",
+      "source_location": "L453",
       "weight": 1.0
     },
     {
@@ -29047,7 +30118,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L518",
+      "source_location": "L532",
       "weight": 1.0
     },
     {
@@ -29069,7 +30140,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": "L90",
+      "source_location": "L97",
       "weight": 1.0
     },
     {
@@ -30646,6 +31717,215 @@
       "weight": 1.0
     },
     {
+      "source": "docs_canva_v1_plan",
+      "target": "docs_canva_v1_plan_plan_apply_website_ver_1_canva_to_the_site",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_plan_plan_apply_website_ver_1_canva_to_the_site",
+      "target": "docs_canva_v1_plan_decisions_site_owner_2026_12_26",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_plan_plan_apply_website_ver_1_canva_to_the_site",
+      "target": "docs_canva_v1_plan_later_decisions_2026_12_26",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_plan_plan_apply_website_ver_1_canva_to_the_site",
+      "target": "docs_canva_v1_plan_text_changes_by_page_site_deck",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_plan_plan_apply_website_ver_1_canva_to_the_site",
+      "target": "docs_canva_v1_plan_layout",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_plan_plan_apply_website_ver_1_canva_to_the_site",
+      "target": "docs_canva_v1_plan_photos_not_matched_to_anything_on_the_site",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_plan_plan_apply_website_ver_1_canva_to_the_site",
+      "target": "docs_canva_v1_plan_spelling_and_consistency_fixed_on_the_site_the_user_fixes_canva",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_plan_plan_apply_website_ver_1_canva_to_the_site",
+      "target": "docs_canva_v1_plan_steps",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_plan_plan_apply_website_ver_1_canva_to_the_site",
+      "target": "docs_canva_v1_plan_leave_alone",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-plan.md",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_remaining",
+      "target": "docs_canva_v1_remaining_canva_ver_1_remaining_work_split_between_agents",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_remaining_agents",
+      "target": "docs_canva_v1_remaining_a_visual_check",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_remaining_agents",
+      "target": "docs_canva_v1_remaining_b_canva_spelling",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_remaining_agents",
+      "target": "docs_canva_v1_remaining_c_project_notes",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_remaining_agents",
+      "target": "docs_canva_v1_remaining_d_fixes",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_remaining_agents",
+      "target": "docs_canva_v1_remaining_e_review",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_remaining_canva_ver_1_remaining_work_split_between_agents",
+      "target": "docs_canva_v1_remaining_order",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_remaining_canva_ver_1_remaining_work_split_between_agents",
+      "target": "docs_canva_v1_remaining_agents",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_remaining_canva_ver_1_remaining_work_split_between_agents",
+      "target": "docs_canva_v1_remaining_rules_for_every_agent",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_canva_v1_remaining_canva_ver_1_remaining_work_split_between_agents",
+      "target": "docs_canva_v1_remaining_tell_the_owner_at_the_end",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/canva-v1-remaining.md",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
       "source": "docs_design_language",
       "target": "docs_design_language_rtg_design_language",
       "relation": "contains",
@@ -31384,13 +32664,24 @@
     },
     {
       "source": "docs_handoff_restructure_handoff_site_restructure_from_the_new_canva_deck_state_at_2026_11_30",
+      "target": "docs_handoff_restructure_reading_canva_and_the_photos",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/HANDOFF-restructure.md",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_handoff_restructure_handoff_site_restructure_from_the_new_canva_deck_state_at_2026_11_30",
       "target": "docs_handoff_restructure_repo_and_tooling",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L109",
+      "source_location": "L127",
       "weight": 1.0
     },
     {
@@ -31445,7 +32736,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L58",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -31456,7 +32747,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L65",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -31467,7 +32758,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L72",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
@@ -31478,18 +32769,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L78",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
       "source": "docs_handoff_restructure_handoff_site_restructure_from_the_new_canva_deck_state_at_2026_11_30",
-      "target": "docs_handoff_restructure_reading_canva_and_the_photos",
+      "target": "docs_handoff_restructure_canva_ver_1_pass_applied_2026_12_26",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/HANDOFF-restructure.md",
-      "source_location": "L89",
+      "source_location": "L90",
       "weight": 1.0
     },
     {
@@ -35185,7 +36476,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/blocks/ImageSlot.astro",
-      "source_location": "L39",
+      "source_location": "L41",
       "weight": 1.0
     },
     {
@@ -35306,7 +36597,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/home/ThumbCarousel.astro",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -35542,24 +36833,24 @@
     },
     {
       "source": "src_content_pages_c_00",
+      "target": "src_content_pages_c_00_in_house_cnc_boring_milling_and_turning_fleet",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/pages/c-00.mdx",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_pages_c_00",
       "target": "src_content_pages_c_00_cutting_class_welding_and_marine_coating",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L120",
-      "weight": 1.0
-    },
-    {
-      "source": "src_content_pages_c_00",
-      "target": "src_content_pages_c_00_functional_dynamic_and_static_proof_testing",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L149",
+      "source_location": "L131",
       "weight": 1.0
     },
     {
@@ -35575,13 +36866,24 @@
     },
     {
       "source": "src_content_pages_c_00",
+      "target": "src_content_pages_c_00_functional_dynamic_and_static_proof_load_testing",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/pages/c-00.mdx",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_pages_c_00",
       "target": "src_content_pages_c_00_documented_certified_and_ready_to_install",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L161",
+      "source_location": "L172",
       "weight": 1.0
     },
     {
@@ -35592,7 +36894,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L178",
+      "source_location": "L197",
       "weight": 1.0
     },
     {
@@ -35603,7 +36905,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L186",
+      "source_location": "L205",
       "weight": 1.0
     },
     {
@@ -35614,12 +36916,12 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L190",
+      "source_location": "L209",
       "weight": 1.0
     },
     {
       "source": "src_content_pages_c_00",
-      "target": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multi_disciplined_team",
+      "target": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multidisciplinary_team",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -35636,18 +36938,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L79",
-      "weight": 1.0
-    },
-    {
-      "source": "src_content_pages_c_00",
-      "target": "src_content_pages_c_00_in_house_cnc_boring_milling_and_turning_fleet",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L99",
+      "source_location": "L85",
       "weight": 1.0
     },
     {
@@ -35658,7 +36949,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L122",
+      "source_location": "L133",
       "weight": 1.0
     },
     {
@@ -35669,7 +36960,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L129",
+      "source_location": "L140",
       "weight": 1.0
     },
     {
@@ -35680,11 +36971,11 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/c-00.mdx",
-      "source_location": "L136",
+      "source_location": "L147",
       "weight": 1.0
     },
     {
-      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multi_disciplined_team",
+      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multidisciplinary_team",
       "target": "src_content_pages_c_00_stage_1_fabrication",
       "relation": "contains",
       "_origin": "ast",
@@ -35695,7 +36986,7 @@
       "weight": 1.0
     },
     {
-      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multi_disciplined_team",
+      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multidisciplinary_team",
       "target": "src_content_pages_c_00_stage_2_machining",
       "relation": "contains",
       "_origin": "ast",
@@ -35706,7 +36997,7 @@
       "weight": 1.0
     },
     {
-      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multi_disciplined_team",
+      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multidisciplinary_team",
       "target": "src_content_pages_c_00_stage_3_blasting_and_painting",
       "relation": "contains",
       "_origin": "ast",
@@ -35717,7 +37008,7 @@
       "weight": 1.0
     },
     {
-      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multi_disciplined_team",
+      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multidisciplinary_team",
       "target": "src_content_pages_c_00_stage_4_mechanical_assembly",
       "relation": "contains",
       "_origin": "ast",
@@ -35728,7 +37019,7 @@
       "weight": 1.0
     },
     {
-      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multi_disciplined_team",
+      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multidisciplinary_team",
       "target": "src_content_pages_c_00_stage_5_electrical_and_automation",
       "relation": "contains",
       "_origin": "ast",
@@ -35739,7 +37030,7 @@
       "weight": 1.0
     },
     {
-      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multi_disciplined_team",
+      "source": "src_content_pages_c_00_in_house_turn_key_project_capability_and_multidisciplinary_team",
       "target": "src_content_pages_c_00_stage_6_hydraulic_installation",
       "relation": "contains",
       "_origin": "ast",
@@ -35801,7 +37092,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/e-01.mdx",
-      "source_location": "L31",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -35812,7 +37103,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/e-01.mdx",
-      "source_location": "L39",
+      "source_location": "L38",
       "weight": 1.0
     },
     {
@@ -35823,7 +37114,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/e-02.mdx",
-      "source_location": "L26",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -35834,7 +37125,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/e-02.mdx",
-      "source_location": "L34",
+      "source_location": "L33",
       "weight": 1.0
     },
     {
@@ -35845,7 +37136,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/e-03.mdx",
-      "source_location": "L29",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
@@ -35856,7 +37147,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/e-03.mdx",
-      "source_location": "L36",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -35911,7 +37202,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/e-06.mdx",
-      "source_location": "L21",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -35922,7 +37213,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/e-06.mdx",
-      "source_location": "L28",
+      "source_location": "L32",
       "weight": 1.0
     },
     {
@@ -35944,7 +37235,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/l-04.mdx",
-      "source_location": "L28",
+      "source_location": "L51",
       "weight": 1.0
     },
     {
@@ -35955,7 +37246,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/l-04.mdx",
-      "source_location": "L33",
+      "source_location": "L56",
       "weight": 1.0
     },
     {
@@ -35966,7 +37257,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/l-04.mdx",
-      "source_location": "L43",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -35977,7 +37268,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/l-04.mdx",
-      "source_location": "L53",
+      "source_location": "L76",
       "weight": 1.0
     },
     {
@@ -36004,13 +37295,13 @@
     },
     {
       "source": "src_content_pages_q_00",
-      "target": "src_content_pages_q_00_ndt_full_load_fat_and_an_audit_ready_record_book",
+      "target": "src_content_pages_q_00_ndt_full_load_fat_and_an_audit_ready_quality_record_book",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/q-00.mdx",
-      "source_location": "L123",
+      "source_location": "L127",
       "weight": 1.0
     },
     {
@@ -36048,7 +37339,7 @@
     },
     {
       "source": "src_content_pages_q_00",
-      "target": "src_content_pages_q_00_functional_dynamic_and_static_proof_testing",
+      "target": "src_content_pages_q_00_functional_dynamic_and_static_proof_load_testing",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -36058,36 +37349,36 @@
       "weight": 1.0
     },
     {
-      "source": "src_content_pages_q_00_ndt_full_load_fat_and_an_audit_ready_record_book",
+      "source": "src_content_pages_q_00_ndt_full_load_fat_and_an_audit_ready_quality_record_book",
       "target": "src_content_pages_q_00_non_destructive_testing",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/q-00.mdx",
-      "source_location": "L127",
+      "source_location": "L131",
       "weight": 1.0
     },
     {
-      "source": "src_content_pages_q_00_ndt_full_load_fat_and_an_audit_ready_record_book",
+      "source": "src_content_pages_q_00_ndt_full_load_fat_and_an_audit_ready_quality_record_book",
       "target": "src_content_pages_q_00_fat_bench_and_metrology",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/q-00.mdx",
-      "source_location": "L134",
+      "source_location": "L138",
       "weight": 1.0
     },
     {
-      "source": "src_content_pages_q_00_ndt_full_load_fat_and_an_audit_ready_record_book",
-      "target": "src_content_pages_q_00_manufacturing_record_book",
+      "source": "src_content_pages_q_00_ndt_full_load_fat_and_an_audit_ready_quality_record_book",
+      "target": "src_content_pages_q_00_quality_record_book",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/q-00.mdx",
-      "source_location": "L141",
+      "source_location": "L145",
       "weight": 1.0
     },
     {
@@ -36098,7 +37389,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/s-00.mdx",
-      "source_location": "L34",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -36109,7 +37400,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/s-01.mdx",
-      "source_location": "L19",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -36120,7 +37411,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/content/pages/s-01.mdx",
-      "source_location": "L26",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -36516,7 +37807,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/about.ts",
-      "source_location": "L107",
+      "source_location": "L106",
       "weight": 1.0
     },
     {
@@ -36527,7 +37818,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/about.ts",
-      "source_location": "L117",
+      "source_location": "L116",
       "weight": 1.0
     },
     {
@@ -36571,7 +37862,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/about.ts",
-      "source_location": "L94",
+      "source_location": "L93",
       "weight": 1.0
     },
     {
@@ -36681,7 +37972,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/home.ts",
-      "source_location": "L113",
+      "source_location": "L111",
       "weight": 1.0
     },
     {
@@ -36703,7 +37994,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/home.ts",
-      "source_location": "L124",
+      "source_location": "L120",
       "weight": 1.0
     },
     {
@@ -36813,7 +38104,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/media.ts",
-      "source_location": "L196",
+      "source_location": "L222",
       "weight": 1.0
     },
     {
@@ -36824,7 +38115,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/media.ts",
-      "source_location": "L312",
+      "source_location": "L364",
       "weight": 1.0
     },
     {
@@ -36835,7 +38126,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/media.ts",
-      "source_location": "L326",
+      "source_location": "L378",
       "weight": 1.0
     },
     {
@@ -38681,6 +39972,15 @@
     },
     {
       "source": "src_components_templates_product",
+      "target": "astro_assets",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/templates/Product.astro"
+    },
+    {
+      "source": "src_components_templates_product",
       "target": "astro_content",
       "relation": "imports_from",
       "_origin": "ast",
@@ -38973,7 +40273,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/templates/Hub.astro",
-      "source_location": "L51",
+      "source_location": "L55",
       "weight": 1.0
     },
     {
@@ -39345,7 +40645,7 @@
       "confidence_score": 0.95,
       "context": "entryFor()",
       "source_file": "CLAUDE.md",
-      "source_location": "L205",
+      "source_location": "L212",
       "weight": 1.0
     },
     {
@@ -39357,7 +40657,7 @@
       "confidence_score": 0.95,
       "context": "getStaticPaths()",
       "source_file": "CLAUDE.md",
-      "source_location": "L204",
+      "source_location": "L211",
       "weight": 1.0
     },
     {
@@ -39417,7 +40717,7 @@
       "confidence_score": 0.95,
       "context": "pagesByTemplate()",
       "source_file": "CLAUDE.md",
-      "source_location": "L492",
+      "source_location": "L506",
       "weight": 1.0
     },
     {
@@ -39429,7 +40729,7 @@
       "confidence_score": 0.95,
       "context": "rangeOf",
       "source_file": "CLAUDE.md",
-      "source_location": "L66",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
@@ -39513,7 +40813,7 @@
       "confidence_score": 0.95,
       "context": "winchTypeOf",
       "source_file": "CLAUDE.md",
-      "source_location": "L66",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
@@ -39554,5 +40854,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "02d7bc10af5741a5014afed0b4f7290be23ad516"
+  "built_at_commit": "797aae4f0ad8b7190846759de2df7c14d7e07d26"
 }

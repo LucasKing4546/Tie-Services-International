@@ -1,0 +1,36 @@
+/* Sectors pages: text and photo side by side, sides alternating. */
+
+/* S-00: the intro beside the underwater vehicle, the two about the same height.
+   Width is capped, not height, so the cut-out is never clipped. */
+#sectors-intro .frow-copy .prose p{font-size:clamp(17px,1.6vw,22px)}
+@media (min-width:901px){
+  #sectors-intro .frow-media .frow-plate{height:auto;max-width:540px;max-height:none;margin-inline:auto}
+}
+
+/* S-01 to S-06: list | photo, then photo | list. Stacked, photos at their own
+   shape, until there is room for both without trimming the photo's sides. */
+#sector-rows > .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+#sector-rows .prose.lists{display:contents}
+#sector-rows .lgrp{order:1;display:flex;flex-direction:column;padding-bottom:20px}
+#sector-rows .lgrp ul{flex:1;display:flex;flex-direction:column}
+#sector-rows .lgrp li{flex:1}
+#sector-rows .lgrp ~ .lgrp{order:3}
+#sector-rows .imgslot{order:2;margin:0;width:100%;max-width:none;height:auto;max-height:none;
+  aspect-ratio:var(--imgslot-ratio,4/3)}
+#sector-rows .imgslot ~ .imgslot{order:4}
+#sector-rows .imgslot img{width:100%;height:100%;object-fit:cover}
+/* The finder's top rule needs air above it. */
+#sector-rows#sector-rows{padding-bottom:clamp(40px,4vw,64px)}
+@media (min-width:1101px){
+  /* The photo sets the row height and the list card stretches to match it. */
+  #sector-rows > .wrap{grid-template-columns:repeat(12,minmax(0,1fr));gap:32px}
+  #sector-rows :is(.lgrp,.imgslot){grid-column:span 6}
+  #sector-rows .imgslot{height:100%}
+  #sector-rows .lgrp ~ .lgrp{order:4}
+  #sector-rows .imgslot ~ .imgslot{order:3}
+  /* A very wide or a squarish first photo takes more or less of its row. */
+  #sector-rows[data-shape="wide"] .lgrp:first-child{grid-column:span 5}
+  #sector-rows[data-shape="wide"] .prose + .imgslot{grid-column:span 7}
+  #sector-rows[data-shape="square"] .lgrp:first-child{grid-column:span 7}
+  #sector-rows[data-shape="square"] .prose + .imgslot{grid-column:span 5}
+}

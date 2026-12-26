@@ -1,0 +1,66 @@
+/* Total Quality Management (Q-00) only: text and photos in alternating rows.
+   Scoped by #certifications, which no other .mfg page has. */
+
+/* The two certificates: always whole, never cropped or pinned. */
+.mfg > #certifications .frow-media{position:static}
+.mfg > #certifications .frow-media .frow-plate{width:100%;max-width:100%;max-height:none}
+.mfg > #certifications .q-cert{margin-top:28px;max-width:100%}
+
+/* Uprights sit side by side in their column, at every width. */
+.mfg:has(> #certifications) > #gates .frow-media{flex-direction:row;align-items:flex-start;gap:20px}
+.mfg:has(> #certifications) > #gates .frow-media .frow-plate{flex:1 1 0;min-width:0;width:auto}
+
+/* Proportional to each photo's own height, so a shared column crops them alike. */
+/* Testing: two uprights with the wide screen under them. */
+.mfg:has(> #certifications) > #testing .frow-media{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.mfg:has(> #certifications) > #testing .frow-media .frow-plate{width:100%;max-width:100%;max-height:none;min-width:0}
+.mfg:has(> #certifications) > #testing .frow-media .frow-plate:nth-child(3){grid-column:1 / -1}
+.mfg:has(> #certifications) > #testing .tscroll ~ p{margin-bottom:0}
+
+/* A table belongs to the row above it. */
+.mfg:has(> #certifications) > .frow + .sec:not(.frow){padding-top:0}
+
+@media (min-width:901px){
+  .mfg > #certifications .frow-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+  /* The material certificate ends level with the DNV one. */
+  .mfg > #certifications .frow-copy{align-self:stretch;display:flex;flex-direction:column}
+  .mfg > #certifications .frow-copy > .q-cert{margin-top:auto}
+
+  /* Photos end level with their text: size containment keeps them out of the
+     row height, then they share it. */
+  .mfg:has(> #certifications) > .frow:not(#certifications) .frow-grid{align-items:stretch}
+  .mfg:has(> #certifications) > .frow:not(#certifications) .frow-media{position:static;align-self:stretch;contain:size;gap:20px}
+  .mfg:has(> #certifications) > .frow:not(#certifications) .frow-media .frow-plate[data-orient]{
+    flex:1 1 0;min-height:0;min-width:0;width:100%;max-width:100%;max-height:none;aspect-ratio:auto}
+  .mfg:has(> #certifications) > #gates .frow-media{align-items:stretch}
+  .mfg:has(> #certifications) > .frow .frow-copy .lgrp > :last-child > :last-child,
+  .mfg:has(> #certifications) > .frow .frow-copy .lgrp > :last-child{margin-bottom:0}
+  .mfg:has(> #certifications) > .frow .frow-copy ul:last-child{margin-bottom:0}
+  .mfg:has(> #certifications) > #organisation.frow .frow-media .frow-plate:first-child[data-orient]{flex-grow:1.56}
+  .mfg:has(> #certifications) > #records.frow .frow-media .frow-plate:last-child[data-orient]{flex-grow:1.17}
+}
+
+/* Testing fills its column by row, beside the table. */
+@media (min-width:1360px){
+  .mfg:has(> #certifications) > #testing.frow .frow-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+  .mfg:has(> #certifications) > #testing.frow .frow-media{grid-template-rows:minmax(0,1.07fr) minmax(0,1fr)}
+  .mfg:has(> #certifications) > #testing.frow .frow-media .frow-plate[data-orient]{height:100%}
+}
+
+/* Narrow desktops: wider, smaller-set copy, so the rows stay level without
+   cropping the photos hard. */
+@media (min-width:901px) and (max-width:1199px){
+  .mfg:has(> #certifications) > .frow:not(#certifications) .frow-grid{
+    grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px}
+  .mfg:has(> #certifications) > .frow:not(#certifications) .frow-copy :is(p,li){font-size:15px;line-height:1.55}
+  .mfg:has(> #certifications) > #records.frow .frow-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+}
+
+@media (min-width:901px) and (max-width:1359px){
+  /* The table needs the full width here, so the testing photos run under it. */
+  .mfg:has(> #certifications) > #testing.frow .frow-grid{grid-template-columns:minmax(0,1fr)}
+  .mfg:has(> #certifications) > #testing.frow .frow-media{display:flex;flex-direction:row;contain:none;align-self:start}
+  .mfg:has(> #certifications) > #testing.frow .frow-media .frow-plate[data-orient]{flex:.69 1 0;width:auto;height:auto;aspect-ratio:var(--imgslot-ratio)}
+  .mfg:has(> #certifications) > #testing.frow .frow-media .frow-plate:nth-child(3)[data-orient]{flex-grow:1.58}
+  .mfg:has(> #certifications) > #organisation.frow .frow-grid{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+}

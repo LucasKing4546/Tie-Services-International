@@ -16,7 +16,7 @@ export const SITE = {
   origin: 'https://www.romicatiegroup.com',
   name: 'Romica Tie Group',
   shortName: 'RTG',
-  tagline: 'Custom deck machinery for research, survey and offshore vessels',
+  tagline: 'Custom deck machinery built for research, survey and offshore vessels',
   founded: '2003',
   locations: [
     { country: 'GB', locality: 'United Kingdom', role: 'Design' },
@@ -97,12 +97,12 @@ export const PROOF = {
   projects: 250,
   clients: 50,
   cptDepthM: 3000,
-  loadTestTe: 150,
+  loadTestTe: 50,
   /** Workshop figures from the Manufacturing page of the deck. */
   disciplines: 7,
   envelopeM: 12,
   envelopeT: 25,
-  pressureBar: 400,
+  pressureBar: 500,
 };
 
 /**

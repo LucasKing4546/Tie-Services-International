@@ -1,8 +1,8 @@
 // About (A-01) as data, so a copywriter can edit it without touching the
 // template. Text: page 2 of RTG's Canva deck (docs/about-plan.md); the supply
 // chain band is page 9 and the client list came from the old references page
-// (docs/proof-plan.md). On this page only, the winch range and "fifty years" follow the deck; the rest of
-// the site keeps 48 t and "since 1978" (docs/about-restructure.md).
+// (docs/proof-plan.md). On this page only, "fifty years" follows the deck; the rest of
+// the site keeps "since 1978" (docs/about-restructure.md).
 import { PROOF, SITE } from './site.js';
 
 const machines = PROOF.machines.toLocaleString('en-GB');
@@ -78,14 +78,13 @@ export const PROCESS = {
     ['Towing, salvage and mooring', 'Traction, mooring and towing winches; windlasses and capstans', 'Constant tension; controlled release'],
   ],
   rangesHeading: 'Equipment ranges',
-  // Plain text, not links: "150 t" must not sit one click from 48 t.
   ranges: [
-    'Winches from 240 kg to 150 t WLL',
+    'Winches from 240 kg to 50 Te WLL',
     'Launch and recovery systems from 5 to 40 Te',
-    'Cable tensioners from 5 to 20 Te',
-    'Cranes and davits',
+    'Cable handling systems from 5 to 20 Te',
+    'A-frames and deck handling systems',
     'Hydraulic power units',
-    'Portable and containerised spreads',
+    'Portable and containerised systems',
   ],
 };
 
@@ -126,14 +125,14 @@ export const SUPPLY = {
     { title: 'Why partner with Romica Tie Group', items: [
       ['Single-roof control', 'engineering, CNC boring, welding, coating, electrical, hydraulics and testing in-house.'],
       ['Dual class readiness', 'DNV, BV Mode II, EN ISO 3834-2 and ISO 9001/14001.'],
-      ['Full vessel lifecycle', 'sea trials, 24-hour support and a 20+ year spares archive.'],
+      ['Full vessel lifecycle', 'sea trials, technical support and a 20+ year spares archive.'],
       ['Controlled IPR', 'NDA first, in-house work only, your design used for your order alone.'],
     ] },
   ],
   audit: 'We welcome your quality audit and technical review',
   addresses: [
     { country: 'Romania', text: 'Tie Services International S.R.L. and Romica Engineering 2003 S.R.L. · Str. Spicului nr. 17, 440278 Satu Mare · Engineering, manufacturing and testing' },
-    { country: 'United Kingdom', text: 'Romica Engineering Limited · 19 Albion Street, Hull HU1 3TG · Customer support, sales and consultancy' },
+    { country: 'United Kingdom', text: 'Romica Engineering Limited · 18/19 Albion Street, Hull HU1 3TG · Customer support, sales and consultancy' },
   ],
   desk: 'Sales and technical desk',
   email: 'sales@romica.co.uk',

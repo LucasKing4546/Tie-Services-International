@@ -19,7 +19,7 @@ Canva: https://www.canva.com/design/DAHcNR8uI7M/6U9KsfAFh1IJ0uiREixklw/edit
 | 2 | About us | Built 2026-12-05 (`docs/about-restructure.md`) |
 | 9 | Supplier and partnership | Built 2026-12-05, on About |
 | 8 | Total Quality Management, with the Proof dissolution (P) | Decided 2026-12-05 (`docs/proof-restructure.md`); Built 2026-12-05 (`docs/proof-plan.md`) |
-| 10 | Contact us | Future section, ignore for now |
+| 10 | Contact us | Heading and emails applied in the Ver 1 pass (2026-12-26) |
 
 The user did not mention page 1. Its content was not checked page by page.
 
@@ -50,7 +50,8 @@ sections for S; do not assume the same elsewhere.
 - Decisions: `docs/equipment-restructure.md`; plan and texts:
   `docs/equipment-plan.md`, `docs/equipment-seo-drafts.md`.
 - All items once carried from S into E are resolved there (Portable spreads block,
-  E-09 removed, winches 240 kg to 48 t, the shared search).
+  E-09 removed, winches 240 kg to 48 t (now 50 Te, see Ver 1 below), the shared
+  search).
 - Equipment page IDs were renumbered, and the five winch type pages are gone:
   link to `/equipment/winches/?winch=survey` (or geotech, seismic, rov, mooring).
 - Search tags: 9 of the 12 A-frame/LARS designs have no application tag.
@@ -80,11 +81,28 @@ sections for S; do not assume the same elsewhere.
 - Total Quality Management is Q-00; case studies are K-00 to K-04. 42 pages, 14
   templates, six forms.
 - Waiting on RTG: the vendor qualification pack PDF (C-00 stays noindexed until
-  it is in), the eight test photos (then set `captions` on Q-00's photo band to
-  true) and client logos.
+  it is in), the pressure test photo (the other seven test photos are in; then
+  set `captions` on Q-00's photo band to true) and client logos.
 - The About timeline's photo placement was Claude's choice: one band under all
   three periods (factory left, workshop trio right), since 1978 has no photo
   and photos per column looked lopsided (2026-12-12).
+
+## Canva "Ver 1" pass: applied 2026-12-26
+- The same deck, edited in place, so a revision pass with no new pages. Not
+  committed, not deployed. Changes and decisions: `docs/canva-v1-plan.md`;
+  remaining work: `docs/canva-v1-remaining.md`.
+- Range names: "Cable handling systems", "A-frames and deck handling systems",
+  "Portable and containerised systems". Web addresses unchanged.
+- Winches to 50 Te, in-house load testing 150 to **50 Te**, pressure testing 400
+  to 500 bar, Hull address 18/19 Albion Street, Fisher Offshore quote removed.
+- Deck text edits across Home, About, Sectors, Equipment, Lifecycle,
+  Manufacturing, Quality and Contact; photos replaced or added; DNV and BV logos
+  on E-01, E-02 and E-06 (TÜV badges left out).
+- `npm run build` and `npm test` passed at the last full run recorded in
+  `canva-v1-remaining.md`.
+- Open: visual check, fixes and review; the Canva spelling pass; the pressure
+  test photo; which postcode is right (440278 on the site, 450278 in the deck);
+  a phone number for "call today".
 
 ## Reading Canva and the photos
 - `read-design` with `page_indices` gives a page's text. The text is flattened:
@@ -109,7 +127,7 @@ sections for S; do not assume the same elsewhere.
 ## Repo and tooling
 - Branch `main`; check `git status` and `git log` for what is committed. The RTG
   PDF, `figma-import-urls.md` and the Canva presentation assets stay untracked.
-- `CLAUDE.md` is updated for Sectors only.
+- `CLAUDE.md` is updated through the Ver 1 pass.
 - The workbook was edited through Excel (COM from PowerShell), which keeps its
   formatting. SheetJS write-back does not.
 - `src/data/pages.ts` is generated from `research/RTG_Website_Page_Map.xlsx`

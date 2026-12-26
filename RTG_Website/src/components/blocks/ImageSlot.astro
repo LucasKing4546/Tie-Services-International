@@ -23,6 +23,8 @@ interface Props {
   class?: string;
   /** Skip lazy-loading — set on anything above the fold. */
   eager?: boolean;
+  /** CSS object-position: which part a cropping layout keeps. */
+  position?: string;
   /** How wide this slot actually renders, for srcset selection. The default
    *  assumes a column of roughly half the page; a caller whose layout knows
    *  better (MediaBand sizes its tiles by aspect ratio) should say so, or
@@ -32,7 +34,7 @@ interface Props {
 }
 
 const {
-  ref, brief, ratio, motion = 'none', class: cls, eager = false,
+  ref, brief, ratio, motion = 'none', class: cls, eager = false, position,
   sizes = '(max-width: 900px) 100vw, 55vw',
 } = Astro.props;
 const motionAttr = motion !== 'none' ? motion : undefined;
@@ -73,6 +75,7 @@ const orient = photo
     <Image
       src={photo}
       alt={brief}
+      style={position && `object-position:${position}`}
       widths={[640, 1024, 1600, 2200]}
       sizes={sizes}
       loading={eager ? 'eager' : 'lazy'}

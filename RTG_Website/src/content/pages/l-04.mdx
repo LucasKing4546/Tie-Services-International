@@ -10,45 +10,78 @@ hero:
   ctas:
     - label: Book a condition assessment
       href: /lifecycle/condition-assessment/
-notes:
-  - heading: Spares for RTG machines
-    body: Made from original drawings and build records.
-  - heading: Obsolete and third-party equipment
-    body: Reverse engineering and replacement parts.
-  - heading: Field service
-    body: Engineers available to attend the vessel.
-  - heading: Worldwide reach
-    body: Offices in the UK and Romania, and agents in the Americas and Asia Pacific.
 ---
 
-**Control of IPR in reverse engineering:** we reverse engineer parts only for equipment the client owns, for the client's own use. Drawings we create for an RTG part stay with RTG; drawings made from a client's equipment are used only for that client.
+import FeatureRow from '@components/blocks/FeatureRow.astro';
+import Prose from '@components/blocks/Prose.astro';
+
+<FeatureRow id="spares" media={{ ref: 'IMG-L04-B', brief: 'Brass bush resting on its machining drawing.' }}>
+<Prose>
+
+## Spares and support
+
+<div class="lc-notes-grid">
+<div>
+
+### Spares for RTG machines
+
+Made from original drawings and build records.
+
+</div>
+<div>
+
+### Obsolete and third-party equipment
+
+Reverse engineering and replacement parts.
+
+</div>
+<div>
+
+### Field service
+
+Engineers available on-site and on board your vessel.
+
+</div>
+<div>
+
+### Worldwide reach
+
+Offices in the UK and Romania, and agents in the Americas and Asia Pacific.
+
+</div>
+</div>
+
+**Control of IPR in reverse engineering:** we reverse engineer parts only for equipment owned by the client and solely for that client's own use. Drawings created for RTG parts remain RTG's property. Drawings produced from client-owned equipment are used exclusively for that client.
 
 <Gap>RTG to supply: spares held, response times, field service rates and out-of-hours contact.</Gap>
 
-## Commissioning, warranty and vessel lifecycle support
+</Prose>
+</FeatureRow>
 
-<div class="lc-cols">
-<div>
+<FeatureRow id="service" reverse media={{ ref: 'IMG-L04-G', brief: 'Technician in high-visibility clothing beside a winch on a quayside.' }}>
+<Prose>
+
+## Commissioning, warranty and vessel lifecycle support
 
 ### Commissioning and sea trials
 
 - On-board shipyard installation supervision.
 - Full sea trial support with DNV / BV.
 - Hands-on crew safety and control training.
-- Complete O&M manuals delivered on board.
-
-</div>
-<div>
+- Electronic O&M manuals and quality record book, online 24/7.
 
 ### Warranty and rapid response
 
 - Warranty from delivery and commissioning.
-- Remote technical diagnostics within 24 hours.
+- Remote technical diagnostics.
 - Field service engineers sent worldwide.
 - UK customer support from Romica Engineering Limited, Hull.
 
-</div>
-<div>
+</Prose>
+</FeatureRow>
+
+<FeatureRow media={{ ref: 'IMG-L04-H', brief: 'Spare valves, documents and parts laid out on a packing crate.' }}>
+<Prose>
 
 ### Spare parts for 20+ years
 
@@ -57,7 +90,9 @@ notes:
 - OEM brake linings, seals, bearings and valves.
 - Class renewal overhauls and control retrofits.
 
-</div>
-</div>
+Technical support: [technicalsupport@romica.co.uk](mailto:technicalsupport@romica.co.uk)
 
-ERP serial traceability: instant bill of materials and certified spare identification across a vessel's 25–30 year service life.
+ERP serial traceability: instant BOM access and certified spare identification across a vessel's 25–30 year service life.
+
+</Prose>
+</FeatureRow>

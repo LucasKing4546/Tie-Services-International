@@ -2,13 +2,15 @@
 /**
  * The Product template: the six equipment range pages (E-01 to E-06).
  * Composition, from the Canva deck: heading and intro over one photograph ->
- * the four highlight figures -> the body's two headed lists in two columns ->
+ * the four highlight figures and the DNV and Bureau Veritas logos -> the body's two headed lists in two columns ->
  * the other photographs, uncaptioned -> the equipment finder, pre-selected to
  * the range -> the figures strip. No intro buttons and no closing contact
  * section (docs/equipment-restructure.md). Cranes and Portable have no
  * standard design, so their finder starts with nothing selected.
  */
 import { render } from 'astro:content';
+import { Image } from 'astro:assets';
+import classLogos from '../../assets/logos/dnv-bv.png';
 import type { PageMeta } from '@data/pages';
 import type { PageEntry } from '@lib/blocks';
 import { hasBody } from '@lib/content';
@@ -44,6 +46,8 @@ const bands = data.media.length > 3 ? [data.media.slice(0, 2), data.media.slice(
     <Section size="sm">
       <div class="range-figs">
         <StatsStrip items={data.stats} />
+        {/* The deck's TÜV badges are left out: they read "Austria", the certificates are PROFi CERT. */}
+        {['E-01', 'E-02', 'E-06'].includes(page.id) && <Image src={classLogos} alt="DNV and Bureau Veritas" width={247} style="margin-top:16px;padding:14px 22px;background:#fff;border-radius:16px;height:auto;box-sizing:content-box" />}
       </div>
     </Section>
   )}

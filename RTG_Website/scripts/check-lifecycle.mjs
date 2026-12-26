@@ -8,15 +8,15 @@ const read = (p) => readFileSync(new URL(`../src/${p}`, import.meta.url), 'utf8'
 const mdx = Object.fromEntries([0, 1, 2, 3, 4, 5].map((n) => [n, read(`content/pages/l-0${n}.mdx`)]));
 const media = read('data/media.ts');
 
-assert.equal(withFigs('tests to {loadTestTe} on'), 'tests to 150 Te on');
+assert.equal(withFigs('tests to {loadTestTe} on'), 'tests to 50 Te on');
 assert.equal(withFigs('{designs} designs'), '{designs} designs');
 assert.equal(withFigs(undefined), undefined);
 
 for (const [n, src] of Object.entries(mdx)) {
   const id = `L-0${n}`;
-  assert.ok(!src.includes('150 Te'), `${id}: write {loadTestTe} or <Fig>, not the figure`);
+  assert.ok(!/\b50 Te\b/.test(src), `${id}: write {loadTestTe} or <Fig>, not the figure`);
 
-  const refs = [...src.matchAll(/ref: (IMG-[A-Z0-9-]+)/g)].map((m) => m[1]);
+  const refs = [...src.matchAll(/ref(?:: |=)["']?(IMG-[A-Z0-9-]+)/g)].map((m) => m[1]);
   assert.equal(new Set(refs).size, refs.length, `${id}: a photo appears twice`);
   for (const ref of refs) assert.ok(media.includes(`'${ref}':`), `${id}: ${ref} is not in media.ts`);
 

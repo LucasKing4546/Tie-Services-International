@@ -18,9 +18,14 @@ units for offshore research, hydrographic survey and geotechnical vessels.
 - **Copy source:** `RTG_Website_Copy_Concise.docx` (Draft 1, October 2026) is the
   text for 52 of the 70 pages. Where it contradicts itself on a figure, the lower,
   datasheet-backed value is used: survey 300 to 4,000 m, and "since 1978" rather
-  than "50 years". One exception: About (A-01) follows the Canva deck, "winches
-  from 240 kg to 150 t WLL" and "Fifty years of family experience" (decided by
-  the site owner on 2026-12-05).
+  than "50 years". One exception: About (A-01) says "Fifty years of family
+  experience", as the deck does (decided by the site owner on 2026-12-05).
+- **Canva "Ver 1" pass (2026-12-26, `docs/canva-v1-plan.md`):** text, photos and
+  order follow the revised deck, in the site's own design. Winches go up to
+  50 Te everywhere, load testing is 50 Te and pressure testing 500 bar. Range
+  names: "Cable handling systems" (E-04), "A-frames and deck handling systems"
+  (E-03), "Portable and containerised systems" (E-06). TÜV badges are not shown
+  (the deck's artwork says Austria; the certificates are PROFi CERT).
 - **Restructure in progress (from 2026-11-30):** the site is being rebuilt from
   RTG's new Canva deck, one section at a time, and nothing deploys until all
   sections are done (`docs/HANDOFF-restructure.md`). Sectors, Equipment,
@@ -54,8 +59,10 @@ units for offshore research, hydrographic survey and geotechnical vessels.
   Technical notes, News, the Resources hub and Agents are gone; Datasheets and
   Catalogues stay at their `/resources/` addresses.
 - **Equipment:** an overview (E-00) and six ranges (E-01 Winches, E-02 Launch and
-  recovery, E-03 Cranes, E-04 Cable tensioners, E-05 Power units, E-06 Portable
-  spreads), each with the finder. Every one of the 93 standard designs has a
+  recovery, E-03 A-frames and deck handling systems, E-04 Cable handling
+  systems, E-05 Power units, E-06 Portable and containerised systems), each with
+  the finder. E-03's page content and address are still cranes and davits, and
+  A-frames are on E-02; only the name changed (`docs/canva-v1-plan.md`). Every one of the 93 standard designs has a
   hidden machine page at `/equipment/designs/<number>/` (noindex, not in the
   sitemap, not access-controlled). The five winch types are choices in the
   finder, not pages.
@@ -64,8 +71,8 @@ units for offshore research, hydrographic survey and geotechnical vessels.
   the two designs the index leaves out (DS63 and the 10 Te tensioner) and the 12
   published spec tables. Its `family` field is a legacy grouping key, **not a
   page id**: only `rangeOf`/`winchTypeOf` (`lib/finder-state.js`) read it. The workbook holds client names, costs and component makes and
-  is never committed. The headline ranges follow it: winches 240 kg to 48 t,
-  A-frames 5 to 40 Te (decided by the site owner on 2026-10-13).
+  is never committed. The headline ranges follow it: winches 240 kg to 50 Te,
+  A-frames 5 to 40 Te (decided by the site owner on 2026-12-26).
 - Replaces a legacy PHP site that has no meta descriptions, no canonicals, no
   structured data, three `<h1>` elements on the homepage and a sitemap pointing
   at the wrong host over the wrong protocol.
@@ -245,7 +252,7 @@ Build order follows workbook priority: **P1 earns revenue or unblocks a sale.**
 | `Home` | 1 | **Done** | Redesigned 2026-11-04 after the 3D was removed: the hoist line and spine were removed on 2026-11-05; restyled on 2026-11-05 in the concept file's flat-band style (see §7). Contract in `.impeccable/surfaces/src-pages-index-astro.md`. |
 | `Hub` | 4 | **Done** | Section landing pages. Sectors, Equipment, Lifecycle, Case studies. L-00 alone lists its pages as numbered text rows beside two photos. |
 | `Sector` | 6 | **Done** | S-01…S-06, in the Canva deck's order: photo hero, two lists, uncaptioned photos, the equipment finder pre-selected by `finderApps`, proof bar. No intro buttons or closing contact section. |
-| `Product` | 6 | **Done** | The six equipment range pages (E-01…E-06): photo hero, four highlight figures, two lists, uncaptioned photos, the finder pre-selected by `finderRange`, proof bar. Spec tables now live on the machine pages. |
+| `Product` | 6 | **Done** | The six equipment range pages (E-01…E-06): photo hero, highlight figures (DNV and BV logos on E-01, E-02, E-06), two lists, uncaptioned photos, the finder pre-selected by `finderRange`, proof bar. Spec tables now live on the machine pages. |
 | `Service` | 3 | **Done** | Lifecycle services. `media` sits beside the steps, `notes` are text cards, `galleries` are photo groups. |
 | `Form` | 6 | **Done** | Six forms. See §5 — none of them have a backend yet. |
 | `Case` | 4 | **Done** | Case studies. K-02 has real data; the rest need RTG input. |
@@ -308,17 +315,17 @@ These are real and unresolved. Flag them; do not invent content to fill them.
    document itself still describes names as "subject to written permission", so
    that permission remains RTG's to hold. Names not in the document are still
    not to be added. Exception (site owner, 2026-11-05): the homepage "What our clients
-   say" band carries the three quotes from `romica-website-concept.html`
-   (Fugro, Hyundai Heavy Industries, Fisher Offshore). They are not in the
-   copy document and Fisher Offshore is not among its clients: RTG must hold
+   say" band carries two quotes from `romica-website-concept.html`
+   (Fugro, Hyundai Heavy Industries; Fisher Offshore's was removed on
+   2026-12-26). They are not in the copy document: RTG must hold
    written permission from each person quoted before launch. About carries the
    deck's four quotes (Fugro, Hyundai Heavy Industries, Spectrum, Atlantis
    Geoservices; 2026-12-05): the same permission is needed for each.
 7a. **Only RTG can supply**: certificate
    expiry dates (the ISO 9001 and 14001 numbers are published on Q-00, from the
    deck); the vendor qualification pack PDF (C-00 is noindexed until it is added;
-   read it against §6 first, the audit does not read PDFs); the eight test photos
-   on Q-00; client logos for About; insurance limits; refurbishment lead times by scope
+   read it against §6 first, the audit does not read PDFs); the pressure test photo
+   on Q-00 (`IMG-Q00-F`); client logos for About; insurance limits; refurbishment lead times by scope
    band; the tariff and origin position confirmed with
    a customs adviser; overall envelope and dry weight per configuration.
 8. ~~Fonts load from Google.~~ Done: Archivo, Inter and JetBrains Mono are
@@ -333,6 +340,13 @@ These are real and unresolved. Flag them; do not invent content to fill them.
 This is a commercial constraint, not a style preference. `npm run audit:protection`
 enforces it and **fails the build**.
 
+- **Exceptions, decided by the site owner on 2026-12-26.** Approved after the
+  risk was spelled out, all on C-00: the deck's winch drive assembly drawing with
+  parts list, a material certificate and a DNV certificate naming the client
+  (confirmed as permitted). Covered only by the owner's general "every image is
+  good", their specific risk not raised: the dimensioned bush drawing (L-04) and
+  the contamination monitor showing its maker's name (C-00). Nothing else is
+  excepted.
 - **No dimensioned general arrangement drawings.** Ever, anywhere public. They
   are issued only to a named recipient against a named project, watermarked and
   rasterised.
