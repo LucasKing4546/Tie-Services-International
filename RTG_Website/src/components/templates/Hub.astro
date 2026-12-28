@@ -62,6 +62,9 @@ const sideRows = children.map((c) => extraCards.find((x) => x.href === c.slug) ?
 const slides =
   page.id === 'S-00' ? SECTORS.map((s) => ({ ...s, title: s.name })) : page.id === 'E-00' ? EQUIPMENT : undefined;
 
+// S-00's intro sits beside its photographs, not above a band of them.
+const sectorIntro = page.id === 'S-00';
+
 const introMedia = data.media[0];
 
 // Drawn empty (with the shoot brief) when no picture exists yet, same rule
@@ -121,14 +124,18 @@ const jsonLdPage =
     </Section>
   )}
   {hasBody(entry) && !isIntro(entry) && (
-    <FeatureRow id={page.id === 'S-00' ? 'sectors-intro' : undefined} media={tallSlot}>
+    <FeatureRow
+      id={sectorIntro ? 'sectors-intro' : undefined}
+      media={sectorIntro ? undefined : tallSlot}
+      gallery={sectorIntro ? data.media : undefined}
+    >
       <Prose>
         <Content components={mdxComponents} />
       </Prose>
     </FeatureRow>
   )}
 
-  {!sideList && (
+  {!sideList && !sectorIntro && (
     <div class="lc-photos">
       <MediaBand items={data.media.slice(1)} captions={false} tone="default" />
     </div>

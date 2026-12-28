@@ -47,7 +47,7 @@ for (const heading of [
 for (const anchor of ['certifications', 'testing']) assert.ok(q00.includes(`id="${anchor}"`), `Q-00: no #${anchor}`);
 const certificates = ['ISO 9001:2015', 'ISO 14001:2015', 'DNV approval', 'Bureau Veritas', 'EN ISO 3834-2'];
 for (const name of certificates) assert.ok(q00.includes(`| ${name} |`), `Q-00: no table row for ${name}`);
-for (const ref of ['Q00-A', 'Q00-B', 'Q00-C', 'Q00-E', 'Q00-G', 'C00-T', 'C00-U']) assert.equal(q00.split(`IMG-${ref}`).length - 1, 1, `Q-00: one IMG-${ref}`);
+for (const ref of ['Q00-A', 'Q00-B', 'Q00-C', 'Q00-E', 'Q00-G', 'Q00-I', 'Q00-J', 'Q00-K', 'Q00-L', 'C00-T', 'C00-U']) assert.equal(q00.split(`IMG-${ref}`).length - 1, 1, `Q-00: one IMG-${ref}`);
 assert.ok(!/\bctas\b|class="btn|cta:/.test(q00), 'Q-00 has no buttons');
 assert.ok(!/\b50 Te\b|500 bar/.test(q00), 'Q-00: take the figures from PROOF');
 assert.ok(/^proofBar: false$/m.test(q00), 'Q-00: no figures strip');

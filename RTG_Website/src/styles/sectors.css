@@ -1,10 +1,19 @@
 /* Sectors pages: text and photo side by side, sides alternating. */
 
-/* S-00: the intro beside the underwater vehicle, the two about the same height.
-   Width is capped, not height, so the cut-out is never clipped. */
+/* S-00: the intro beside five deck photographs, three over two. Each grows by
+   its own shape, so a row shares one height and nothing is cropped. margin:0
+   undoes the site-wide overhang (layout.css). */
 #sectors-intro .frow-copy .prose p{font-size:clamp(17px,1.6vw,22px)}
+#sectors-intro .frow-media{position:static;margin:0;flex-flow:row wrap;gap:6px 12px}
+#sectors-intro .frow-media::after{content:"";order:1;flex-basis:100%}
+#sectors-intro .frow-media .frow-plate{flex:1.41 1 0;min-width:0;width:auto;max-width:100%;max-height:none;
+  aspect-ratio:var(--imgslot-ratio)}
+#sectors-intro .frow-media .frow-plate:nth-child(2){flex-grow:.82}
+#sectors-intro .frow-media .frow-plate:nth-child(3){flex-grow:.93}
+#sectors-intro .frow-media .frow-plate:nth-child(n+4){order:2;flex-grow:1.86}
+#sectors-intro .frow-media .frow-plate:nth-child(5){flex-grow:1.33}
 @media (min-width:901px){
-  #sectors-intro .frow-media .frow-plate{height:auto;max-width:540px;max-height:none;margin-inline:auto}
+  #sectors-intro .frow-grid{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)}
 }
 
 /* S-01 to S-06: list | photo, then photo | list. Stacked, photos at their own

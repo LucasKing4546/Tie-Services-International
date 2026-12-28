@@ -1,0 +1,110 @@
+---
+/**
+ * The survey vessel on the homepage waterline: a drawing, not a model of any
+ * real ship. Bow to the left. No outlines: shapes part by tone, lit from the
+ * bow. The waves cover everything below about y=175.
+ */
+---
+<svg viewBox="0 0 520 200" aria-hidden="true">
+  <defs>
+    <linearGradient id="v-hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14367c" /><stop offset=".75" stop-color="#031d5b" />
+    </linearGradient>
+    <linearGradient id="v-wall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" /><stop offset="1" stop-color="#dfe8ec" />
+    </linearGradient>
+    <radialGradient id="v-dome" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#ffffff" /><stop offset="1" stop-color="#a9bcc6" />
+    </radialGradient>
+    <clipPath id="v-clip">
+      <path d="M2 104C60 113 130 113 220 110C240 109 240 139 256 139H499L492 180Q489 196 472 196H70C40 172 14 138 2 104Z" />
+    </clipPath>
+  </defs>
+
+  <!-- A-frame, far leg behind everything on the after deck -->
+  <path fill="#5872a6" d="M434 139L476 64H484L444 139Z" />
+
+  <g transform="translate(-30 0)">
+  <!-- mast -->
+  <path fill="#2c4a80" d="M137 46L145 6H151L161 46H155L148 14L143 46Z" />
+  <path stroke="#2c4a80" stroke-width="1.4" d="M141 34L157 24M155 34L143 24M148 6V-12M112 46V14M184 46V22M190 46V30" />
+  <g fill="#031d5b"><rect x="126" y="20" width="44" height="3.5" rx="1.75" /><rect x="135" y="9" width="26" height="3" rx="1.5" /></g>
+  <circle cx="148" cy="-13" r="2.2" fill="#AB3241" />
+  <g fill="url(#v-dome)"><circle cx="102" cy="37" r="9" /><circle cx="172" cy="39" r="6.5" /></g>
+  <path fill="#8fa5b1" d="M99 45h6v3h-6zM170 45h4v3h-4z" />
+
+  <!-- superstructure -->
+  <path fill="url(#v-wall)" d="M60 113L74 90H244Q252 90 254 98L258 113Z" />
+  <path fill="#c5d4db" d="M232 90H244Q252 90 254 98L258 113H232Z" />
+  <path fill="url(#v-wall)" d="M82 90L90 70H204Q212 70 212 78V90Z" />
+  <path fill="#c5d4db" d="M192 70H204Q212 70 212 78V90H192Z" />
+  <path fill="url(#v-wall)" d="M94 70L82 50H188L194 70Z" />
+  <path fill="#1d4a63" d="M86.5 53.5H182L185.5 64H92.8Z" />
+  <path fill="#5d8ba3" d="M86.5 53.5H118L104 64H92.8Z" opacity=".65" />
+  <path stroke="#ffffff" stroke-width="1.4" d="M101 53l3 11M114 53l3 11M127 53l3 11M140 53l3 11M153 53l3 11M166 53l3 11M179 53l3 11" />
+  <rect x="94" y="76" width="112" height="7" rx="3.5" fill="#1d4a63" />
+  <path stroke="#ffffff" stroke-width="1.6" d="M106 76l0 7M120 76l0 7M134 76l0 7M148 76l0 7M162 76l0 7M176 76l0 7M190 76l0 7" />
+  <rect x="84" y="97" width="160" height="7" rx="3.5" fill="#1d4a63" />
+  <path stroke="#ffffff" stroke-width="1.6" d="M99 97l0 7M114 97l0 7M129 97l0 7M144 97l0 7M159 97l0 7M174 97l0 7M189 97l0 7M204 97l0 7M219 97l0 7M234 97l0 7" />
+  <g fill="#9db2bd"><rect x="76" y="46" width="120" height="4.5" rx="2.25" /><rect x="78" y="68.5" width="134" height="3" rx="1.5" /><rect x="68" y="88.5" width="194" height="3" rx="1.5" /></g>
+
+  </g>
+
+  <g transform="translate(-28 0)">
+  <!-- funnel -->
+  <path fill="#AB3241" d="M214 89L221 50H243L247 89Z" />
+  <path fill="#8C2635" d="M235 50H243L247 89H236Z" />
+  <path fill="#ffffff" d="M218.4 64H244.4L245.1 71H217.1Z" />
+  <path fill="#031d5b" d="M221 50L222.5 41H241.5L243 50Z" />
+
+  </g>
+
+  <!-- lifeboat in its davit -->
+  <path stroke="#6d86a3" stroke-width="3" fill="none" stroke-linecap="round" d="M254 139V110Q254 103 263 103M304 139V110Q304 103 295 103" />
+  <path fill="#AB3241" d="M250 117Q253 107 268 107H292Q307 108 308 117Q302 130 281 130Q258 130 250 117Z" />
+  <path fill="#8C2635" d="M250 118H308Q301 130 281 130Q258 130 250 118Z" />
+  <path fill="#ffffff" opacity=".9" d="M264 111h8v4h-8zM275 111h8v4h-8zM286 111h8v4h-8z" />
+
+  <!-- knuckle-boom crane -->
+  <path fill="#1d3a74" d="M314 139L318 108H332L336 139Z" />
+  <path fill="#2c4f8f" d="M317 106L368 68L375 77L331 115Z" />
+  <path fill="#1d3a74" d="M369 67L414 86L411 93L370 78Z" />
+  <path stroke="#9db2bd" stroke-width="3" stroke-linecap="round" d="M333 130L350 95" />
+  <circle cx="325" cy="110" r="5" fill="#031d5b" /><circle cx="372" cy="72" r="6" fill="#031d5b" /><circle cx="372" cy="72" r="2" fill="#ffffff" />
+  <path stroke="#4a648c" stroke-width="1.2" d="M412 90V112" />
+  <path fill="#AB3241" d="M408 112h8l-2 7h-4z" />
+
+  <!-- winch: a drum between two flanges -->
+  <path fill="#8fa9b8" d="M352 139L358 122H394L400 139Z" />
+  <rect x="362" y="117" width="28" height="18" fill="#1d4a63" />
+  <path stroke="#5d8ba3" stroke-width="1" d="M367 117v18M372 117v18M377 117v18M382 117v18M387 117v18" />
+  <rect x="358" y="113" width="5" height="26" rx="2" fill="#031d5b" /><rect x="389" y="113" width="5" height="26" rx="2" fill="#031d5b" />
+
+  <!-- A-frame: near leg, its ram, and a towed body on the wire -->
+  <path stroke="#9db2bd" stroke-width="4" stroke-linecap="round" d="M430 137L470 104" />
+  <path fill="#031d5b" d="M449 139L491 64H501L461 139Z" />
+  <rect x="473" y="58" width="34" height="8" rx="3" fill="#031d5b" />
+  <circle cx="505" cy="70" r="4.5" fill="#dfe8ec" stroke="#031d5b" stroke-width="2" />
+  <path stroke="#4a648c" stroke-width="1" d="M509.5 70V145" />
+  <path fill="#AB3241" d="M498 150Q510 142 521 150Q510 158 498 150ZM498 150l-6-6v12z" />
+
+  <!-- hull -->
+  <g clip-path="url(#v-clip)">
+    <rect width="520" height="200" fill="url(#v-hull)" />
+    <path fill="#ffffff" opacity=".07" d="M2 104C40 140 70 165 120 196H70C40 172 14 138 2 104Z" />
+    <rect y="160" width="520" height="2" fill="#ffffff" />
+    <rect y="162" width="520" height="11" fill="#AB3241" />
+    <rect y="173" width="520" height="27" fill="#02123a" />
+  </g>
+  <path fill="none" stroke="#ffffff" stroke-width="1.8" d="M7 109C62 117 130 117 220 114C240 113 240 143 256 143H497" />
+  <g fill="#cfe0ea"><circle cx="68" cy="130" r="2.6" /><circle cx="83" cy="130" r="2.6" /><circle cx="98" cy="130" r="2.6" /><circle cx="113" cy="130" r="2.6" /><circle cx="128" cy="130" r="2.6" /><circle cx="143" cy="130" r="2.6" /><circle cx="158" cy="130" r="2.6" /><circle cx="173" cy="130" r="2.6" /><circle cx="188" cy="130" r="2.6" /></g>
+  <path fill="#cfe0ea" d="M262 150h16v5h-16zM284 150h16v5h-16zM306 150h16v5h-16z" opacity=".35" />
+  <path fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" d="M32 122V141M25 135Q32 146 39 135M27 127H37" />
+
+  <!-- guard rails -->
+  <path fill="none" stroke="#4a648c" stroke-width=".9" d="M8 100H26M8 103.5H26M8 100V107M17 100V107M26 100V107M474 132H492M474 135.5H492M474 132V139M483 132V139M492 132V139" />
+</svg>
+
+<style>
+  svg{display:block;width:100%;height:auto;overflow:visible}
+</style>

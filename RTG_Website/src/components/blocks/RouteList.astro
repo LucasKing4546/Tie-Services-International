@@ -1,0 +1,77 @@
+---
+/**
+ * The Contact page's enquiry routes: large rows beside one photograph that
+ * follows the row under the pointer or keyboard focus. CSS only (:has). On
+ * a phone there is no hover, so each row carries its own small photograph.
+ */
+import { Image } from 'astro:assets';
+import Icon from '@components/site/Icon.astro';
+import { mediaFor } from '@data/media';
+
+interface Props {
+  items: { title: string; blurb?: string; href: string; ref?: string }[];
+  label: string;
+}
+const { items, label } = Astro.props;
+const rows = items.map((r) => ({ ...r, photo: r.ref ? mediaFor(r.ref) : undefined }));
+---
+<div class="routes">
+  <div class="routes-stage" aria-hidden="true">
+    {rows.map((r) => <div>{r.photo && <Image src={r.photo} alt="" widths={[640, 1024, 1600]} sizes="50vw" loading="lazy" />}</div>)}
+  </div>
+  <ul class="routes-list" aria-label={label}>
+    {rows.map((r) => (
+      <li>
+        <a href={r.href}>
+          {r.photo && <Image class="routes-thumb" src={r.photo} alt="" widths={[160, 320]} sizes="72px" loading="lazy" />}
+          <span>
+            <h3>{r.title}</h3>
+            {r.blurb && <p>{r.blurb}</p>}
+          </span>
+          <span class="routes-go" aria-hidden="true"><Icon name="arrow" /></span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
+  .routes-stage{position:relative;overflow:hidden;border-radius:20px}
+  .routes-stage > div{position:absolute;inset:0;opacity:0;transform:scale(1.06);
+    transition:opacity .45s ease,transform .9s cubic-bezier(.16,1,.3,1)}
+  .routes-stage :global(img){width:100%;height:100%;object-fit:cover}
+  .routes-stage > div:first-child{opacity:1;transform:none}
+  .routes:has(li:is(:hover,:focus-within)) .routes-stage > div{opacity:0;transform:scale(1.06)}
+  .routes:has(li:nth-child(1):is(:hover,:focus-within)) .routes-stage > div:nth-child(1),
+  .routes:has(li:nth-child(2):is(:hover,:focus-within)) .routes-stage > div:nth-child(2),
+  .routes:has(li:nth-child(3):is(:hover,:focus-within)) .routes-stage > div:nth-child(3),
+  .routes:has(li:nth-child(4):is(:hover,:focus-within)) .routes-stage > div:nth-child(4),
+  .routes:has(li:nth-child(5):is(:hover,:focus-within)) .routes-stage > div:nth-child(5){opacity:1;transform:none}
+
+  .routes-list{list-style:none;margin:0;padding:0}
+  .routes-list li{border-top:1px solid var(--rule)}
+  .routes-list li:last-child{border-bottom:1px solid var(--rule)}
+  .routes-list a{display:flex;align-items:center;gap:20px;padding:26px 20px;color:var(--ink);
+    text-decoration:none;transition:background-color .25s ease,padding .25s ease}
+  .routes-list a:is(:hover,:focus-visible){background:var(--red);color:#fff;padding-left:32px}
+  .routes-list a > span:not(.routes-go){flex:1;min-width:0}
+  .routes-list h3{margin:0 0 6px;font-size:clamp(22px,2.4vw,36px);letter-spacing:-.03em;line-height:1.12}
+  .routes-list p{margin:0;font-size:17px;line-height:1.45;color:var(--ink-2)}
+  .routes-list a:is(:hover,:focus-visible) p{color:#fff}
+  .routes-go{display:grid;place-items:center;flex:none;width:48px;height:48px;border-radius:50%;
+    border:1px solid var(--rule)}
+  .routes-list a:is(:hover,:focus-visible) .routes-go{background:#fff;color:var(--red)}
+  .routes-list :global(.routes-thumb){display:none}
+
+  @media (max-width:900px){
+    .routes{grid-template-columns:minmax(0,1fr)}
+    .routes-stage{display:none}
+    .routes-list a{gap:14px;padding:18px 6px}
+    .routes-list a:is(:hover,:focus-visible){padding-left:14px}
+    .routes-list :global(.routes-thumb){display:block;flex:none;width:72px;height:72px;
+      object-fit:cover;border-radius:12px}
+    .routes-go{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){.routes-stage > div,.routes-list a{transition:none}}
+</style>

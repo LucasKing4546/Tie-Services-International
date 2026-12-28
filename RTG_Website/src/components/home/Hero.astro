@@ -8,6 +8,7 @@
  */
 import { HERO, HERO_PROOF } from '@data/home';
 import Waterline from '@components/site/Waterline.astro';
+import Vessel from './Vessel.astro';
 
 const [lead, accent, rest] = HERO.h1;
 ---
@@ -20,22 +21,7 @@ const [lead, accent, rest] = HERO.h1;
 
     <Waterline>
       <div class="vessel">
-        <svg viewBox="0 0 520 200">
-          <g class="vessel-hull">
-            <path d="M8 138 L58 196 H482 L494 138 Z" />
-            <rect x="108" y="96" width="126" height="42" />
-            <rect x="128" y="68" width="84" height="28" />
-            <path d="M162 68 L167 22 H171 L176 68 Z" />
-            <rect x="169" y="34" width="26" height="3" />
-            <rect x="169" y="46" width="16" height="3" />
-            <circle cx="198" cy="60" r="8" />
-            <rect x="252" y="102" width="30" height="36" />
-            <rect x="326" y="120" width="50" height="18" />
-            <path d="M426 138 L482 66 M458 138 L500 66 M476 66 H506" fill="none" stroke-width="7" stroke-linecap="square" />
-          </g>
-          <rect class="vessel-band" x="252" y="108" width="30" height="8" />
-          <rect class="vessel-glass" x="136" y="76" width="68" height="7" />
-        </svg>
+        <Vessel />
       </div>
     </Waterline>
   </div>

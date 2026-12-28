@@ -34,8 +34,20 @@ html{scrollbar-color:var(--sea-0) var(--sea-2)}
 .waterline.slim .wv-mid{height:39px}
 
 /* ---------- seabed (Footer.astro) ---------- */
-.seabed{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:46px;display:block}
-.seabed path{fill:var(--navy);stroke:rgba(255,255,255,.2);stroke-width:1;vector-effect:non-scaling-stroke}
+/* White sand, weed and coral rising out of the deep water (Footer.astro). */
+.seabed{position:absolute;left:0;right:0;bottom:calc(100% - 40px);height:180px;pointer-events:none;
+  font-size:1px}
+/* Narrower than this the margins beside the text close up: shrink the growth so
+   it stays under the figures. */
+@media (max-width:1520px){.seabed{font-size:.55px}}
+.seabed svg{position:absolute;display:block;fill:#fff}
+/* Each silhouette is a mask, so it takes whatever colour it is given. */
+.flora{position:absolute;bottom:28px;background:currentColor;mask:var(--m) bottom / contain no-repeat}
+.floor{left:0;bottom:0;width:100%;height:80px}
+.floor-far{opacity:.28;margin-bottom:14px}
+.floor .edge{fill:none;stroke:#0D2B3B;stroke-opacity:.4;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.ftr > .wrap{position:relative}
+@media (max-width:820px){.flora.wide{display:none}}
 
 /* ---------- page hero under the surface ---------- */
 .phero{--fade:clamp(40px,6vw,84px);background:none;padding-top:var(--fade)}
@@ -60,31 +72,3 @@ table.spec caption{background:none;padding-inline:4px;border-bottom:1px solid va
 table.spec th,table.spec td{padding-inline:4px}
 .wrap > .prose p,.wrap > .prose ul,.wrap > .prose ol{max-width:72ch}
 .field select option{background:var(--sea-2);color:#fff}
-
-/* ---------- TEMP footer colour variants (?ftr=a|b|c|d) — keep one, delete the rest ---------- */
-/* a: abyss — the water carries on, one step darker than the page bottom */
-html[data-ftr=a] .ftr{background:#061923}
-html[data-ftr=a] .seabed path{fill:#061923}
-/* b: slate — neutral blue-grey, no saturated blue */
-html[data-ftr=b] .ftr{background:#1B2833}
-html[data-ftr=b] .seabed path{fill:#1B2833}
-/* c: mist — the homepage sky colour, navy type */
-html[data-ftr=c] .ftr{background:var(--sky)}
-html[data-ftr=c] .seabed path{fill:var(--sky)}
-/* d: white */
-html[data-ftr=d] .ftr{background:#fff}
-html[data-ftr=d] .seabed path{fill:#fff}
-/* light footers (c, d): flip the type to ink */
-html[data-ftr=c] .ftr,html[data-ftr=d] .ftr{color:#0D2B3B}
-html[data-ftr=c] .seabed path,html[data-ftr=d] .seabed path{stroke:rgba(13,43,59,.25)}
-html:is([data-ftr=c],[data-ftr=d]) .ftr-g > div:first-child{background:rgba(13,43,59,.04);border-color:rgba(13,43,59,.14)}
-html:is([data-ftr=c],[data-ftr=d]) .ftr-g > div:first-child .brand{padding:0;background:none}
-html:is([data-ftr=c],[data-ftr=d]) .ftr-blurb{color:rgba(13,43,59,.82)}
-html:is([data-ftr=c],[data-ftr=d]) .ftr h3{color:rgba(13,43,59,.75);border-bottom-color:rgba(13,43,59,.2)}
-html:is([data-ftr=c],[data-ftr=d]) .ftr li a,html:is([data-ftr=c],[data-ftr=d]) .ftr-social a{color:#0D2B3B}
-html:is([data-ftr=c],[data-ftr=d]) .ftr li a:hover{color:var(--red)}
-html:is([data-ftr=c],[data-ftr=d]) .ftr-social a:hover{color:#fff}
-html:is([data-ftr=c],[data-ftr=d]) .ftr li a:focus-visible{outline-color:#0D2B3B}
-html:is([data-ftr=c],[data-ftr=d]) .ftr-b{border-top-color:rgba(13,43,59,.2);color:rgba(13,43,59,.78)}
-html:is([data-ftr=c],[data-ftr=d]) .ftr-b a{color:#0D2B3B;text-decoration-color:rgba(13,43,59,.35)}
-html:is([data-ftr=c],[data-ftr=d]) .ftr-b a:hover{color:var(--red)}

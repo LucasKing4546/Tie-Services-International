@@ -151,14 +151,6 @@ export const SPECS = {
       {
         "ref": "IMG-DS38-A",
         "brief": "Hydraulic winch with wire on the drum."
-      },
-      {
-        "ref": "IMG-DS38-B",
-        "brief": "The dedicated hydraulic power unit, control panel and gauges visible."
-      },
-      {
-        "ref": "IMG-DS38-C",
-        "brief": "Power unit, second view."
       }
     ]
   },
@@ -376,12 +368,8 @@ export const SPECS = {
     "footnote": "One real configuration in this family; every unit is engineered to the duty and the deck. Full specifications, including the general arrangement drawing, are issued on request.",
     "media": [
       {
-        "ref": "IMG-DS63-A",
-        "brief": "Umbilical winch on a skid with the A-frame folded alongside."
-      },
-      {
-        "ref": "IMG-DS63-B",
-        "brief": "The skid-mounted A-frame arm deployed."
+        "ref": "IMG-E06-A",
+        "brief": "Reel winch and handling arms on one skid."
       }
     ]
   },
@@ -444,16 +432,8 @@ export const SPECS = {
     "footnote": "One real configuration in this family; every unit is engineered to the duty and the deck. Full specifications, including the general arrangement drawing, are issued on request.",
     "media": [
       {
-        "ref": "IMG-DS74-A",
-        "brief": "Mooring winch with chain-driven level wind."
-      },
-      {
-        "ref": "IMG-DS74-B",
-        "brief": "The same winch, second view."
-      },
-      {
-        "ref": "IMG-DS74-C",
-        "brief": "The same winch, wider shot."
+        "ref": "IMG-S05-B",
+        "brief": "Blue winch with its spooling gear and yellow guard rail."
       }
     ]
   },
@@ -517,7 +497,7 @@ export const SPECS = {
     "media": [
       {
         "ref": "IMG-DS80-A",
-        "brief": "Winch without level wind, front view."
+        "brief": "Traction winch, drum and grooving visible."
       }
     ]
   },
@@ -582,16 +562,8 @@ export const SPECS = {
     "footnote": "Built in modular segments for road transport. Full specifications, including the general arrangement drawing, are issued on request.",
     "media": [
       {
-        "ref": "IMG-DS96-A",
-        "brief": "A-frame on the test frame, both cylinders visible."
-      },
-      {
-        "ref": "IMG-DS96-B",
-        "brief": "The same A-frame raised."
-      },
-      {
-        "ref": "IMG-DS96-C",
-        "brief": "The same A-frame, full view."
+        "ref": "IMG-E02-D",
+        "brief": "White A-frame on a red test base outside the plant."
       }
     ]
   },
@@ -651,8 +623,8 @@ export const SPECS = {
     "footnote": "Built in modular segments for road transport. Full specifications, including the general arrangement drawing, are issued on request.",
     "media": [
       {
-        "ref": "IMG-DS33-A",
-        "brief": "A-frame launching over the side of a vessel in port."
+        "ref": "IMG-E02-A",
+        "brief": "A-frame installed over a vessel's stern."
       }
     ]
   },
@@ -723,12 +695,12 @@ export const SPECS = {
     "footnote": "Full specifications, including the general arrangement drawing, are issued on request.",
     "media": [
       {
-        "ref": "IMG-10TE-A",
-        "brief": "Tensioner tracks gripping a pipe, close and mechanical."
+        "ref": "IMG-E04-A",
+        "brief": "Track-type cable tensioner in the workshop."
       },
       {
-        "ref": "IMG-10TE-B",
-        "brief": "Self-contained skid with integrated power unit and control cabinet."
+        "ref": "IMG-E04-B",
+        "brief": "Cable tensioner and its drive cabinet on a skid."
       }
     ]
   },
@@ -797,12 +769,12 @@ export const SPECS = {
     "footnote": "Full specifications, including the general arrangement drawing, are issued on request.",
     "media": [
       {
-        "ref": "IMG-10TE-B",
-        "brief": "Self-contained skid with integrated power unit and control cabinet."
+        "ref": "IMG-E04-B",
+        "brief": "Cable tensioner and its drive cabinet on a skid."
       },
       {
-        "ref": "IMG-10TE-A",
-        "brief": "Tensioner tracks, close."
+        "ref": "IMG-E04-A",
+        "brief": "Track-type cable tensioner in the workshop."
       }
     ]
   }

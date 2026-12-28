@@ -89,13 +89,6 @@ const robots = offMap || unfinished ? 'noindex, follow' : 'index, follow, max-im
     <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} is:inline />
 
     <ClientRouter />
-    <!-- TEMP footer colour preview: ?ftr=a|b|c|d (?ftr=off clears). Remove once chosen. -->
-    <script is:inline>
-      (function(){var q=new URLSearchParams(location.search).get('ftr');
-      if(q)sessionStorage.setItem('ftr',q);
-      function ap(){var v=sessionStorage.getItem('ftr');if(v&&v!=='off')document.documentElement.dataset.ftr=v;else delete document.documentElement.dataset.ftr}
-      ap();document.addEventListener('astro:after-swap',ap)})();
-    </script>
 
     {/* Cookie consent (CLAUDE.md §5.4). OneTrust shows the banner and the
        settings panel; nothing else third-party loads until the visitor has

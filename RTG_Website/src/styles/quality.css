@@ -15,6 +15,9 @@
 .mfg:has(> #certifications) > #testing .frow-media{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .mfg:has(> #certifications) > #testing .frow-media .frow-plate{width:100%;max-width:100%;max-height:none;min-width:0}
 .mfg:has(> #certifications) > #testing .frow-media .frow-plate:nth-child(3){grid-column:1 / -1}
+/* The control plate sits right of centre in its photo. */
+.mfg:has(> #certifications) > #testing .frow-media .frow-plate:nth-child(1) img{object-position:55% 50%}
+.mfg:has(> #certifications) > #testing .frow-media .frow-plate:nth-child(3) img{object-position:50% 35%}
 .mfg:has(> #certifications) > #testing .tscroll ~ p{margin-bottom:0}
 
 /* A table belongs to the row above it. */
@@ -43,7 +46,7 @@
 /* Testing fills its column by row, beside the table. */
 @media (min-width:1360px){
   .mfg:has(> #certifications) > #testing.frow .frow-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
-  .mfg:has(> #certifications) > #testing.frow .frow-media{grid-template-rows:minmax(0,1.07fr) minmax(0,1fr)}
+  .mfg:has(> #certifications) > #testing.frow .frow-media{grid-template-rows:minmax(0,.9fr) minmax(0,1fr)}
   .mfg:has(> #certifications) > #testing.frow .frow-media .frow-plate[data-orient]{height:100%}
 }
 
@@ -63,4 +66,14 @@
   .mfg:has(> #certifications) > #testing.frow .frow-media .frow-plate[data-orient]{flex:.69 1 0;width:auto;height:auto;aspect-ratio:var(--imgslot-ratio)}
   .mfg:has(> #certifications) > #testing.frow .frow-media .frow-plate:nth-child(3)[data-orient]{flex-grow:1.58}
   .mfg:has(> #certifications) > #organisation.frow .frow-grid{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+}
+
+/* Below the four-column width: level the two testing uprights (the control
+   panel is a landscape photo) and keep the row's widths matching its ratios. */
+@media (max-width:1359px){
+  .mfg:has(> #certifications) > #testing.frow .frow-media .frow-plate[data-orient]:not(:nth-child(3)){aspect-ratio:2/3}
+}
+@media (min-width:901px) and (max-width:1359px){
+  .mfg:has(> #certifications) > #testing.frow .frow-media .frow-plate[data-orient]:not(:nth-child(3)){flex-grow:.67}
+  .mfg:has(> #certifications) > #testing.frow .frow-media .frow-plate:nth-child(3)[data-orient]{flex-grow:.86}
 }

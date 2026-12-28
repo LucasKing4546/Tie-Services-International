@@ -20,13 +20,11 @@ const media = read('data/media.ts');
 const q00 = read('content/pages/q-00.mdx');
 
 assert.equal([...c00.matchAll(/^ {4}- label: /gm)].length, 1, 'C-00: one heading button');
-// J and K went with the verification block to Total Quality Management (Q-00),
-// T and U (certificates) too. H, P, V and Y are left out of the layout
-// (docs/layout-fix-plan.md); F, G and N are no longer in the deck.
-for (const letter of 'ABCDEIJKLMOQRSWX') {
-  const [id, page] = 'JK'.includes(letter) ? ['Q-00', q00] : ['C-00', c00];
+// The phone snapshots (C, I, J, K, L, M) were replaced on 2026-12-28; T and U
+// (certificates) are on Total Quality Management.
+for (const letter of 'ABCDEILMOQRSWX') {
   const ref = `IMG-C00-${letter}`;
-  assert.equal(page.split(ref).length - 1, 1, `${id}: ${ref} must appear once`);
+  assert.equal(c00.split(ref).length - 1, 1, `C-00: ${ref} must appear once`);
   assert.ok(media.includes(`'${ref}':`), `${ref} is not in media.ts`);
 }
 assert.ok(!/IMG-C00-[TU]\b/.test(c00), 'C-00: certificates are on Total Quality Management');

@@ -66,9 +66,9 @@ export const EQUIPMENT = [
     meta: '5 to 40 Te WLL, to specification', blurb: 'Knuckle boom, telescopic and utility cranes, and davits.' },
   { title: 'Cable handling systems', ref: 'IMG-E04-A', href: '/equipment/cable-pipe-tensioners/',
     meta: '5 to 20 Te WLL', blurb: 'Tensioners that hold cable and pipe at steady tension during lay and recovery, protecting the product from damage.' },
-  { title: 'Hydraulic power units', ref: 'IMG-E05-A', href: '/equipment/power-units/',
+  { title: 'Hydraulic power units', ref: 'IMG-E05-F', href: '/equipment/power-units/',
     meta: 'Flushed to NAS 1638', blurb: 'Hydraulic power units built and flushed to a predefined cleanliness class, with a built-in, in-line contamination monitor.' },
-  { title: 'Portable and containerised systems', ref: 'IMG-E06-B', href: '/equipment/portable-containerised/',
+  { title: 'Portable and containerised systems', ref: 'IMG-E06-A', href: '/equipment/portable-containerised/',
     meta: 'Rapid mobilisation', blurb: 'Self-contained spreads for chartered vessels.' },
 ];
 

@@ -15,8 +15,7 @@ import PageHero from '@components/blocks/PageHero.astro';
 import Section from '@components/blocks/Section.astro';
 import SectionHead from '@components/blocks/SectionHead.astro';
 import Prose from '@components/blocks/Prose.astro';
-import ScrollTrack from '@components/blocks/ScrollTrack.astro';
-import Card from '@components/blocks/Card.astro';
+import RouteList from '@components/blocks/RouteList.astro';
 import PageEnding from '@components/blocks/PageEnding.astro';
 import { mdxComponents } from '@lib/mdx';
 
@@ -34,6 +33,17 @@ const { Content } = await render(entry);
 const forms: CardItem[] = data.cards.length > 0
   ? data.cards.map(cardFrom)
   : pagesByTemplate('Form').map((p) => cardFrom({ pageId: p.id }));
+
+// A photograph for each route, keyed by where the route goes. None is used on
+// another page.
+const PHOTOS: Record<string, string> = {
+  'X-03': 'IMG-L03-E',
+  'L-05': 'IMG-L05-A',
+  'X-04': 'IMG-L03-G',
+  'C-09': 'IMG-L04-E',
+  'R-01': 'IMG-L04-C',
+};
+const routes = forms.map((f, i) => ({ ...f, ref: PHOTOS[data.cards[i]?.pageId ?? ''] }));
 
 const contactPoints = data.offices.map((o) => ({
   '@type': 'ContactPoint',
@@ -88,9 +98,10 @@ const jsonLdPage = contactPoints.length > 0 ? { contactPoint: contactPoints } : 
   )}
 
   {forms.length > 0 && (
-    <ScrollTrack eyebrow="Or go straight there" heading="Enquiry routes">
-      {forms.map((item) => <Card item={item} tone="dark" />)}
-    </ScrollTrack>
+    <Section>
+      <SectionHead eyebrow="Or go straight there" heading="Enquiry routes" level={2} />
+      <RouteList items={routes} label="Enquiry routes" />
+    </Section>
   )}
 
   <PageEnding page={page} proofBar cta={data.cta} draft={data.draft} outline={data.outline} />

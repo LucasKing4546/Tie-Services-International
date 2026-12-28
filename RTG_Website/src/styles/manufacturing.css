@@ -11,7 +11,7 @@
 /* Winch over a pair: the pair's columns follow the two shapes, so their
    heights match. */
 #c-fitting .frow-media{display:grid;grid-template-columns:minmax(0,766fr) minmax(0,563fr);gap:20px}
-#c-welding .frow-media{display:grid;grid-template-columns:minmax(0,481fr) minmax(0,691fr);gap:20px}
+#c-welding .frow-media{display:grid;grid-template-columns:minmax(0,750fr) minmax(0,691fr);gap:20px}
 :is(#c-fitting,#c-welding) .frow-plate:first-child{grid-column:1 / -1}
 
 @media (min-width:901px){
